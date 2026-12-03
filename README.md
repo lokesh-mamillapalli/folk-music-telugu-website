@@ -108,3 +108,23 @@ BASE_URL=http://localhost:8080 ADMIN_EMAIL=... ADMIN_PASSWORD=... npm run test:s
 
 The script creates test accounts and publishes, then deletes, a test song, so never point it at the
 live site.
+
+## Women's songs
+
+**Women's Songs** (`women/index.html`) presents the study *Women's Voices in Telugu Folk Music* by
+Y. Suneetha Reddy, guided by Prof. T. K. Saroja: fourteen kinds of women's song, each with the songs the
+study analyses (Telugu lyrics, transliteration, meaning, how it is sung and why it matters), the songs
+in this archive that belong to it, the musical features, the scholarship, the study's findings and a
+linked source list.
+
+The page is generated from two files:
+
+- `scripts/site/women.json`: all the content. Text may use `{{cite:key}}` (a key in `sources`),
+  `{{song:T013}}` (a song in the archive) and `{{prefix}}` (path to the site root). Each category's
+  `related` list names archive songs by key. Examples with an empty `te` list show their `lyricsNote`
+  instead of lyrics; this is used for songs whose copyright could not be confirmed.
+- `scripts/site/women.html`: the page layout.
+
+`python3 scripts/site/build_pages.py` also adds the home page section, the instrument-page notes
+(`instruments` in women.json) and writes `assets/data/women-songs.json`, which song pages read to show
+which kind of women's song they are listed under.

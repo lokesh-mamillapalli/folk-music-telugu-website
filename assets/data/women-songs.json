@@ -1,0 +1,396 @@
+{
+ "page": "women/index.html",
+ "songs": {
+  "sandhulona-bayanti": [
+   {
+    "id": "occupational",
+    "en": "Work songs",
+    "te": "శ్రామిక గేయాలు"
+   },
+   {
+    "id": "daily-life",
+    "en": "Songs of daily life",
+    "te": "దైనందిన జీవన పాటలు"
+   }
+  ],
+  "turpuna": [
+   {
+    "id": "occupational",
+    "en": "Work songs",
+    "te": "శ్రామిక గేయాలు"
+   },
+   {
+    "id": "daily-life",
+    "en": "Songs of daily life",
+    "te": "దైనందిన జీవన పాటలు"
+   }
+  ],
+  "dummu-choodu-dooli-choodu": [
+   {
+    "id": "occupational",
+    "en": "Work songs",
+    "te": "శ్రామిక గేయాలు"
+   }
+  ],
+  "nandikesuni-gullo": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   },
+   {
+    "id": "swing",
+    "en": "Swing songs",
+    "te": "ఉయ్యాల పాటలు"
+   }
+  ],
+  "laskarlo-velasina-o-rani": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   }
+  ],
+  "yellu-yellu-yellamma": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   },
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "gubha-gubha-guggilalu": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   },
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "bora-banda-meedha": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   },
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "podam-pade-jatharo": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   }
+  ],
+  "chalo-vijayageeti": [
+   {
+    "id": "celebration",
+    "en": "Festival songs",
+    "te": "పండుగ పాటలు"
+   }
+  ],
+  "rammanavenaluguki": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "vadinaro-paludomukkomma": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "alagithiva-vadinaa": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "oho-oho-vadinagaru": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "yedira-vadina-yedera": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "vadinaro-meeremtho": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "vindu-viyalavaari": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "vadinaro-naa-puthrini": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   },
+   {
+    "id": "life-stage",
+    "en": "Songs of a woman’s life",
+    "te": "జీవిత దశల పాటలు"
+   }
+  ],
+  "pachcha-pachchani": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   },
+   {
+    "id": "life-stage",
+    "en": "Songs of a woman’s life",
+    "te": "జీవిత దశల పాటలు"
+   }
+  ],
+  "jaya-mangalam-nithya-subhamangalam": [
+   {
+    "id": "ritual",
+    "en": "Wedding and ritual songs",
+    "te": "పెళ్లి, ఆచార పాటలు"
+   }
+  ],
+  "atha-o-atha": [
+   {
+    "id": "challenge",
+    "en": "Songs of complaint and resistance",
+    "te": "సవాలు, ప్రతిఘటన పాటలు"
+   },
+   {
+    "id": "humour",
+    "en": "Humorous and satirical songs",
+    "te": "హాస్య పాటలు"
+   }
+  ],
+  "golla-mallamma-kodala": [
+   {
+    "id": "challenge",
+    "en": "Songs of complaint and resistance",
+    "te": "సవాలు, ప్రతిఘటన పాటలు"
+   }
+  ],
+  "yemi-panulu-vasthaayi": [
+   {
+    "id": "challenge",
+    "en": "Songs of complaint and resistance",
+    "te": "సవాలు, ప్రతిఘటన పాటలు"
+   }
+  ],
+  "nanu-kottakuro-thittakuro": [
+   {
+    "id": "challenge",
+    "en": "Songs of complaint and resistance",
+    "te": "సవాలు, ప్రతిఘటన పాటలు"
+   }
+  ],
+  "atta-oo-atta-nee-bidda": [
+   {
+    "id": "challenge",
+    "en": "Songs of complaint and resistance",
+    "te": "సవాలు, ప్రతిఘటన పాటలు"
+   }
+  ],
+  "andala-paapayi": [
+   {
+    "id": "life-stage",
+    "en": "Songs of a woman’s life",
+    "te": "జీవిత దశల పాటలు"
+   },
+   {
+    "id": "lullabies",
+    "en": "Lullabies",
+    "te": "లాలి / జోల పాటలు"
+   }
+  ],
+  "andala-deviki-garbam": [
+   {
+    "id": "life-stage",
+    "en": "Songs of a woman’s life",
+    "te": "జీవిత దశల పాటలు"
+   }
+  ],
+  "naayanamma": [
+   {
+    "id": "life-stage",
+    "en": "Songs of a woman’s life",
+    "te": "జీవిత దశల పాటలు"
+   }
+  ],
+  "nela-nela-nallikoora": [
+   {
+    "id": "daily-life",
+    "en": "Songs of daily life",
+    "te": "దైనందిన జీవన పాటలు"
+   }
+  ],
+  "laali-mudhulagumma": [
+   {
+    "id": "lullabies",
+    "en": "Lullabies",
+    "te": "లాలి / జోల పాటలు"
+   },
+   {
+    "id": "myth",
+    "en": "Mythological story songs",
+    "te": "పౌరాణిక కథా గేయాలు"
+   }
+  ],
+  "laali-lalamma-laali": [
+   {
+    "id": "lullabies",
+    "en": "Lullabies",
+    "te": "లాలి / జోల పాటలు"
+   }
+  ],
+  "amma-telanganama": [
+   {
+    "id": "protest",
+    "en": "Revolutionary and protest songs",
+    "te": "విప్లవ / ఉద్యమ పాటలు"
+   }
+  ],
+  "erra-jenda": [
+   {
+    "id": "protest",
+    "en": "Revolutionary and protest songs",
+    "te": "విప్లవ / ఉద్యమ పాటలు"
+   }
+  ],
+  "jai-jai-telangana-chalo": [
+   {
+    "id": "protest",
+    "en": "Revolutionary and protest songs",
+    "te": "విప్లవ / ఉద్యమ పాటలు"
+   }
+  ],
+  "asaidula-haarati": [
+   {
+    "id": "protest",
+    "en": "Revolutionary and protest songs",
+    "te": "విప్లవ / ఉద్యమ పాటలు"
+   }
+  ],
+  "rava-rava-yellammaku": [
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "eduruleni-devathavamma": [
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "amma-rave-devi-rave": [
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "dandalu-dandalu": [
+   {
+    "id": "goddess",
+    "en": "Village goddess songs",
+    "te": "గ్రామదేవత పాటలు"
+   }
+  ],
+  "na-andam-chudo-bavayyo": [
+   {
+    "id": "love",
+    "en": "Love songs",
+    "te": "ప్రేమ పాటలు"
+   }
+  ],
+  "yennadu-raanodu-baavochinaado": [
+   {
+    "id": "love",
+    "en": "Love songs",
+    "te": "ప్రేమ పాటలు"
+   }
+  ],
+  "evaraina": [
+   {
+    "id": "love",
+    "en": "Love songs",
+    "te": "ప్రేమ పాటలు"
+   }
+  ],
+  "gal-gal-sappulla-gajulu-thestane": [
+   {
+    "id": "love",
+    "en": "Love songs",
+    "te": "ప్రేమ పాటలు"
+   }
+  ],
+  "ambaraye": [
+   {
+    "id": "humour",
+    "en": "Humorous and satirical songs",
+    "te": "హాస్య పాటలు"
+   }
+  ],
+  "maa-baava": [
+   {
+    "id": "humour",
+    "en": "Humorous and satirical songs",
+    "te": "హాస్య పాటలు"
+   }
+  ],
+  "yegilli-baranga-thayyarai": [
+   {
+    "id": "humour",
+    "en": "Humorous and satirical songs",
+    "te": "హాస్య పాటలు"
+   }
+  ],
+  "digu-digu-naaga": [
+   {
+    "id": "swing",
+    "en": "Swing songs",
+    "te": "ఉయ్యాల పాటలు"
+   }
+  ],
+  "ori-naaga": [
+   {
+    "id": "swing",
+    "en": "Swing songs",
+    "te": "ఉయ్యాల పాటలు"
+   }
+  ]
+ }
+}

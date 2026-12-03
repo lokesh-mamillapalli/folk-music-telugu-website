@@ -6,8 +6,12 @@
 //
 //   BASE_URL=http://localhost:8080 ADMIN_EMAIL=... ADMIN_PASSWORD=... node scripts/test-submissions.js
 const BASE = process.env.BASE_URL || "http://localhost:8080";
-const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "btp@gmail.com";
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "12345678";
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
+if (!ADMIN_EMAIL || !ADMIN_PASSWORD) {
+  console.error("Set ADMIN_EMAIL and ADMIN_PASSWORD for the test server's admin account.");
+  process.exit(1);
+}
 
 let failures = 0;
 function check(name, condition, detail = "") {

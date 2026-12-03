@@ -50,6 +50,7 @@ def header(prefix, current):
         ("home", f"{prefix}index.html", "Home"),
         ("andhra", f"{prefix}songs/andhra.html", "Andhra Songs"),
         ("telangana", f"{prefix}songs/telangana.html", "Telangana Songs"),
+        ("women", f"{prefix}women/index.html", "Women’s Songs"),
         ("instruments", f"{prefix}instruments/index.html", "Instruments"),
         ("artists", f"{prefix}artists/index.html", "Artists"),
         ("contribute", f"{prefix}contribute/index.html", "Contribute"),
@@ -106,6 +107,7 @@ def footer(prefix):
           <li><a href="{prefix}songs/andhra.html">Andhra Pradesh Songs</a></li>
           <li><a href="{prefix}songs/telangana.html">Telangana Songs</a></li>
           <li><a href="{prefix}songs/index.html">All Songs</a></li>
+          <li><a href="{prefix}women/index.html">Women’s Songs</a></li>
           <li><a href="{prefix}instruments/index.html">Instruments</a></li>
           <li><a href="{prefix}artists/index.html">Artists</a></li>
           <li><a href="{prefix}contribute/index.html">Contribute a song</a></li>
@@ -114,7 +116,8 @@ def footer(prefix):
       <div class="footer-project">
         <h4>The project</h4>
         <p class="project-title">Folk Music of Andhra Pradesh and Telangana: A Linguistic, Musical, and Cultural Study</p>
-        <p>Prof. T. K. Saroja</p>
+        <p class="project-title"><a href="{prefix}women/index.html">Women’s Voices in Telugu Folk Music: A Linguistic, Cultural and Musical Study</a></p>
+        <p>Y. Suneetha Reddy · Prof. T. K. Saroja</p>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -204,7 +207,7 @@ page(
     song_list_main(
         "Andhra", "", "Andhra Pradesh Folk Songs", "ఆంధ్రప్రదేశ్ జానపద గీతాలు",
         "",
-        '<a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../artists/index.html?region=Andhra">Andhra Pradesh artists →</a>',
+        '<a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../artists/index.html?region=Andhra">Andhra Pradesh artists →</a><a class="text-link" href="../women/index.html">Women’s songs →</a>',
         "Songs",
     ),
     ["songs.js"],
@@ -218,7 +221,7 @@ page(
     song_list_main(
         "Telangana", "", "Telangana Folk Songs", "తెలంగాణ జానపద గీతాలు",
         "",
-        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="../artists/index.html?region=Telangana">Telangana artists →</a>',
+        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="../artists/index.html?region=Telangana">Telangana artists →</a><a class="text-link" href="../women/index.html">Women’s songs →</a>',
         "Songs",
     ),
     ["songs.js"],
@@ -232,7 +235,7 @@ page(
     song_list_main(
         "", "The complete collection", "All Songs", "అన్ని జానపద గీతాలు",
         "Every song in the archive from both regions, with Telugu lyrics, transliteration, English translation and notes.",
-        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="telangana.html">Telangana songs →</a>',
+        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../women/index.html">Women’s songs →</a>',
         "Songs",
     ),
     ["songs.js"],
@@ -598,15 +601,31 @@ import sys as _sys
 _sys.path.insert(0, str(HERE))
 from language import Renderer  # noqa: E402
 
+from women import WomenRenderer  # noqa: E402
+
 _language = Renderer(prefix="")
+_home = (HERE / "home.html").read_text(encoding="utf-8").replace("{{women-kinds}}", WomenRenderer(prefix="").kinds_html())
 page(
     "index.html",
     "Telugu Folk Songs — Folk Music of Andhra Pradesh & Telangana",
     "A digital archive of folk songs from Andhra Pradesh and Telangana with Telugu lyrics, transliteration, English translation, and notes on language, music and culture.",
     "", "home",
-    _language.fill((HERE / "home.html").read_text(encoding="utf-8")),
+    _language.fill(_home),
     ["home.js"],
 )
+# ---------------------------------------------------------------- women's songs
+_women = WomenRenderer(prefix="../")
+page(
+    "women/index.html",
+    "Women’s Folk Songs | Telugu Folk Songs",
+    "Telugu women’s folk songs from Andhra Pradesh and Telangana: work songs, wedding songs, lullabies, festival, goddess, love, protest and swing songs, with lyrics, meaning and the scholarship behind them.",
+    "../", "women",
+    _women.fill((HERE / "women.html").read_text(encoding="utf-8")),
+    [],
+)
+print("women-songs.json lists", _women.write_song_map(), "songs")
+_women_notes = WomenRenderer(prefix="../")
+
 # A list of every word and the songs it was linked to, for checking the matches by hand.
 (HERE / "language-report.txt").write_text(
     "\n".join("{}\t{}".format(label, " ".join(keys) or "(none)") for label, keys in _language.report) + "\n", encoding="utf-8")
@@ -772,7 +791,10 @@ def instrument_detail(inst, instruments, prefix):
         aside.append('<section class="card"><h2 class="card-title">Quick facts</h2><div class="details-list">{}</div></section>'.format(facts_html))
     if related_html:
         aside.append('<section class="card"><h2 class="card-title">More {}</h2><div class="related-inst">{}</div></section>'.format(esc(CATEGORY_TITLE[inst["category"]].lower()), related_html))
-    aside.append('<section class="card"><h2 class="card-title">Explore</h2><div class="related-inst"><a href="index.html"><span>All instruments</span><span aria-hidden="true">→</span></a><a href="../songs/andhra.html"><span>Andhra Pradesh songs</span><span aria-hidden="true">→</span></a><a href="../songs/telangana.html"><span>Telangana songs</span><span aria-hidden="true">→</span></a></div></section>')
+    women_note = _women_notes.instrument_note(inst["id"])
+    if women_note:
+        aside.append('<section class="card inst-women"><h2 class="card-title">In women’s songs</h2><p>{}</p><a class="text-link" href="../women/index.html#music">How women’s songs are sung →</a></section>'.format(women_note))
+    aside.append('<section class="card"><h2 class="card-title">Explore</h2><div class="related-inst"><a href="index.html"><span>All instruments</span><span aria-hidden="true">→</span></a><a href="../songs/andhra.html"><span>Andhra Pradesh songs</span><span aria-hidden="true">→</span></a><a href="../songs/telangana.html"><span>Telangana songs</span><span aria-hidden="true">→</span></a><a href="../women/index.html"><span>Women’s songs</span><span aria-hidden="true">→</span></a></div></section>')
 
     aka = '<p class="inst-aka">Also known as {}</p>'.format(", ".join(other_names)) if other_names else ""
     return """

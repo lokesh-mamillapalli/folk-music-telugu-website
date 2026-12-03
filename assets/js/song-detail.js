@@ -29,6 +29,36 @@
   const LAYERS_KEY = "folkSite_lyricLayers";
   const SUMMARY_LANG_KEY = "folkSite_summaryLang";
 
+  // Songs the Women's Songs page lists under a kind of women's song (built by scripts/site/women.py).
+  async function showWomenNote(song) {
+    const slot = el("#women-note");
+    if (!slot) {
+      return;
+    }
+    let data;
+    try {
+      const response = await fetch("../assets/data/women-songs.json", { cache: "no-cache" });
+      if (!response.ok) {
+        return;
+      }
+      data = await response.json();
+    } catch {
+      return;
+    }
+    const kinds = (data.songs || {})[song.id];
+    if (!kinds || !kinds.length) {
+      return;
+    }
+    slot.innerHTML = `
+      <section class="card song-women">
+        <h2 class="card-title">Women’s songs</h2>
+        <p>Listed on the Women’s Songs page under:</p>
+        <ul>
+          ${kinds.map((kind) => `<li><a href="../${escapeHtml(data.page)}#cat-${encodeURIComponent(kind.id)}"><span>${escapeHtml(kind.en)}</span><span lang="te">${escapeHtml(kind.te)}</span></a></li>`).join("")}
+        </ul>
+      </section>`;
+  }
+
   function readPref(key, fallback) {
     try {
       return localStorage.getItem(key) || fallback;
@@ -457,6 +487,8 @@
             </div>
           </section>
 
+          <div id="women-note"></div>
+
           ${safeLinks.length ? `
           <section class="card">
             <h2 class="card-title">Source</h2>
@@ -476,6 +508,7 @@
 
     setupLyricToggles();
     setupSummaryTabs();
+    showWomenNote(song);
 
     const audio = el("#main-audio");
     const primaryAudioUrl = String(song.audioVersions[0]?.url || "").trim();

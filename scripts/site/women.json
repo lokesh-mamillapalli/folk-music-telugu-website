@@ -1,0 +1,587 @@
+{
+  "study": {
+    "title": "Women’s Voices in Telugu Folk Music: A Linguistic, Cultural and Musical Study",
+    "author": "Y. Suneetha Reddy",
+    "guide": "Prof. T. K. Saroja",
+    "kind": "B.Tech Project report"
+  },
+
+  "sources": {
+    "study": {"text": "Y. Suneetha Reddy, “Women’s Voices in Telugu Folk Music: A Linguistic, Cultural and Musical Study”, B.Tech Project report, guided by Prof. T. K. Saroja. Every section of this page draws on it. The report is not published online.", "url": null},
+    "ramaraju1958": {"text": "Biruduraju Ramaraju, <em>Telugu Janapada Geya Sahityamu</em> (Telugu folk song literature), his doctoral study, first published in the 1950s. Open Library record of the 1978 edition.", "url": "https://openlibrary.org/works/OL387515W"},
+    "ramaraju-tnm": {"text": "“Forgotten Telugu literary hero and Osmania’s first PhD: Biruduraju Rama Raju”, <em>The News Minute</em>.", "url": "https://www.thenewsminute.com/amp/story/telangana/forgotten-telugu-literary-hero-and-osmania-s-first-phd-biruduraju-rama-raju-31044"},
+    "krishnakumari": {"text": "Nayani Krishnakumari, <em>Janapada Geyalu</em>. The study cites it as <em>Janapada Geyalu: Samghika Charitra</em> (1974). Her best-known folklore work is <em>Telugu Janapada Geya Gathalu</em> (1977). Wikipedia, with a list of her works.", "url": "https://en.wikipedia.org/wiki/Nayani_Krishnakumari"},
+    "premalata1991": {"text": "Ravi Premalata, <em>Telugu Strila Chitralipi</em>, Feminist Study Circle Publications, Hyderabad, 1991, as cited in the study. We could not find an online copy or library record.", "url": null},
+    "narayanarao1991": {"text": "Velcheru Narayana Rao, “A Ramayana of Their Own: Women’s Oral Tradition in Telugu”, in Paula Richman (ed.), <em>Many Ramayanas: The Diversity of a Narrative Tradition in South Asia</em>, University of California Press, 1991. The whole book is free to read on UC Press E-Books.", "url": "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html"},
+    "manushi2006": {"text": "V. Narayana Rao, “The Song of Urmila’s Separation: Andhra Women’s Song Spotlights Ramayana’s Neglected Urmila”, <em>Manushi</em> no. 153 (2006), with his translation of the song.", "url": "https://manushi.in/the-song-of-urmilas-separation-andhra-womens-song-spotlights-ramayanas-neglected-urmila/"},
+    "reddy2018": {"text": "Prabhavati Reddy, “Bathukamma Festival and Women’s Cultural Identity in Telangana”, <em>Journal of South Indian Folk Studies</em>, 2018, as cited in the study. We could not find an online copy.", "url": null},
+    "reddy2022": {"text": "Prabhavati Reddy, “Ecology and Ritual in Telangana Women’s Folk Traditions”, <em>Indian Folklore Research Journal</em>, 2022, as cited in the study. We could not find an online copy.", "url": null},
+    "sramika2024": {"text": "“Sramika Geyalu: Vastu Samskruti” (Labour songs: material culture), <em>Auchithyam</em>, a UGC-CARE listed Telugu research journal, 2024, as cited in the study. We could not find the article itself online, so the link opens the journal’s archive.", "url": "https://www.auchithyam.com/advanced/latest/archives_new.php"},
+    "auchithyam2022": {"text": "“Strila Patalu in Telugu Folk Classification Systems”, <em>Auchithyam</em>, 2022, as cited in the study. We could not find the article itself online, so the link opens the journal’s archive.", "url": "https://www.auchithyam.com/advanced/latest/archives_new.php"},
+    "parinama2002": {"text": "“Janapada Geyalu — Parinama” (Folk songs: their evolution), in a collection of critical essays on Telugu folklore, 2002, as cited in the study. We could not find an online copy.", "url": null},
+    "janajivana2022": {"text": "“Janajivana Gitam.. Janapadam” (The song of people’s lives: folk), 2022, as cited in the study. We could not find an online copy.", "url": null},
+    "gurajada": {"text": "Gurajada Apparao, “Purnamma” (1912), from his collection <em>Mutyala Saralu</em>. Wikipedia.", "url": "https://en.wikipedia.org/wiki/Mutyala_Saralu"},
+    "vemana": {"text": "Vemana, the folk-philosopher poet of the <em>Vemana Padyalu</em>. Wikipedia.", "url": "https://en.wikipedia.org/wiki/Vemana"},
+    "swarajyam-hans": {"text": "“Mallu Swarajyam: Legend of Telangana Armed Struggle”, <em>The Hans India</em>, March 2022.", "url": "https://www.thehansindia.com/telangana/mallu-swarajyam-legend-of-telangana-armed-struggle-734149"},
+    "swarajyam-tricontinental": {"text": "“Culture and the Telugu People’s Class Struggle”, Dossier no. 80, Tricontinental: Institute for Social Research, September 2024.", "url": "https://thetricontinental.org/dossier-80-culture-and-the-telugu-peoples-class-struggle/"},
+    "vimalakka": {"text": "“Vimalakka”, Wikipedia (her troupe, the Arunodaya Samskritika Samakhya, and her part in the Telangana statehood movement).", "url": "https://en.wikipedia.org/wiki/Vimalakka"},
+    "vimalakka-tnm": {"text": "“Vimalakka’s Bathukamma song is a celebration – and a protest to save Nallamala”, <em>The News Minute</em>.", "url": "https://www.thenewsminute.com/amp/story/telangana/vimalakka-s-bathukamma-song-celebration-and-protest-save-nallamala-109743"},
+    "bathukamma": {"text": "“Bathukamma”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Bathukamma"},
+    "bathukamma-2024": {"text": "“Anxious Telangana women coin Bathukamma songs to express fear and sorrow over misery”, <em>Telangana Today</em>, 10 October 2024.", "url": "https://telanganatoday.com/anxious-telangana-women-coin-bathukamma-songs-to-express-fear-and-sorrow-over-misery"},
+    "bonalu": {"text": "“Bonalu”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Bonalu"},
+    "sammakka": {"text": "“Sammakka Saralamma Jatara”, Wikipedia (held every two years at Medaram, Mulugu district).", "url": "https://en.wikipedia.org/wiki/Sammakka_Saralamma_Jatara"},
+    "pastapur": {"text": "“Biodiversity and Food: The Millet Sisters”, UNDP India, on the Sangham women farmers of Pastapur and the Deccan Development Society.", "url": "https://www.undp.org/node/141331"}
+  },
+
+  "intro": [
+    "Women sing while they grind grain, plant paddy, churn butter and rock a cradle. They sing to welcome a bride and to send her away, to call the rain, to praise the village goddess and to march against a landlord. This section gathers those songs from Andhra Pradesh and Telangana and asks what they hold.{{cite:study}}",
+    "The study’s argument is that these songs are far more than work rhythms or decoration. They are a <strong>cultural archive</strong>: a record, kept by ear and voice, of women’s labour, feelings, rituals and knowledge that written history mostly left out. Their simple surface hides careful patterns of rhythm, repetition and group singing that let them pass from one generation to the next.{{cite:study}}",
+    "Scholars have long treated women’s songs, or <em lang=\"te\">strila patalu</em> (స్త్రీల పాటలు), as a category of their own. Biruduraju Ramaraju named it in his founding study of Telugu folk song{{cite:ramaraju1958}}, and later classifications keep it as a main category alongside devotional and narrative songs.{{cite:auchithyam2022}}"
+  ],
+
+  "categories": [
+    {
+      "id": "occupational",
+      "en": "Work songs",
+      "te": "శ్రామిక గేయాలు",
+      "roman": "Sramika Geyalu",
+      "lead": "Among the oldest women’s songs, sung while grinding and pounding grain, sowing, transplanting and carrying water. The rhythm comes from the work itself: accents fall with the turn of the grinding stone or the drop of the pestle, and the repeated lines keep a group in time and make long hours lighter.{{cite:study}}",
+      "points": [
+        {"h": "Rhythm as a tool", "text": "Singing keeps the timing, coordinates hands and bodies, eases tiredness and turns a chore into shared work."},
+        {"h": "Laughter at the grindstone", "text": "Teasing and absurd images bring relief, and let women poke fun at family hierarchies in a space where that is allowed. Ramaraju found grinding songs (<em>tirugali paatalu</em>) especially full of feeling, because women sang them in moments of relative privacy.{{cite:ramaraju1958}}"},
+        {"h": "Knowledge of the land", "text": "Field songs keep track of seasons, crop varieties, sowing, irrigation and cattle. A 2024 study of labour songs found them recording ornaments, folk medicine, local fish and farm routines that appear nowhere else.{{cite:sramika2024}}"},
+        {"h": "Work that history ignored", "text": "Grinding, fetching water and field work rarely appear in written records. In the songs they become visible, and so do the tiredness, longing and anxiety women felt while doing them. A 2002 essay notes that when manual grinding disappears, its songs fade with it.{{cite:parinama2002}}"}
+      ],
+      "examples": [
+        {
+          "title": "Maa Maamalu Vachaaru", "kind": "Rokati paata (pounding song)", "region": "Telangana",
+          "te": ["మా మామలు వచ్చారు ఏమేమి కూర?", "పందిట్లో సొరకాయ", "బర్రె తలకాయ", "మా బావలు వచ్చారు ఏమేమి కూర?", "బావిలో కప్పలు", "బల్లి పిల్లలు", "మా అన్నలు వచ్చారు ఏమేమి కూర?", "అడవి చిక్కుడు కాయ"],
+          "roman": ["Maa maamalu vachaaru ememi koora?", "Panditlo sorakaya", "Barre talakaya", "Maa baavalu vachaaru ememi koora?", "Baavilo kappalu", "Balli pillalu", "Maa annalu vachaaru ememi koora?", "Adavi chikkudu kaaya"],
+          "meaning": "Sung while pounding grain with a wooden mortar and pestle. Each verse asks what curry to cook for arriving relatives and answers with something absurd: the gourd from the pandal and a buffalo’s head for the uncles, frogs from the well and baby lizards for the brothers-in-law, wild beans for the brothers.",
+          "style": "Question and answer between a lead singer and the group, timed to the fall of the <em>rokali</em> (pestle). The comic answers land on the beat.",
+          "significance": "It turns heavy household work into shared play. The joke is aimed at the men of the family, which makes it a small, safe act of satire as well."
+        },
+        {
+          "title": "Ekkadunnavo Vaana Devuda", "kind": "Rain prayer", "region": "Telangana",
+          "te": ["ఎక్కడున్నావో వాన దేవుడా", "మా చెరువులు నింపవో వాన దేవుడా", "మా పంటలకు వాన కురిపించవో", "మా ప్రార్థనలు వినవో వాన దేవుడా"],
+          "roman": ["Ekkadunnavo vaana devuda", "Maa cheruvulu nimpavo vaana devuda", "Maa pantalaku vaana kuripinchavo", "Maa prarthanalu vinavo vaana devuda"],
+          "meaning": "Sung in times of drought by groups of women walking through the village. They ask the rain god where he is, and beg him to fill the village tanks and rain on the crops.",
+          "style": "Repetitive group singing in procession, street to street.",
+          "significance": "Women lead the community’s prayer for the harvest, showing their role as ritual performers responsible for the village’s survival."
+        },
+        {
+          "title": "Pastapur Mahila Rythula Palle Paata", "kind": "Women farmers’ song", "region": "Telangana",
+          "te": ["12 రకాల పంటలున్నాయే అమ్మలారా", "పాత పంటలే అమ్మలారా", "ఎద్దు గోదాలకు మేతలు వచ్చానే అమ్మలారా", "దున్నినాము రొప్పినాము పెంట ఎరవు లేసినాము", "కలిపి పంటలు పెట్టినామమ్మో ఓ చెమ్మలాల"],
+          "roman": ["Pannendu rakala pantalu unnaye ammalara", "Paata pantale ammalara", "Eddu godalaku methalu vachane ammalara", "Dunninaamu roppinaamu penta eravu lesinaamu", "Kalipi pantalu pettinaamammo o chemmalala"],
+          "meaning": "Sung by women farmers of Pastapur while they work. It counts twelve kinds of crops, all old varieties, and walks through ploughing, sowing, manuring and planting mixed crops together.",
+          "style": "Rhythmic group singing during sowing, weeding and harvest, keeping a shared pace in the field.",
+          "significance": "It preserves indigenous crops and farming knowledge in song. Pastapur’s women farmers, organised in sanghams with the Deccan Development Society, are known for keeping traditional millet varieties alive.{{cite:pastapur}}"
+        }
+      ],
+      "related": ["A044", "A101", "A037"],
+      "relatedNote": "Women’s work songs in the archive: fetching water from the well, daybreak in the village and women working below the tank bund."
+    },
+    {
+      "id": "celebration",
+      "en": "Festival songs",
+      "te": "పండుగ పాటలు",
+      "roman": "Panduga Paatalu",
+      "lead": "Bathukamma, Bonalu, Sankranti and the Sammakka–Sarakka Jatara give women a public stage. Here songs join music to the seasons, ritual to community identity, and ecology to devotion.{{cite:study}}",
+      "points": [
+        {"h": "A ritual women run themselves", "text": "Bathukamma has no priest and no temple. Women stack the flowers, sing and dance in circles, and the gathering is the ritual.{{cite:reddy2018}}{{cite:bathukamma}}"},
+        {"h": "Flowers as knowledge", "text": "The flowers chosen, such as <em>tangedu</em>, <em>gunugu</em> and marigold, carry medicinal, farming and seasonal meaning. The songs work as an ecological calendar.{{cite:reddy2022}}"},
+        {"h": "A tradition that keeps changing", "text": "Bathukamma songs take in new subjects such as migration, the environment and politics. In 2024, women facing eviction along the Musi and land acquisition for pharma villages sang new Bathukamma songs about their fears.{{cite:bathukamma-2024}} Reddy also notes tensions: state patronage, and the fading of the festival in cities.{{cite:reddy2018}}"},
+        {"h": "Devotion and memory", "text": "Songs for the Sammakka–Sarakka Jatara at Medaram honour tribal warrior goddesses. Sung on the pilgrimage, they are at once worship, remembrance of a shared history, and solidarity.{{cite:sammakka}}"}
+      ],
+      "examples": [
+        {
+          "title": "Okkesi Puvvesi Chandamama", "kind": "Bathukamma song", "region": "Telangana",
+          "te": ["ఒక్కేసి పువ్వేసి చందమామ", "రెండేసి పువ్వేసి చందమామ", "మూడేసి పువ్వేసి చందమామ", "బతుకమ్మ పండుగ చందమామ"],
+          "roman": ["Okkesi puvvesi chandamama", "Rendesi puvvesi chandamama", "Moodesi puvvesi chandamama", "Bathukamma panduga chandamama"],
+          "meaning": "Sung while women arrange flowers into the Bathukamma stack. Each line counts another flower placed, “one flower, moon; two flowers, moon”.",
+          "style": "Counting lines with synchronised clapping, danced in a circle around the Bathukamma.",
+          "significance": "It ties women, flowers, nature and festivity together in one of Telangana’s best-known festival songs."
+        },
+        {
+          "title": "Mahankali Ammavari Paata", "kind": "Bonalu song", "region": "Telangana",
+          "te": ["ఓయి మహంకాళి తల్లి బోనం తెచ్చాం", "లాల్ దర్వాజ అమ్మవారికి బోనం పెట్టాం", "డప్పు మోగగా ఊరు లేస్తుంది", "జయ జయ మహంకాళి తల్లి"],
+          "roman": ["Oi Mahankali thalli bonam thecham", "Laal Darwaza ammavariki bonam pettam", "Dappu mogaga ooru lesthundi", "Jaya jaya Mahankali thalli"],
+          "meaning": "Sung by women carrying decorated pots of food (<em>bonam</em>) to Goddess Mahankali, especially in the processions around temples such as Lal Darwaza in Hyderabad. “When the dappu sounds, the whole town rises.”",
+          "style": "Energetic singing over loud <a href=\"{{prefix}}instruments/dappu.html\">dappu</a> drumming in temple processions.{{cite:bonalu}}",
+          "significance": "It shows women at the centre of Bonalu worship, carrying the offering themselves."
+        },
+        {
+          "title": "Sammakka Sarakka Thallulara", "kind": "Jatara song", "region": "Telangana",
+          "te": ["సమ్మక్క సారక్క తల్లులారా", "మేడారం కొండపై నిలిచిన తల్లులారా", "మా కష్టాలు తీర్చుమని వేడుకుంటాం తల్లీ", "మా బతుకులు కాపాడమ్మ తల్లీ"],
+          "roman": ["Sammakka Sarakka thallulara", "Medaram kondapai nilichina thallulara", "Maa kashtaalu teerchumani vedukuntam thalli", "Maa bathukulu kaapaadamma thalli"],
+          "meaning": "Sung by women walking in pilgrimage to the Sammakka–Sarakka Jatara at Medaram in Mulugu district, asking the mother goddesses to end their troubles and protect their lives.",
+          "style": "Collective chanting with a simple repeated melody, so that very large crowds can sing together.",
+          "significance": "It carries the faith, struggles and solidarity of Telangana’s tribal communities, especially of the women who walk the pilgrimage."
+        }
+      ],
+      "related": ["A088", "T086", "T085", "T087", "T088", "T089", "T093"],
+      "relatedNote": "Bathukamma, Bonalu and jatara songs in the archive."
+    },
+    {
+      "id": "ritual",
+      "en": "Wedding and ritual songs",
+      "te": "పెళ్లి, ఆచార పాటలు",
+      "roman": "Pelli Paatalu",
+      "lead": "Songs that go with ceremonies: turmeric for the bride, welcoming her at the door, sending her away. Women are the keepers of these rituals. Their singing guides each step and carries the family through the change.{{cite:study}} Ramaraju counted wedding songs (<em>pelli paatalu</em>) among the three main kinds of women’s songs.{{cite:ramaraju1958}}",
+      "points": [
+        {"h": "Turmeric and a circle of women", "text": "In the <em>nalugu</em> ceremony the women gather round the bride with turmeric (<em>pasupu</em>), a sign of purity, fertility and good fortune. Elder women lead, kinship ties are renewed, and knowledge passes on by ear."},
+        {"h": "Easing a hard moment", "text": "The songs comfort the bride, ease tension and tell everyone what to do next, mixing tenderness, humour, advice and grief."},
+        {"h": "Grief said aloud", "text": "Marriage meant leaving the family home. Farewell songs let fear and sorrow be voiced in public, and the slow group singing turns one woman’s grief into everyone’s."},
+        {"h": "A lesson in custom", "text": "Young women learn wedding customs, family duties and gender roles by singing along, not from written instructions."}
+      ],
+      "examples": [
+        {
+          "title": "Nalugu Pettare Vadinaku", "kind": "Nalugu (turmeric) song", "region": "Telangana",
+          "te": ["నలుగు పెట్టరే వదినకు", "పసుపు నలుగు పెట్టరే", "పచ్చకర్పూరం అరగేసి", "పైడి నలుగు పెట్టరే"],
+          "roman": ["Nalugu pettare vadinaku", "Pasupu nalugu pettare", "Pachha karpooram aragesi", "Paidi nalugu pettare"],
+          "meaning": "Sung while turmeric paste is rubbed on the bride before the wedding: “Put the nalugu on our sister-in-law, turmeric nalugu; grind in green camphor and put on the golden nalugu.”",
+          "style": "Group singing with clapping, in a circle around the bride.",
+          "significance": "It puts female kinship at the centre of the wedding: the women of the family prepare and bless the bride together."
+        },
+        {
+          "title": "Kotha Pellikuthura", "kind": "Door song", "region": "Telangana",
+          "te": ["కొత్త పెళ్లికూతురా లోపలికి రావే", "కన్నతల్లిని వదిలి వచ్చిన కూతురా", "ఈ ఇల్లే నీ ఇల్లు అనుకో తల్లీ", "ఈ అమ్మే నీ అమ్మ అనుకో చెల్లీ"],
+          "roman": ["Kotha pellikuthura lopaliki raave", "Kannathallini vadili vachina kuthura", "Ee ille nee illu anuko thalli", "Ee amme nee amma anuko chelli"],
+          "meaning": "Sung by the groom’s family as the new bride enters her new home: “Daughter who left your own mother, think of this house as yours, this mother as your mother.”",
+          "style": "Gentle group singing with repeated phrases and clapping at the doorway.",
+          "significance": "Women welcome another woman into the household, offering support and sisterhood at a frightening moment."
+        },
+        {
+          "title": "Amma Ninnu Vadili", "kind": "Bride’s farewell song", "region": "Telangana",
+          "te": ["అమ్మా నిన్ను వదిలి వెళ్తున్నా", "ఆకాశమంత దుఃఖం ఉన్నా", "నాన్న చేయి వదిలితే", "నా చేయి ఎవరు పట్టుకుంటారు తల్లీ"],
+          "roman": ["Amma ninnu vadili velthunna", "Aakashamantha dukham unna", "Nanna cheyi vadilithe", "Naa cheyi evaru pattukuntaru thalli"],
+          "meaning": "Sung as the bride leaves her parents’ home: “Mother, I am leaving you, with sorrow as wide as the sky. If I let go of father’s hand, who will hold mine?”",
+          "style": "Slow, emotional group singing, often with tears and shared expressions of grief.",
+          "significance": "It gives the bride her own voice, and shows how the ritual helps a family live through separation."
+        }
+      ],
+      "related": ["A073", "A072", "A074", "A075", "A076", "A078", "A079", "A080", "A054", "A081"],
+      "relatedNote": "Wedding songs in the archive, most of them sung by women: the nalugu, waking and teasing the new bride, feeding the in-laws, and the bride’s mother handing over her daughter."
+    },
+    {
+      "id": "challenge",
+      "en": "Songs of complaint and resistance",
+      "te": "సవాలు, ప్రతిఘటన పాటలు",
+      "roman": "Savaalu Paatalu",
+      "lead": "Songs of hardship inside the household: an unhappy marriage, a harsh mother-in-law, endless work. The resistance in them is rarely open. It is coded in story, metaphor, irony and dialogue, which protected the singer while still saying what she felt.{{cite:study}}",
+      "points": [
+        {"h": "Saying it indirectly", "text": "Where women could not criticise husbands or in-laws openly, they told a story, used an image, or put words in a character’s mouth. Singing as a group meant no single woman stood exposed."},
+        {"h": "Deference on the surface", "text": "A work song in which a daughter-in-law addresses her mother-in-law sounds respectful, but the group setting leaves room for quiet assertion. The study calls this <strong>negotiated agency</strong>.{{cite:auchithyam2022}}"},
+        {"h": "Naming the burden", "text": "The songs expose unequal housework, silent endurance and the duty to keep the peace, and by singing about them women made private pain a shared understanding."}
+      ],
+      "examples": [
+        {
+          "title": "Kalavari Kodalu", "kind": "Narrative song", "region": "Andhra Pradesh",
+          "te": ["కలవారి కోడలు కలికి కామాక్షి", "కడుగుచున్నది పప్పు కడవలో పోసి", "అంతలో వచ్చెను ఆమె పెద్దన్న", "కాళ్ళకు నీళ్ళిచ్చి కన్నీళ్ళు నింపె"],
+          "roman": ["Kalavari kodalu kaliki Kaamakshi", "Kaduguchunnadi pappu kadavalo posi", "Anthalo vachchenu aame peddanna", "Kallaku neellichchi kannillu nimpe"],
+          "meaning": "Kamakshi, the daughter-in-law of a wealthy house, is washing lentils in a pot when her elder brother arrives. She gives him water for his feet, and her eyes fill with tears.",
+          "style": "Narrative singing with a simple, sad melody, told like a story at women’s gatherings.",
+          "significance": "Without a word of complaint, the song shows a married woman’s loneliness and the bond with her birth family she has had to leave."
+        },
+        {
+          "title": "Attho O Attha", "kind": "Daughter-in-law’s song", "region": "Telangana",
+          "te": ["అత్తో ఓ అత్తా వినమ్మా మాటా", "ఇంటిపని చేస్తా ఉదయం సాయంత్రం", "నన్నెందుకు తిట్టావమ్మా అత్తా", "నా మనసు బాధపడుతోంది అత్తా"],
+          "roman": ["Attho oo attha vinamma maata", "Intipani chestha udayam saayantram", "Nannenduku tittavamma attha", "Naa manasu baadhapaduthondi attha"],
+          "meaning": "A daughter-in-law speaks straight to her mother-in-law: “I do the housework morning and evening. Why did you scold me? My heart is hurting.”",
+          "style": "Conversational narrative singing with repeated melodic phrases.",
+          "significance": "It voices the tensions of the joint family and gives women a sanctioned way to protest harsh treatment."
+        }
+      ],
+      "related": ["T013", "T020", "T053", "T026", "T014"],
+      "relatedNote": "Mother-in-law and daughter-in-law songs in the archive, some comic and some painful."
+    },
+    {
+      "id": "life-stage",
+      "en": "Songs of a woman’s life",
+      "te": "జీవిత దశల పాటలు",
+      "roman": "Jeevitha Dashala Paatalu",
+      "lead": "Songs that follow a woman from childhood through girlhood, marriage, motherhood and old age. Together they read like a musical life story, preserving private feelings that formal records skip.{{cite:study}} Women’s songs cover the whole span of women’s lives, a point a 2022 essay makes too.{{cite:janajivana2022}}",
+      "points": [
+        {"h": "One feeling running through", "text": "Childhood joy, the change of adolescence, separation at marriage, adjusting to a new home, a mother’s love and the endurance of later years."},
+        {"h": "Instruction as well as feeling", "text": "Each stage’s songs also teach what is expected at that stage. Krishnakumari grouped them as “life-stage songs” in her classification.{{cite:krishnakumari}}"}
+      ],
+      "examples": [],
+      "related": ["A062", "T012", "A054", "A080", "A063"],
+      "relatedNote": "In the archive, these songs follow the same path: a blessing over a baby, a young wife’s pregnancy cravings, a bride sent to her new home, a mother parting with her daughter, and grandchildren thanking their grandmother."
+    },
+    {
+      "id": "daily-life",
+      "en": "Songs of daily life",
+      "te": "దైనందిన జీవన పాటలు",
+      "roman": "Roju Vaari Paatalu",
+      "lead": "Songs woven into the household day: churning butter, drawing rangoli, cooking, measuring grain, fetching water. The music is part of the chore, its beat matching the churning stick or the measure.{{cite:study}}",
+      "points": [
+        {"h": "An archive of the ordinary", "text": "Household practice, food, seasonal custom and the objects of domestic life, all of which formal history leaves out, survive in these songs."},
+        {"h": "Rhythm and routine", "text": "The beat follows the motion: churning, measuring, drawing a rangoli together."}
+      ],
+      "examples": [
+        {
+          "title": "Suvvi Suvvi Suvvalamma", "kind": "Butter-churning song", "region": "Andhra Pradesh",
+          "te": ["సువ్వి సువ్వి సువ్వాలమ్మా", "వెన్న తీసి పెట్టమ్మా", "పొద్దున లేచి చేసే పని", "సువ్వి సువ్వి అమ్మా"],
+          "roman": ["Suvvi suvvi suvvalamma", "Venna teesi pettamma", "Podduna lechi chese pani", "Suvvi suvvi amma"],
+          "meaning": "Sung while churning curd into butter in the early morning. <em>Suvvi</em> copies the swish of the churning stick through the curd.",
+          "style": "Short repeated lines kept in time with the churning.",
+          "significance": "Daily housework becomes music. The sound-word <em>suvvi</em> keeps both the rhythm and the memory of the task."
+        },
+        {
+          "title": "Gobbiyallo Gobbiyallo", "kind": "Sankranti song", "region": "Andhra Pradesh",
+          "te": ["గొబ్బియల్లో గొబ్బియల్లో గొబ్బియల్లో", "సంక్రాంతి పండగొచ్చె గొబ్బియల్లో", "సీత దేవి వాకిట వేసిన గొబ్బియల్లో", "మణిక్యాల ముగ్గులు వేసి గొబ్బియల్లో", "ఆ ముగ్గుల మీద మల్లె పూలు గొబ్బియల్లో", "రంగు రంగుల ముగ్గులు వేసి గొబ్బియల్లో"],
+          "roman": ["Gobbiyallo gobbiyallo gobbiyallo", "Sankranthi pandagochche gobbiyallo", "Seetha devi vaakita vesina gobbiyallo", "Manikyala muggulu vesi gobbiyallo", "Aa muggula meeda malle poolu gobbiyallo", "Rangu rangula muggulu vesi gobbiyallo"],
+          "meaning": "Sung while making <em>gobbemmalu</em> (dung cones decorated with flowers) and drawing rangoli at the doorstep for Sankranti: jewelled patterns, jasmine laid on top, colour after colour.",
+          "style": "Group singing with the refrain <em>gobbiyallo</em> closing every line.",
+          "significance": "Festival preparation, decoration and devotion become one shared art."
+        },
+        {
+          "title": "Okkokka Biyyapu Ginja", "kind": "Harvest song", "region": "Telangana",
+          "te": ["ఒక్కొక్క బియ్యపు గింజ గౌరమ్మ", "ఒంటి చుట్టూ కోట కట్టి గౌరమ్మ", "దాంతో నేనొచ్చి దాన నేనొచ్చి", "నీ మొక్కు చెల్లించి నీ సేవ చేయించి", "పండగ ఆదివారమే గౌరమ్మ", "బచన కొలతమే గౌరమ్మ"],
+          "roman": ["Okkokka biyyapu ginja Gowramma", "Onti chuttu kota gatti Gowramma", "Daantho nenochi daana nenochi", "Nee mokku chellinchi nee seva cheyinchi", "Pandaga aadivaarame Gowramma", "Bachana kolatame Gowramma"],
+          "meaning": "Sung while measuring and storing rice after the Sankranti harvest, offering the grains to Goddess Gowramma and fulfilling a vow.",
+          "style": "Simple rhythmic singing with repeated devotional phrases, kept up through the measuring.",
+          "significance": "Farming, devotion and women’s housework meet: counting grain becomes a ritual."
+        }
+      ],
+      "related": ["A044", "A101", "A028"],
+      "relatedNote": "In the archive: women fetching water, a village waking at dawn, and a wife’s month-by-month list of the work and festivals of her year."
+    },
+    {
+      "id": "lullabies",
+      "en": "Lullabies",
+      "te": "లాలి / జోల పాటలు",
+      "roman": "Laali / Jola Paatalu",
+      "lead": "Among the oldest and most intimate women’s songs, sung by mothers, grandmothers and aunts while rocking a baby in the <em>uyyala</em> (cradle). A child’s first singer, storyteller and teacher is a woman.{{cite:study}} Ramaraju listed lullabies first among women’s songs{{cite:ramaraju1958}}, and Krishnakumari read in them the emotion of <em>vatsalya</em>, parental tenderness.{{cite:krishnakumari}}",
+      "points": [
+        {"h": "A first lesson", "text": "Long before school, lullabies teach language, rhythm, myth, kinship and the names of gods, birds and family members."},
+        {"h": "More than tenderness", "text": "Some lullabies mix affection with playful threats and the mother’s own tiredness, showing the inner life of the woman singing as well as the child’s world."}
+      ],
+      "examples": [
+        {
+          "title": "Hovi Hovi Rangayya", "kind": "Lullaby", "region": "Telangana",
+          "te": ["హోవి హోవి రంగయ్యా హోవలు పాడే రంగయ్యా", "కావేటి రంగయ్యా కంటికి నిద్ర తెవయ్యా", "చిలకాలు మన ఇంటి చిన్న బిడ్డాలు", "హంసాలు మన ఇంటి ఆడ బిడ్డాలు", "కోయిలా మా ఇంటి కొత్త కోడాలు"],
+          "roman": ["Hovi hovi rangayya hovalu paade rangayya", "Kaaveti rangayya kantiki nidra tevayya", "Chilakaalu mana inti chinna biddaalu", "Hamsaalu mana inti aada biddaalu", "Koyilaa maa inti kottha kodaalu"],
+          "meaning": "The mother calls the child Rangayya, a name of Vishnu, and asks him to bring sleep. Then she names the household as birds: the little sons are parrots, the daughters are swans, the new daughter-in-law is a cuckoo.",
+          "style": "Soft singing on the soothing, wordless <em>hovi hovi</em>, a hallmark of Telangana lullabies.",
+          "significance": "The family is mapped into the song, so the child learns who belongs to the house before learning to speak."
+        },
+        {
+          "title": "Nidurapo Nidurapo", "kind": "Lullaby", "region": "Telangana",
+          "te": ["నిదురపో నిదురపో నీలి వచ్చింది", "నీటి వంకము కింద బూచి వచ్చింది", "బూచి వాడా రారా బుట్టాలు కొని", "బుట్టిలో మా పాపాను పట్టుకొని పోరా", "కొండ కిందా రెండు గోదుమ చెట్లు", "కోసే వారెవ్వరు లేక కొండ పోదువాయ"],
+          "roman": ["Nidurapo nidurapo neeli vachchindi", "Neeti vankamu kinda boochi vachchindi", "Boochi vaada raara buttaalu koni", "Buttilo maa paapanu pattukoni poraa", "Konda kindaa rendu godhooma chetlu", "Kosevaarevaru leka konda poduvaaya"],
+          "meaning": "“Sleep, sleep, the bogeyman has come from under the stream.” The mother jokingly invites the <em>boochi</em> to carry the wakeful baby off in a basket. Then the song drifts to two wheat plants at the foot of a hill with no one to harvest them, an image of her own tiredness.",
+          "style": "A simple repeated melody that falls softly, as if sinking into sleep.",
+          "significance": "Affection, playful fear and exhaustion sit side by side: an honest picture of caring for a child."
+        }
+      ],
+      "related": ["A007", "A014", "A062"],
+      "relatedNote": "Lullabies in the archive, including one that rocks the child with the story of Sita."
+    },
+    {
+      "id": "protest",
+      "en": "Revolutionary and protest songs",
+      "te": "విప్లవ / ఉద్యమ పాటలు",
+      "roman": "Viplava / Udyama Paatalu",
+      "lead": "In Telangana, women carried folk song out of the house and into village meetings, processions and political campaigns, from the anti-feudal armed struggle of the 1940s to the statehood movement. They sang, composed, organised and spread the message.{{cite:study}}",
+      "points": [
+        {"h": "Old tunes, new words", "text": "Activists did not invent new music. They set political ideas to Bathukamma songs, work songs and narrative tunes that villagers already knew, which made the message familiar and moving.{{cite:swarajyam-tricontinental}}"},
+        {"h": "Politics through feeling", "text": "Women’s protest songs speak through motherhood, land, hunger and family suffering, so the struggle feels personal."},
+        {"h": "Mallu Swarajyam", "text": "A leader of the Telangana armed struggle, she toured villages drawing people to the movement with folk songs in the Telangana dialect.{{cite:swarajyam-hans}} She later recalled women and Dalit labourers singing through the night as they husked rice.{{cite:swarajyam-tricontinental}}"},
+        {"h": "Vimalakka", "text": "A balladeer whose troupe, the Arunodaya Samskritika Samakhya, sang for the statehood movement.{{cite:vimalakka}} She keeps a raw Telangana folk voice rather than a classical or film style, and has turned Bathukamma songs into protest too, as in her song against uranium mining in the Nallamala forest.{{cite:vimalakka-tnm}}"}
+      ],
+      "examples": [
+        {
+          "title": "Puttadi Bomma Poornamma", "kind": "Narrative song against child marriage", "region": "Telangana",
+          "credit": "The study traces this song to Gurajada Apparao’s poem “Purnamma” (1912){{cite:gurajada}} and links it with Mallu Swarajyam’s campaigns among women in the 1940s and 1950s.",
+          "te": ["పూర్ణమ్మ పూర్ణమ్మ పుట్టాడి బొమ్మ", "పెళ్ళికి పిలిచారు పోదాం పదమ్మ", "చిన్నారి పూర్ణమ్మ చిన్నదాన్ని నేను", "పెళ్ళేమిటి నాకింకా పిల్లనే నేను"],
+          "roman": ["Poornamma Poornamma puttadi bomma", "Pellikki pilichaaru podaam padamma", "Chinnaari Poornamma chinnaddaanni nenu", "Pellemiti naakinkaa pillanee nenu"],
+          "meaning": "Poornamma, a “golden doll” of a girl, is called to her wedding. “I am still small. What marriage? I am only a child.” The story of a girl forced into child marriage became a campaign song against child marriage and for girls’ education.",
+          "style": "A plain narrative tune made for singing together without instruments, at village meetings and in processions.",
+          "significance": "It links one girl’s suffering to the wider fight against feudal power and patriarchy."
+        },
+        {
+          "title": "Nala Nalla Regalla", "kind": "Telangana movement song", "region": "Telangana",
+          "credit": "Sung by Vimalakka.{{cite:vimalakka}}",
+          "te": [], "roman": [],
+          "lyricsNote": "This is a recent composition, so its lyrics are not reproduced here.",
+          "meaning": "The song compares resistance spreading across Telangana to wild <em>rega</em> berries ripening in all four directions, and calls Telangana a mother whose children have risen to fight for their land.",
+          "style": "Sung in a raw Telangana folk voice with little ornament. Its directness is its force.",
+          "significance": "It carries the tradition of women using folk song for politics into the statehood movement."
+        }
+      ],
+      "related": ["T002", "T004", "T094", "T003"],
+      "relatedNote": "Movement and protest songs in the archive."
+    },
+    {
+      "id": "goddess",
+      "en": "Village goddess songs",
+      "te": "గ్రామదేవత పాటలు",
+      "roman": "Grama Devata Paatalu",
+      "lead": "Songs to the mother goddesses of the village: Pochamma, Yellamma, Gangamma, Poleramma and others. Unlike temple worship run by priests, this worship belongs to the community and is kept going mostly by women, who organise the rituals, lead processions, prepare offerings and sing.{{cite:study}}",
+      "points": [
+        {"h": "Sacred water and land", "text": "Gangamma is worshipped at tanks, wells and rivers. The songs make holy the resources a village cannot live without."},
+        {"h": "Prayers against fear", "text": "These traditions grew in villages exposed to epidemics, drought and failed harvests. The songs ask for protection for children, crops and cattle."},
+        {"h": "Dignity for the excluded", "text": "Yellamma (Renuka) songs matter especially to labouring, lower-caste and marginalised women, giving them a ritual voice outside the hierarchy of the temple."}
+      ],
+      "examples": [
+        {
+          "title": "Pochamma Mokku", "kind": "Vow song", "region": "Telangana",
+          "te": ["పోచమ్మ తల్లీ వినుమా మొరను", "మా మొక్కులు తీర్చుమా తల్లీ", "ఊరిని కాపాడే అమ్మా పోచమ్మా", "నీ చేతిలో ఉంది మా బతుకమ్మా"],
+          "roman": ["Pochamma thalli vinuma moranu", "Maa mokkulu teerchumaa thalli", "Oorini kaapaade amma Pochamma", "Nee chethilo undhi maa bathukamma"],
+          "meaning": "Sung at the Pochamma festival, as women offer turmeric and neem leaves and fulfil vows made in times of illness. “Pochamma, protector of the village, our lives are in your hands.”",
+          "style": "Group singing over <a href=\"{{prefix}}instruments/dappu.html\">dappu</a> beats in processions around the shrine, the tempo rising with the ritual.",
+          "significance": "Prayer, vow and village ritual in one, led by women for the whole community."
+        },
+        {
+          "title": "Yellamma Thalli Paata", "kind": "Devotional song", "region": "Telangana",
+          "te": ["యెల్లమ్మ తల్లి యెల్లమ్మ", "రేణుకాదేవి తల్లి యెల్లమ్మ", "కాళ్ళకు గజ్జెలు కట్టిందీ తల్లి", "నీ సేవకు వచ్చాను యెల్లమ్మా"],
+          "roman": ["Yellamma thalli Yellamma", "Renukadevi thalli Yellamma", "Kaallaku gajjelu katthindi thalli", "Nee sevaku vachchaanu Yellammaa"],
+          "meaning": "Sung at Yellamma festivals, especially among weaving and farming communities: “I have tied bells to my feet and come to serve you, Yellamma.”",
+          "style": "Call and response: a woman leads, the group answers, with <a href=\"{{prefix}}instruments/andelu.html\">ankle bells</a> and drums.",
+          "significance": "It gives lower-caste women in particular a strong, respected ritual voice."
+        },
+        {
+          "title": "Gangamma Paata", "kind": "Water goddess song", "region": "Telangana",
+          "te": ["గంగమ్మ తల్లీ నీళ్ళు ఇయ్యవే", "మా చెరువులు నింపవే గంగమ్మా", "పసుపు కుంకుమ తీసుకో తల్లీ", "మా ఊరిని కాపాడు గంగమ్మా"],
+          "roman": ["Gangamma thalli neellu iyyave", "Maa cheruvulu nimpave Gangamma", "Pasupu kunkuma teesuko thalli", "Maa oorini kaapaadu Gangamma"],
+          "meaning": "Sung near ponds, tanks, rivers and wells, offering turmeric and kumkum to the water goddess, above all in drought and the dry summer months.",
+          "style": "Slow devotional singing at the water’s edge, sometimes touching or dipping hands in the water.",
+          "significance": "Fetching water, a daily chore, becomes a sacred act for the good of the village."
+        }
+      ],
+      "related": ["T029", "T085", "T090", "T087", "T088", "T091", "T092"],
+      "relatedNote": "Songs to Yellamma and Maisamma in the archive."
+    },
+    {
+      "id": "love",
+      "en": "Love songs",
+      "te": "ప్రేమ పాటలు",
+      "roman": "Prema Paatalu",
+      "lead": "Where a woman could not openly speak of desire, a song could. Folk love songs keep women’s own voices in a way that courtly love poetry, mostly written by men, did not: longing, admiration, waiting and separation.{{cite:study}}",
+      "points": [
+        {"h": "The <em>bava</em>", "text": "The <em>bava</em>, a cross-cousin and natural marriage match, is the accepted figure of romance. Calling out “<em>bavayo</em>” let a woman address her longing directly without breaking any rule."},
+        {"h": "Nature as a language of feeling", "text": "Rivers, moonlight, flowers, birds and rain carry the emotion."},
+        {"h": "Ornaments that sing", "text": "Bangles, silk saris, anklets and waist chains appear again and again. In {{song:T018}} the jingle of bangles becomes rhythm, romance and identity all at once."}
+      ],
+      "examples": [
+        {
+          "title": "Lachhuvamma", "kind": "Love song", "region": "Andhra Pradesh",
+          "te": [], "roman": [],
+          "lyricsNote": "We could not confirm that this song is traditional, so its lyrics are not reproduced here.",
+          "meaning": "Praises a young woman, Lachhuvamma, through nature: her voice as sweet as wild berries, her smile a flash of silver lightning, her beauty like full moonlight falling on a flowing stream.",
+          "style": "A gentle call and response in which the group answers “Lachhuvammo” after each line. The flowing rhythm follows the water imagery.",
+          "significance": "Women praise another woman’s beauty together, in a space of affection the community accepted."
+        },
+        {
+          "title": "Sinna Sinna Sinthala Bavayo", "kind": "Love song", "region": "Telangana",
+          "te": [], "roman": [],
+          "lyricsNote": "We could not confirm that this song is traditional, so its lyrics are not reproduced here.",
+          "meaning": "A young woman calls her <em>bava</em> to come now that she has dressed in a silk sari. She tells him she cannot eat or sleep and does not know what she would be without him.",
+          "style": "A lively, urgent rhythm. The repeated “<em>bavayo</em>” makes it sound like talk, not formal poetry.",
+          "significance": "Through the <em>bava</em> figure, a woman says openly what she feels."
+        },
+        {
+          "title": "O Chinnadana", "kind": "Love song", "region": "Andhra Pradesh",
+          "te": [], "roman": [],
+          "lyricsNote": "We could not confirm that this song is traditional, so its lyrics are not reproduced here.",
+          "meaning": "Praises a young woman by linking her charm to towns of Andhra such as Bandaru and Guntur, so that the beloved stands for the land itself.",
+          "style": "Upbeat and rhythmic, with repeated place names that invite the audience to join in at festivals.",
+          "significance": "Admiration for women becomes part of public celebration in the village."
+        }
+      ],
+      "related": ["T025", "T052", "A061", "T018"],
+      "relatedNote": "Love songs in the archive. In two of them the woman takes the lead, showing off her beauty to her bava or welcoming him home."
+    },
+    {
+      "id": "children",
+      "en": "Children’s play songs",
+      "te": "పిల్లల ఆట పాటలు",
+      "roman": "Pillala Ata Paatalu",
+      "lead": "Children sing them, but women made, taught and passed them on: mothers, grandmothers and elder sisters. Through games, the songs teach rhythm, cooperation and a surprising amount about the land.{{cite:study}}",
+      "points": [
+        {"h": "Women as teachers", "text": "Long before schools reached villages, these songs were a child’s first lessons in rhythm, story, teamwork and belonging."},
+        {"h": "Learning the land by play", "text": "The songs name monsoon seasons, crops, flowers, ponds, wells, trees and tools, an environmental education in song."}
+      ],
+      "examples": [
+        {
+          "title": "Kaapu Pillala Manasu Kadilipoyindi", "kind": "Sowing game song", "region": "Andhra Pradesh",
+          "te": ["కాపు పిల్లల మనసు కదిలిపోయింది", "అటకమేడ గంప అందుకోవయ్యా", "విత్తనాలు దేసి విరజిమ్మవయ్యా", "మృగశిర కార్తిలో ముంచెత్తు వన"],
+          "roman": ["Kaapu pillala manasu kadilipoyindi", "Atakameda gampa andukovayya", "Vittanalu deesi virajimmavayya", "Mrugashira kaartilo munchettu vana"],
+          "meaning": "From coastal Andhra farming families, sung in the <em>Mrugashira</em> season when the first monsoon rain comes and sowing begins. Children act out taking the seed basket down from the loft and scattering the seed.",
+          "style": "A fast chant. Children fling their arms wide on <em>virajimmavayya</em> (“scatter it”), and clap and stamp like rain on dry earth.",
+          "significance": "Children learn the farming calendar, seed storage and the dependence on rain just by playing."
+        },
+        {
+          "title": "Kunta Mungitiki Rayudu Ranga", "kind": "Flower game song", "region": "Telangana",
+          "te": ["కుంట మూంగిటికి రాయుడు రంగ", "కుసుమ పూ వాసనకు కుంట దారెల్లె", "కుంట మూంగిటికి రాయుడు రంగ", "మల్లె పూ వాసనకు మారుడు రెల్లె", "చెరువు మూంగిటికి రాయుడు రంగ", "సెనగ పూ వాసనకు చెరువు దారెల్లె", "దాయి మూంగటికి రాయుడు రంగ", "బంటి పూ వాసనకు బాయి దారెల్లె"],
+          "roman": ["Kunta mungitiki Rayudu Ranga", "Kusuma poo vasanaku kunta darellee", "Kunta mungitiki Rayudu Ranga", "Malle poo vasanaku maarudu rellee", "Cheruvu mungitiki Rayudu Ranga", "Senaga poo vasanaku cheruvu darellee", "Daayi mungitiki Rayudu Ranga", "Banti poo vasanaku baayi darellee"],
+          "meaning": "Sung by girls near ponds, tanks and wells. One child plays “Rayudu Ranga” and moves toward each water source, drawn by the scent of safflower, jasmine, chickpea flower and marigold.",
+          "style": "Very repetitive, changing only the flower and the water in each verse, and speeding up into a running game.",
+          "significance": "Children learn where the village’s water is, which is useful knowledge and a safety lesson too."
+        },
+        {
+          "title": "Oliya Oliyo", "kind": "Hiding game song", "region": "Telangana",
+          "te": ["ఓలియా ఓలియో ఓలియా రవ్వెలు గాలవాడ", "రారా పోలిగాడా", "తూర్పున ఒక వన తుమ్మెదలమూట", "పడమట ఒక వన పట్టి కురవంగ", "ఈ వన ఆ వన ఏకజాడి వన", "ఎవాలి చేనుకు ఏడ వనలాయ్యే"],
+          "roman": ["Oliya oliyo oliya ravvelu galavada", "Rara poligada", "Toorpuna oka vana tummeda lamoota", "Padamata oka vana patti kuravanga", "Ee vana aa vana ekajadi vana", "Evali chenuku eda vanalayye"],
+          "meaning": "Goes with hide-and-seek among the fields. The words follow rain falling in the east and in the west, over crops and paths, as the children scatter and hide.",
+          "style": "Fast and energetic, with gestures on “east” and “west” that teach direction.",
+          "significance": "The song keeps a child’s map of rural Telangana: fields, crops and the lie of the land."
+        },
+        {
+          "title": "Aa Marrisettu Kinda", "kind": "Song under the banyan", "region": "Telangana",
+          "te": [], "roman": [],
+          "lyricsNote": "We could not confirm that this song is traditional, so its lyrics are not reproduced here.",
+          "meaning": "Remembers games and songs shared beneath the village <em>marri</em> (banyan) tree, a gathering place where travellers rested and children played.",
+          "style": "Slow and nostalgic, often sung while resting after play. Older girls begin and the younger ones join in.",
+          "significance": "Children learn their place in the shared life of the village."
+        }
+      ],
+      "related": [],
+      "relatedNote": ""
+    },
+    {
+      "id": "humour",
+      "en": "Humorous and satirical songs",
+      "te": "హాస్య పాటలు",
+      "roman": "Hasya Paatalu",
+      "lead": "Teasing, exaggeration, irony and mockery about everyday life. Where women could not criticise husbands, in-laws or elders directly, laughter could, and shared laughter turned private frustration into common understanding.{{cite:study}}",
+      "points": [
+        {"h": "Mocking the household hierarchy", "text": "The grinding song in <a href=\"#cat-occupational\">Work songs</a> above, with its frogs and lizards served to the men of the family, makes the workplace a space of collective laughter."},
+        {"h": "Comic exaggeration", "text": "Impossible meals, absurd swagger and self-important village characters turn ordinary behaviour into comedy."}
+      ],
+      "examples": [
+        {
+          "title": "Mandenta Pothande Elamanda", "kind": "Shepherd satire", "region": "Telangana",
+          "te": [], "roman": [],
+          "lyricsNote": "We could not confirm that this song is traditional, so its lyrics are not reproduced here.",
+          "meaning": "Mocks a young shepherd boy, Elamanda, who struts with the herd in a bright scarf, a blanket on his bare back and creaking leather sandals, full of self-importance. It ends with wolves fleeing from nothing but his shout.",
+          "style": "A brisk call and response: the lead sings each line and the group answers “<em>elamanda</em>”, building comic rhythm.",
+          "significance": "Affectionate rather than harsh, the satire bonds the community in shared laughter and keeps pastoral storytelling alive."
+        }
+      ],
+      "related": ["A001", "A085", "T035", "T013"],
+      "relatedNote": "Comic songs in the archive, including a quick-witted wife answering a jealous husband."
+    },
+    {
+      "id": "swing",
+      "en": "Swing songs",
+      "te": "ఉయ్యాల పాటలు",
+      "roman": "Uyyala Paatalu",
+      "lead": "Sung by women and girls on rope swings tied to banyan, tamarind or mango trees, especially in the rainy month of Shravan and at Nagula Panchami. The swing’s motion and the song’s rhythm are one.{{cite:study}}",
+      "points": [
+        {"h": "The season of the swing", "text": "Shravan stands for green growth, fertility and devotion. Women gather in groups and take turns on the swing, singing of rain, flowers, snakes and the village."},
+        {"h": "Snakes as kin", "text": "Many swing songs belong to Nagula Panchami, the serpent festival. The serpent goddess is dressed in jewels and silk, like the women themselves, and the snake is spoken to as family."},
+        {"h": "Tied to a living tree", "text": "Because the swing hangs from a tree, the songs link the body, nature and celebration."}
+      ],
+      "examples": [
+        {
+          "title": "Nagula Panchami Naadu Uyyalo", "kind": "Nagula Panchami swing song", "region": "Telangana",
+          "te": ["నాగుల పంచమి నాడు ఉయ్యాలో", "నరులొక్కపొద్దు ఉయ్యాలో", "మా ఇంట్ల నాగరాణి ఉయ్యాలో", "దశిమొక్కాపొద్దు ఉయ్యాలో", "ముత్యాల బండెక్కి ఉయ్యాలో", "ముని జలకమాడె ఉయ్యాలో"],
+          "roman": ["Nagula Panchami naadu uyyalo", "Narulokka poddu uyyalo", "Maa intla Nagaraani uyyalo", "Dashimokka poddu uyyalo", "Mutyala bandekki uyyalo", "Muni jalakamaade uyyalo"],
+          "meaning": "Praises the Nagaraani (serpent queen) on Nagula Panchami: people fast, and she rides a pearl cart and takes a sacred bath, her jewels and silks described like a village woman’s festive preparations.",
+          "style": "A slow sway, with <em>uyyalo</em> after every line, like the swing going back and forth.",
+          "significance": "On Nagula Panchami women traditionally set aside grinding work, and the swing song becomes the centre of the celebration."
+        },
+        {
+          "title": "Usirika Chettu Kinda Uyyalo", "kind": "Bathukamma swing song", "region": "",
+          "te": ["ఉసిరిక చెట్టు కింద ఉయ్యాలో", "పాసిరిక పాము ఉయ్యాలో", "ఆ పాము నన్ను చూచి ఉయ్యాలో", "పడ యేత్తింది ఉయ్యాలో", "పడగ యేత్తకు నాగ ఉయ్యాలో", "పగరాలు నే కాను ఉయ్యాలో"],
+          "roman": ["Usirika chettu kinda uyyalo", "Pasirika paamu uyyalo", "Aa paamu nannu choochi uyyalo", "Pada yethindi uyyalo", "Padaga yetthaku naaga uyyalo", "Pagaraalu nee kaanu uyyalo"],
+          "meaning": "A girl swinging under a gooseberry tree meets a snake that raises its hood. “Don’t raise your hood, Naga, I am not your enemy.” She speaks to it as kin, explaining she has come for her sister’s wedding.",
+          "style": "A narrative melody built on the <em>uyyalo</em> refrain, unfolding with each swing.",
+          "significance": "It teaches respect and safe coexistence with nature through the language of family."
+        }
+      ],
+      "related": ["A088", "A083", "T058"],
+      "relatedNote": "In the archive: a festival song on the <em>uyyalo</em> refrain, and two songs to the serpent deity."
+    },
+    {
+      "id": "myth",
+      "en": "Mythological story songs",
+      "te": "పౌరాణిక కథా గేయాలు",
+      "roman": "Pouranika Kathalu",
+      "lead": "Women retell the epics in their own way. Sita, Urmila and Draupadi become women with real feelings, and the gods’ stories are brought close to everyday household life.{{cite:study}} Velcheru Narayana Rao showed that Telugu women’s Ramayana songs are counter-narratives, not just retellings: they question both what the classical texts leave out and the values behind them.{{cite:narayanarao1991}}",
+      "points": [
+        {"h": "Women at the centre", "text": "Sita is a woman cut off from family and safety. Urmila, barely mentioned in Valmiki, gets a full story of her own. Draupadi suffers humiliation as a person, not a symbol."},
+        {"h": "Myth and daily life", "text": "Women compare household hardship to Sita’s exile and marital endurance to the sacrifices of the epics, reading their own lives through stories everyone knows."}
+      ],
+      "examples": [
+        {
+          "title": "Urmiladevi Nidra", "kind": "Women’s Ramayana song", "region": "Andhra Pradesh",
+          "credit": "Translated into English by Velcheru Narayana Rao in <em>Manushi</em>.{{cite:manushi2006}}",
+          "te": ["శ్రీ రామ భూపాలుడు పట్టాభిషిక్తుడై కొలువుండగా", "భరత శత్రుఘ్నులపుడు వరుస సేవలు సేయగా", "…", "“శ్రీ రాముతమ్ముండనె” “అతడనగ సృష్టిలో నొకరు గలరా”", "“జనకునల్లుడనిగానటే” “భూమిలో జనకులనగా నెవ్వరూ”", "“సీత మరిదినిగానటే” “చేడెరో దయయుంచి మేలుకొనవే”", "నిన్ను బాసినది మొదలూ ప్రాణసఖి నిద్రాహారములెరుగనే", "…", "అక్కరో వింటిరటరే నేడు మన చక్రధరుని బుద్ధులూ"],
+          "roman": ["Sree Rama Bhoopaaludu pattaabhishiktudai koluvundagaa", "Bharata Satrughnulappudu varusa sevalu seyagaa", "…", "“Sree Ramu tammundane” “Atadanagaa srushtilo nokaru galaraa”", "“Janakudalludaniganate” “Bhoomilo janakulanagaa nevvaroo”", "“Seeta maridinigaanate” “Chedaro dayayumchi melukonave”", "Ninnu baasinadi modaloo praanasakhi nidraahaaramulerugane", "…", "Akkaro vintiratarey nedu mana chakradharuni buddhuluu"],
+          "meaning": "After Rama’s coronation, Lakshmana goes to wake Urmila, who has slept through all fourteen years of exile. Half asleep, she takes him for a stranger. He answers only in riddles (“Rama’s younger brother”, “Janaka’s son-in-law”, “Sita’s brother-in-law”), because custom forbids a husband to say his own name. In the last line the singer turns to the listening women: “Sisters, did you hear how our god behaves today?”",
+          "style": "A long narrative melody at a slow, steady tempo, suited to grinding, pounding or Kolatam. The dialogue quickens as tension rises.",
+          "significance": "Among the most important Telugu women’s songs in literary history. Kept by anonymous rural women, it later reached gramophone records, printed collections and scholarship, and it tells the Ramayana from a woman’s side."
+        }
+      ],
+      "related": ["A007"],
+      "relatedNote": "In the archive, a lullaby that rocks the child with the story of Sita."
+    }
+  ],
+
+  "music": [
+    {"title": "Repetition", "text": "The most important feature. Refrains and cycling phrases help memory, oral transmission and group participation. Rhythm often matters more than melody."},
+    {"title": "Moving with the work", "text": "Grinding songs follow the circling stone, pounding songs the pestle, field songs the sowing, Bathukamma songs the circle dance, lullabies the cradle."},
+    {"title": "Call and response", "text": "A lead singer sings a line and the group answers, in work, festival, ritual and protest songs alike."},
+    {"title": "Short, simple melodies", "text": "A narrow range lets anyone join without training. Clear feeling comes before musical complexity."},
+    {"title": "Flexible metre", "text": "Short syllables are stretched and long ones clipped to fit the beat. Ramaraju called this <em>matra chandassu</em>, a syllable-based metre that leaves room to improvise.{{cite:ramaraju1958}}{{cite:janajivana2022}}"},
+    {"title": "Rhythm first", "text": "The flow of <em>tala</em> matters more than strict poetic metre, because it has to carry work, dance and ceremony."},
+    {"title": "A voice for each purpose", "text": "Lullabies are soft, protest songs loud and forceful, ritual songs controlled, work songs brisk and energetic."},
+    {"title": "Singing together", "text": "Most women’s songs are group songs. Singing together builds solidarity, eases tiredness and keeps the tradition alive."},
+    {"title": "Few instruments", "text": "Mostly percussion: the <a href=\"{{prefix}}instruments/dappu.html\">dappu</a>, <a href=\"{{prefix}}instruments/kolatam-karralu.html\">kolatam sticks</a>, <a href=\"{{prefix}}instruments/andelu.html\">ankle bells</a>, clapping and the sounds of work. Often the body itself keeps the beat."},
+    {"title": "Meaning from the moment", "text": "A song means what it does: work songs at work, ritual songs at ceremonies, lullabies at the cradle, protest songs in the movement."},
+    {"title": "Always changing", "text": "Singers swap in local names, places and feelings, which keeps the songs alive and relevant."}
+  ],
+
+  "scholars": [
+    {"year": "1950s", "name": "Biruduraju Ramaraju", "work": "Telugu Janapada Geya Sahityamu", "cite": "ramaraju1958", "text": "The founding study of Telugu folk song, built on fieldwork across both regions{{cite:ramaraju-tnm}}. It named women’s songs (<em>strila patalu</em>) as a category with its own structure and purpose: lullabies, wedding songs and work songs. It also described <em>matra chandassu</em>, the flexible syllable metre. Its limit: it treated women’s songs as one uniform group and said little about caste and Dalit women’s traditions."},
+    {"year": "1970s", "name": "Nayani Krishnakumari", "work": "Janapada Geyalu", "cite": "krishnakumari", "text": "Moved from collecting to theory. She widened the classification (ritual tales, mythological tales, labour songs, life-stage and place-specific songs) and argued that, shut out of formal education, women built a <strong>parallel system of knowledge</strong> in song: farming, myth, social rules, ecology and medicine. She also read the songs through the <em>navarasa</em>: <em>karuna</em> (pathos) in grinding songs, <em>vatsalya</em> (tenderness) in lullabies."},
+    {"year": "1991", "name": "Ravi Premalata", "work": "Telugu Strila Chitralipi", "cite": "premalata1991", "text": "Read women’s songs as <em>chitralipi</em>, a picture-language. The grinding stone, the paddy field, the home and family ties form a shared vocabulary of symbols. Her work shows that the idea of women’s songs as a knowledge system came from Telugu scholarship itself, and from women scholars."},
+    {"year": "1991", "name": "Velcheru Narayana Rao", "work": "A Ramayana of Their Own", "cite": "narayanarao1991", "text": "Showed that women’s Ramayana songs are counter-narratives, giving Sita and Urmila feeling and realism the classical texts lack, and questioning the values those texts teach. Women appear as critics of tradition, not just its heirs."},
+    {"year": "2002", "name": "“Janapada Geyalu — Parinama”", "work": "Essay", "cite": "parinama2002", "text": "Criticised the field for stopping at collection and description. It treats songs as social history: the <em>dhampa</em> (pounding) songs keep the tools, rhythms and hours of women’s work. It compares women’s images with the thought of Vemana{{cite:vemana}}, and observes that when the work disappears, so do its songs."},
+    {"year": "2018, 2022", "name": "Prabhavati Reddy", "work": "On Bathukamma", "cite": "reddy2018", "text": "Studied Bathukamma as a ritual with no priest and no temple, where women are the ritual. The choice of flowers such as <em>tangedu</em> and <em>gunugu</em> shows real ecological knowledge{{cite:reddy2022}}. She notes the songs take in migration and politics, and flags state patronage and urban decline as new tensions."},
+    {"year": "2022", "name": "“Janajivana Gitam.. Janapadam”", "work": "Essay", "cite": "janajivana2022", "text": "Women’s songs span the whole of a woman’s life, and put rhythm before prosody. Songs such as <em>Ganga Gauri Samvadam</em> turn vegetables and household objects into symbols of larger meaning. Songs also differ by the class and community that sing them."},
+    {"year": "2022", "name": "Auchithyam", "work": "On classification", "cite": "auchithyam2022", "text": "Across independent classifications, including Tekumalla Kameswararao’s nine-fold and another thirteen-fold scheme, women’s songs remain a main category. A daughter-in-law’s work song shows deference on the surface and quiet assertion underneath."},
+    {"year": "2024", "name": "Auchithyam", "work": "Sramika Geyalu: Vastu Samskruti", "cite": "sramika2024", "text": "Read labour songs as archives of material life: the meaning of anklets, toe rings and head ornaments, beliefs about illness such as <em>pradara</em>, the names of local fish. It gives concrete evidence for Krishnakumari’s idea of an alternative knowledge, and warns that losing the songs means losing that knowledge."}
+  ],
+
+  "lenses": [
+    {"name": "Oral tradition", "text": "Songs learned by listening and taking part, not fixed texts. This is why they repeat, use refrains and call and response, and change from place to place."},
+    {"name": "Feminist cultural reading", "text": "With little access to writing or public speech, women made song a medium for feelings and observations. They are creators and interpreters, not passive carriers."},
+    {"name": "Ethnomusicology", "text": "Music cannot be separated from work, ritual and movement: the grindstone, the circle dance, the cradle."},
+    {"name": "Cultural memory", "text": "Songs hold farming cycles, rituals, kinship, dialect and ecology that are missing from written history."},
+    {"name": "Symbols", "text": "Bangles, swings, rivers, grinding stones and fields carry shared meanings: marriage, freedom, fertility, labour."},
+    {"name": "Performance", "text": "A song’s meaning comes from where and why it is sung. When the work or the gathering disappears, the song is at risk."}
+  ],
+
+  "findings": [
+    {"title": "Archives of everyday life", "text": "History remembers kings, wars and books. These songs remember kitchens, fields, wells and courtyards: work and feeling that formal archives left out. They are oral ethnographies of rural Telugu life."},
+    {"title": "Music as a way to endure", "text": "Women’s work was repetitive, heavy and unrecognised. Singing together turned lonely labour into shared labour and created moments of solidarity inside strict household hierarchies."},
+    {"title": "Not silence, but negotiated voice", "text": "Women were expected to keep quiet and keep the family’s honour. So they spoke through metaphor, humour, ritual weeping and story. This indirectness is not passivity: it is a way of being heard within the rules."},
+    {"title": "Agency that works together", "text": "Without institutional power, women held cultural authority: leading rituals, teaching children, keeping memory. Bathukamma without priests, mothers as first teachers, goddess worship led by women, protest songs that mobilise. This agency is collective, not individual."},
+    {"title": "Four kinds of resistance", "text": "Humour that mocks husbands and in-laws without open confrontation. Rituals where women control a public space. Myths retold from Sita’s and Urmila’s side. And open political song in the anti-feudal and Telangana movements, grown out of the older forms."},
+    {"title": "Knowledge without schooling", "text": "Farming technique, seasons, medicine, kinship and local geography live in the songs. Women without formal literacy kept a sophisticated knowledge system going by repetition and performance."},
+    {"title": "A tradition at risk", "text": "As machines replace hand grinding, collective farm work fades and village gathering places empty, the songs that belonged to them disappear, and with them a whole system of memory."},
+    {"title": "Folk is not lesser", "text": "Developed rhythm, layered symbols, improvisation and real philosophical depth: the study argues these songs deserve the same respect as classical literature."}
+  ],
+
+  "future": [
+    "Digital recording and archiving of traditions that are disappearing",
+    "Comparison with women’s song traditions elsewhere in South India",
+    "Detailed study of folk melodies and rhythmic systems",
+    "How caste, class and region shape women’s songs",
+    "How media and digital platforms are changing folk songs today",
+    "Preserving the dialects and ecological knowledge the songs carry"
+  ],
+
+  "otherSources": "The study also drew on YouTube folk performance collections, Internet Archive recordings, cultural blogs and organisation archives on Bathukamma, Bonalu and village goddess traditions, live performances at those festivals, and conversations with folk singers.",
+
+  "instruments": {
+    "dappu": "The dappu drives women’s Bonalu processions and Pochamma festival songs, its tempo rising with the ritual.",
+    "kolatam-karralu": "Women sing long narrative songs, such as the Ramayana song <em>Urmiladevi Nidra</em>, to the beat of kolatam sticks.",
+    "andelu": "Women leading Yellamma songs tie bells to their feet, and the jingle answers the call-and-response singing."
+  }
+}

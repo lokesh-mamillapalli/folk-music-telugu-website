@@ -1,322 +1,2215 @@
 {
   "_about": "Data for the home page's language sections. `match` lists regular expressions that must match a whole Telugu word in a song's lyrics; build_pages.py finds the songs and links to them. Use `songs` (e.g. [\"A018\", \"T075\"]) to name songs by hand when a pattern would match unrelated words. A = andhra-songs, T = telangana-songs, followed by the song number.",
-
   "sources": {
-    "rajeshwar2006": {"text": "M. Rajeshwar, “Folk Tales and Narrative Traditions of Telangana”, <em>Triveni</em>, January–March 2006.", "url": "https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc73453.html"},
-    "coastal-andhra": {"text": "“Coastal Andhra”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Coastal_Andhra"},
-    "burrakatha": {"text": "“Burra katha”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Burra_katha"},
-    "harikatha": {"text": "“Harikatha”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Harikatha"},
-    "tappeta-gullu": {"text": "“Thumping their feet in tandem, they depict a story!”, <em>The Hans India</em> (on Tappeta Gullu in Srikakulam, Vizianagaram and Visakhapatnam).", "url": "https://www.thehansindia.com/andhra-pradesh/thumping-their-feet-in-tandem-they-depict-a-story-850945"},
-    "telangana": {"text": "“Telangana”, Wikipedia (geography, climate, and Bonalu and Bathukamma as the state’s main festivals).", "url": "https://en.wikipedia.org/wiki/Telangana"},
-    "telangana-rebellion": {"text": "“Telangana Rebellion”, Wikipedia (vetti forced labour and the landlord class).", "url": "https://en.wikipedia.org/wiki/Telangana_Rebellion"},
-    "sammakka": {"text": "“Sammakka Saralamma Jatara”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Sammakka_Saralamma_Jatara"},
-    "oggu-katha": {"text": "“Oggu Katha”, Wikipedia.", "url": "https://en.wikipedia.org/wiki/Oggu_Katha"},
-    "telangana-dialect": {"text": "“Telangana dialect”, Wikipedia (Hyderabadi Urdu influence on its vocabulary).", "url": "https://en.wikipedia.org/wiki/Telangana_dialect"},
-    "deccani": {"text": "“Deccani language” (Dakhni), Wikipedia.", "url": "https://en.wikipedia.org/wiki/Deccani_language"},
-    "kg1985": {"text": "Bh. Krishnamurti and J. P. L. Gwynn, <em>A Grammar of Modern Telugu</em>, Oxford University Press, 1985. Summarised for verb endings in Wiktionary, “Appendix: Telugu verbs”.", "url": "https://en.wiktionary.org/wiki/Appendix:Telugu_verbs"},
-    "bhaskararao2017": {"text": "Peri Bhaskararao and Arpita Ray, “Telugu”, <em>Journal of the International Phonetic Association</em> 47(2), 2017, pp. 231–241: aspirated consonants occur mostly in Sanskrit and Prakrit loanwords, and everyday speech often does without them.", "url": "https://doi.org/10.1017/S0025100316000207"},
-    "archive": {"text": "The lyrics in this archive. Every example and word on this page links to the songs it was found in.", "url": ""}
+    "rajeshwar2006": {
+      "text": "M. Rajeshwar, “Folk Tales and Narrative Traditions of Telangana”, <em>Triveni</em>, January–March 2006.",
+      "url": "https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc73453.html"
+    },
+    "coastal-andhra": {
+      "text": "“Coastal Andhra”, Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Coastal_Andhra"
+    },
+    "burrakatha": {
+      "text": "“Burra katha”, Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Burra_katha"
+    },
+    "harikatha": {
+      "text": "“Harikatha”, Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Harikatha"
+    },
+    "tappeta-gullu": {
+      "text": "“Thumping their feet in tandem, they depict a story!”, <em>The Hans India</em> (on Tappeta Gullu in Srikakulam, Vizianagaram and Visakhapatnam).",
+      "url": "https://www.thehansindia.com/andhra-pradesh/thumping-their-feet-in-tandem-they-depict-a-story-850945"
+    },
+    "telangana": {
+      "text": "“Telangana”, Wikipedia (geography, climate, and Bonalu and Bathukamma as the state’s main festivals).",
+      "url": "https://en.wikipedia.org/wiki/Telangana"
+    },
+    "telangana-rebellion": {
+      "text": "“Telangana Rebellion”, Wikipedia (vetti forced labour and the landlord class).",
+      "url": "https://en.wikipedia.org/wiki/Telangana_Rebellion"
+    },
+    "sammakka": {
+      "text": "“Sammakka Saralamma Jatara”, Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Sammakka_Saralamma_Jatara"
+    },
+    "oggu-katha": {
+      "text": "“Oggu Katha”, Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Oggu_Katha"
+    },
+    "telangana-dialect": {
+      "text": "“Telangana dialect”, Wikipedia (Hyderabadi Urdu influence on its vocabulary).",
+      "url": "https://en.wikipedia.org/wiki/Telangana_dialect"
+    },
+    "deccani": {
+      "text": "“Deccani language” (Dakhni), Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Deccani_language"
+    },
+    "kg1985": {
+      "text": "Bh. Krishnamurti and J. P. L. Gwynn, <em>A Grammar of Modern Telugu</em>, Oxford University Press, 1985. Summarised for verb endings in Wiktionary, “Appendix: Telugu verbs”.",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Telugu_verbs"
+    },
+    "bhaskararao2017": {
+      "text": "Peri Bhaskararao and Arpita Ray, “Telugu”, <em>Journal of the International Phonetic Association</em> 47(2), 2017, pp. 231–241: aspirated consonants occur mostly in Sanskrit and Prakrit loanwords, and everyday speech often does without them.",
+      "url": "https://doi.org/10.1017/S0025100316000207"
+    },
+    "archive": {
+      "text": "The lyrics in this archive. Every example and word on this page links to the songs it was found in.",
+      "url": ""
+    },
+    "ramaraju1958": {
+      "text": "Biruduraju Ramaraju, <em>Telugu Janapada Geya Sahityamu</em> (Telugu folk song literature), his doctoral study, first published in the 1950s. Open Library record of the 1978 edition.",
+      "url": "https://openlibrary.org/works/OL387515W"
+    },
+    "swarajyam": {
+      "text": "“Mallu Swarajyam: Legend of Telangana Armed Struggle”, <em>The Hans India</em>, March 2022.",
+      "url": "https://www.thehansindia.com/telangana/mallu-swarajyam-legend-of-telangana-armed-struggle-734149"
+    },
+    "bathukamma": {
+      "text": "“Bathukamma”, Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Bathukamma"
+    }
   },
-
   "patterns": [
     {
-      "id": "deaffrication", "region": "Andhra", "name": "Deaffrication",
+      "id": "deaffrication",
+      "region": "Andhra",
+      "name": "Deaffrication",
       "summary": "The classical “ch” (చ) softens to “s” (స), which is easier to sustain through long melodies and hours of singing. It runs all through the Andhra songs, and Telangana singers use it too.",
-      "cite": ["archive"],
+      "cite": [
+        "archive"
+      ],
       "examples": [
-        {"folk": "సిన్నది", "roman": "sinnadi", "std": "చిన్నది", "meaning": "young girl, little one", "match": ["సిన్న.*"]},
-        {"folk": "సక్కని", "roman": "sakkani", "std": "చక్కని", "meaning": "lovely, handsome", "match": ["సక్క.*"]},
-        {"folk": "సూసి", "roman": "soosi", "std": "చూసి", "meaning": "having seen; looking", "match": ["సూ(డ|సి|సె|పు|పం|స్తు).*"]},
-        {"folk": "సెప్పు", "roman": "seppu", "std": "చెప్పు", "meaning": "tell, say", "match": ["సెప్ప.*|సెప్పు"]},
-        {"folk": "సెయ్యి", "roman": "seyyi", "std": "చెయ్యి", "meaning": "hand; to do", "match": ["సెయ్య.*|సేయ.*|సెయ్యి"]},
-        {"folk": "సేను", "roman": "senu", "std": "చేను", "meaning": "crop field", "match": ["సేను|సేన్ల.*|సేనవతాల|సేనివితాల"]},
-        {"folk": "సుక్క", "roman": "sukka", "std": "చుక్క", "meaning": "a drop (of liquor); a star", "match": ["సుక్క|సుక్కే.*|సుక్కా|సుక్కల"]},
-        {"folk": "సల్లంగ", "roman": "sallanga", "std": "చల్లంగ", "meaning": "cool; “may you be well”, a blessing", "match": ["సల్ల(ని|ంగా|ంగ|గా|గ|ాని)"]},
-        {"folk": "సందమామ", "roman": "sandamaama", "std": "చందమామ", "meaning": "the moon, “Uncle Moon”", "match": ["సంద(మామ|మావ|ామావ).*"]},
-        {"folk": "సిలక", "roman": "silaka", "std": "చిలక", "meaning": "parrot", "match": ["సిలక.*|సిలుకో"]},
-        {"folk": "సింత", "roman": "sintha", "std": "చింత", "meaning": "tamarind tree", "match": ["సింత.*"]},
-        {"folk": "సినుకు", "roman": "sinuku", "std": "చినుకు", "meaning": "raindrop, drizzle", "match": ["సినుకు.*"]},
-        {"folk": "సిగురు", "roman": "siguru", "std": "చిగురు", "meaning": "tender new leaves", "match": ["సిగురు.*"]},
-        {"folk": "సెంగు", "roman": "sengu", "std": "చెంగు", "meaning": "a skip, a leap", "match": ["సెంగు.*"]},
-        {"folk": "సెల్లెలు", "roman": "sellelu", "std": "చెల్లెలు", "meaning": "younger sister", "match": ["సెల్లె.*"]},
-        {"folk": "సెవులు", "roman": "sevulu", "std": "చెవులు", "meaning": "ears", "match": ["సెవు.*"]},
-        {"folk": "సెలిమె", "roman": "selime", "std": "చెలిమె", "meaning": "spring, water hole", "match": ["సెలిమి|సెలిమె.*"]},
-        {"folk": "సావు", "roman": "saavu", "std": "చావు", "meaning": "death", "match": ["సావు.*|సావగొట్టు.*"]},
-        {"folk": "సెడిపోద్ది", "roman": "sedipoddi", "std": "చెడిపోతుంది", "meaning": "will be ruined", "match": ["సెడ.*"]},
-        {"folk": "సప్పుడు", "roman": "sappudu", "std": "చప్పుడు", "meaning": "sound, jingle", "match": ["సప్పు(డు|ళ్ల|ళ్ళ).*"]},
-        {"folk": "సుట్టా", "roman": "suttaa", "std": "చుట్ట", "meaning": "cheroot", "match": ["సుట్టా"]},
-        {"folk": "సాటున", "roman": "saatuna", "std": "చాటున", "meaning": "in the shelter of", "match": ["సాటున"]}
+        {
+          "folk": "సిన్నది",
+          "roman": "sinnadi",
+          "std": "చిన్నది",
+          "meaning": "young girl, little one",
+          "match": [
+            "సిన్న.*"
+          ]
+        },
+        {
+          "folk": "సక్కని",
+          "roman": "sakkani",
+          "std": "చక్కని",
+          "meaning": "lovely, handsome",
+          "match": [
+            "సక్క.*"
+          ]
+        },
+        {
+          "folk": "సూసి",
+          "roman": "soosi",
+          "std": "చూసి",
+          "meaning": "having seen; looking",
+          "match": [
+            "సూ(డ|సి|సె|పు|పం|స్తు).*"
+          ]
+        },
+        {
+          "folk": "సెప్పు",
+          "roman": "seppu",
+          "std": "చెప్పు",
+          "meaning": "tell, say",
+          "match": [
+            "సెప్ప.*|సెప్పు"
+          ]
+        },
+        {
+          "folk": "సెయ్యి",
+          "roman": "seyyi",
+          "std": "చెయ్యి",
+          "meaning": "hand; to do",
+          "match": [
+            "సెయ్య.*|సేయ.*|సెయ్యి"
+          ]
+        },
+        {
+          "folk": "సేను",
+          "roman": "senu",
+          "std": "చేను",
+          "meaning": "crop field",
+          "match": [
+            "సేను|సేన్ల.*|సేనవతాల|సేనివితాల"
+          ]
+        },
+        {
+          "folk": "సుక్క",
+          "roman": "sukka",
+          "std": "చుక్క",
+          "meaning": "a drop (of liquor); a star",
+          "match": [
+            "సుక్క|సుక్కే.*|సుక్కా|సుక్కల"
+          ]
+        },
+        {
+          "folk": "సల్లంగ",
+          "roman": "sallanga",
+          "std": "చల్లంగ",
+          "meaning": "cool; “may you be well”, a blessing",
+          "match": [
+            "సల్ల(ని|ంగా|ంగ|గా|గ|ాని)"
+          ]
+        },
+        {
+          "folk": "సందమామ",
+          "roman": "sandamaama",
+          "std": "చందమామ",
+          "meaning": "the moon, “Uncle Moon”",
+          "match": [
+            "సంద(మామ|మావ|ామావ).*"
+          ]
+        },
+        {
+          "folk": "సిలక",
+          "roman": "silaka",
+          "std": "చిలక",
+          "meaning": "parrot",
+          "match": [
+            "సిలక.*|సిలుకో"
+          ]
+        },
+        {
+          "folk": "సింత",
+          "roman": "sintha",
+          "std": "చింత",
+          "meaning": "tamarind tree",
+          "match": [
+            "సింత.*"
+          ]
+        },
+        {
+          "folk": "సినుకు",
+          "roman": "sinuku",
+          "std": "చినుకు",
+          "meaning": "raindrop, drizzle",
+          "match": [
+            "సినుకు.*"
+          ]
+        },
+        {
+          "folk": "సిగురు",
+          "roman": "siguru",
+          "std": "చిగురు",
+          "meaning": "tender new leaves",
+          "match": [
+            "సిగురు.*"
+          ]
+        },
+        {
+          "folk": "సెంగు",
+          "roman": "sengu",
+          "std": "చెంగు",
+          "meaning": "a skip, a leap",
+          "match": [
+            "సెంగు.*"
+          ]
+        },
+        {
+          "folk": "సెల్లెలు",
+          "roman": "sellelu",
+          "std": "చెల్లెలు",
+          "meaning": "younger sister",
+          "match": [
+            "సెల్లె.*"
+          ]
+        },
+        {
+          "folk": "సెవులు",
+          "roman": "sevulu",
+          "std": "చెవులు",
+          "meaning": "ears",
+          "match": [
+            "సెవు.*"
+          ]
+        },
+        {
+          "folk": "సెలిమె",
+          "roman": "selime",
+          "std": "చెలిమె",
+          "meaning": "spring, water hole",
+          "match": [
+            "సెలిమి|సెలిమె.*"
+          ]
+        },
+        {
+          "folk": "సావు",
+          "roman": "saavu",
+          "std": "చావు",
+          "meaning": "death",
+          "match": [
+            "సావు.*|సావగొట్టు.*"
+          ]
+        },
+        {
+          "folk": "సెడిపోద్ది",
+          "roman": "sedipoddi",
+          "std": "చెడిపోతుంది",
+          "meaning": "will be ruined",
+          "match": [
+            "సెడ.*"
+          ]
+        },
+        {
+          "folk": "సప్పుడు",
+          "roman": "sappudu",
+          "std": "చప్పుడు",
+          "meaning": "sound, jingle",
+          "match": [
+            "సప్పు(డు|ళ్ల|ళ్ళ).*"
+          ]
+        },
+        {
+          "folk": "సుట్టా",
+          "roman": "suttaa",
+          "std": "చుట్ట",
+          "meaning": "cheroot",
+          "match": [
+            "సుట్టా"
+          ]
+        },
+        {
+          "folk": "సాటున",
+          "roman": "saatuna",
+          "std": "చాటున",
+          "meaning": "in the shelter of",
+          "match": [
+            "సాటున"
+          ]
+        }
       ]
     },
     {
-      "id": "apheresis", "region": "Andhra", "name": "Apheresis",
+      "id": "apheresis",
+      "region": "Andhra",
+      "name": "Apheresis",
       "summary": "The first sound of a word is dropped so the line moves faster, as in the title of <em>Bandenaka Bandi</em>. Most often a “v” at the start of a word disappears: <em>vennela</em> becomes <em>ennela</em>.",
-      "cite": ["archive"],
+      "cite": [
+        "archive"
+      ],
       "examples": [
-        {"folk": "బండెనక", "roman": "bandenaka", "std": "బండి వెనక", "meaning": "behind the cart", "match": ["బండెనక.*"]},
-        {"folk": "ఎనక", "roman": "enaka", "std": "వెనక", "meaning": "behind", "match": ["ఎనక.*"]},
-        {"folk": "ఎన్నెల", "roman": "ennela", "std": "వెన్నెల", "meaning": "moonlight", "match": ["ఎన్నెల.*"]},
-        {"folk": "ఎంటపడతడు", "roman": "entapadathadu", "std": "వెంటపడతాడు", "meaning": "he follows me around", "match": ["ఎంట(పడ|ే).*|ఎంటే"]},
-        {"folk": "ఎతికేది", "roman": "ethikedi", "std": "వెతికేది", "meaning": "(where) to search", "match": ["ఎతి[కు].*|ఎతుకు.*"]},
-        {"folk": "ఎక్కిరించు", "roman": "ekkirinchu", "std": "వెక్కిరించు", "meaning": "to mock, make faces", "match": ["ఎక్కిరి.*"]},
-        {"folk": "ఎలిగెను", "roman": "eligenu", "std": "వెలిగెను", "meaning": "it lit up, it shone", "match": ["ఎలిగ.*"]},
-        {"folk": "ఎల్దామా", "roman": "eldaamaa", "std": "వెళ్దామా", "meaning": "shall we go?", "match": ["ఎల్ద.*|ఎలుతా|ఎల్లినా"]},
-        {"folk": "ఎల్లగొట్టి", "roman": "ellagotti", "std": "వెళ్ళగొట్టి", "meaning": "driving out", "match": ["ఎల్లగొట్టి.*"]},
-        {"folk": "ఎండి", "roman": "endi", "std": "వెండి", "meaning": "silver", "songs": ["A044", "A088"], "match": []},
-        {"folk": "ఏసి", "roman": "esi", "std": "వేసి", "meaning": "having put on, having spread", "match": ["ఏసి|ఏసిన|ఏస్తే|ఏసె.*"]},
-        {"folk": "ఏలు", "roman": "elu", "std": "వేలు", "meaning": "finger", "match": ["ఏలు"], "songs": ["A035", "T016"]},
-        {"folk": "ఎంటికలు", "roman": "entikalu", "std": "వెంట్రుకలు", "meaning": "hair", "match": ["ఎంటిక.*"]}
+        {
+          "folk": "బండెనక",
+          "roman": "bandenaka",
+          "std": "బండి వెనక",
+          "meaning": "behind the cart",
+          "match": [
+            "బండెనక.*"
+          ]
+        },
+        {
+          "folk": "ఎనక",
+          "roman": "enaka",
+          "std": "వెనక",
+          "meaning": "behind",
+          "match": [
+            "ఎనక.*"
+          ]
+        },
+        {
+          "folk": "ఎన్నెల",
+          "roman": "ennela",
+          "std": "వెన్నెల",
+          "meaning": "moonlight",
+          "match": [
+            "ఎన్నెల.*"
+          ]
+        },
+        {
+          "folk": "ఎంటపడతడు",
+          "roman": "entapadathadu",
+          "std": "వెంటపడతాడు",
+          "meaning": "he follows me around",
+          "match": [
+            "ఎంట(పడ|ే).*|ఎంటే"
+          ]
+        },
+        {
+          "folk": "ఎతికేది",
+          "roman": "ethikedi",
+          "std": "వెతికేది",
+          "meaning": "(where) to search",
+          "match": [
+            "ఎతి[కు].*|ఎతుకు.*"
+          ]
+        },
+        {
+          "folk": "ఎక్కిరించు",
+          "roman": "ekkirinchu",
+          "std": "వెక్కిరించు",
+          "meaning": "to mock, make faces",
+          "match": [
+            "ఎక్కిరి.*"
+          ]
+        },
+        {
+          "folk": "ఎలిగెను",
+          "roman": "eligenu",
+          "std": "వెలిగెను",
+          "meaning": "it lit up, it shone",
+          "match": [
+            "ఎలిగ.*"
+          ]
+        },
+        {
+          "folk": "ఎల్దామా",
+          "roman": "eldaamaa",
+          "std": "వెళ్దామా",
+          "meaning": "shall we go?",
+          "match": [
+            "ఎల్ద.*|ఎలుతా|ఎల్లినా"
+          ]
+        },
+        {
+          "folk": "ఎల్లగొట్టి",
+          "roman": "ellagotti",
+          "std": "వెళ్ళగొట్టి",
+          "meaning": "driving out",
+          "match": [
+            "ఎల్లగొట్టి.*"
+          ]
+        },
+        {
+          "folk": "ఎండి",
+          "roman": "endi",
+          "std": "వెండి",
+          "meaning": "silver",
+          "songs": [
+            "A044",
+            "A088"
+          ],
+          "match": []
+        },
+        {
+          "folk": "ఏసి",
+          "roman": "esi",
+          "std": "వేసి",
+          "meaning": "having put on, having spread",
+          "match": [
+            "ఏసి|ఏసిన|ఏస్తే|ఏసె.*"
+          ]
+        },
+        {
+          "folk": "ఏలు",
+          "roman": "elu",
+          "std": "వేలు",
+          "meaning": "finger",
+          "match": [
+            "ఏలు"
+          ],
+          "songs": [
+            "A035",
+            "T016"
+          ]
+        },
+        {
+          "folk": "ఎంటికలు",
+          "roman": "entikalu",
+          "std": "వెంట్రుకలు",
+          "meaning": "hair",
+          "match": [
+            "ఎంటిక.*"
+          ]
+        }
       ]
     },
     {
-      "id": "endings", "region": "Andhra", "name": "Rhetorical endings",
+      "id": "endings",
+      "region": "Andhra",
+      "name": "Rhetorical endings",
       "summary": "Suffixes like <em>-ayo, -ro, -o, -amma, -ayya, -oy</em> add longing, warmth or a shout without changing the dictionary meaning, as in “Neeveda konikitivayo”.",
-      "cite": ["archive"],
+      "cite": [
+        "archive"
+      ],
       "examples": [
-        {"folk": "కొనికితివయో", "roman": "konikitivayo", "std": "కొనికితివి + అయో", "meaning": "where did you linger, oh?", "match": ["కొనికితివయో"]},
-        {"folk": "ఉంటివయో", "roman": "untivayo", "std": "ఉంటివి + అయో", "meaning": "where are you now, oh?", "match": ["ఉంటివయో"]},
-        {"folk": "గురువులయ్యా", "roman": "guruvulayyaa", "std": "గురువులు + అయ్యా", "meaning": "O chief, sir", "match": ["గురువులయ్యా"]},
-        {"folk": "మావయ్యో", "roman": "maavayyo", "std": "మావయ్య + ఓ", "meaning": "O my dear (to a sweetheart or uncle)", "match": ["మావయ్యో"]},
-        {"folk": "బావయ్యో", "roman": "baavayyo", "std": "బావయ్య + ఓ", "meaning": "O bava, my love", "match": ["బావయ్యో"]},
-        {"folk": "వదినరో", "roman": "vadinaro", "std": "వదిన + రో", "meaning": "O sister-in-law", "match": ["వదినరో"]},
-        {"folk": "అన్నరో", "roman": "annaro", "std": "అన్న + రో", "meaning": "O brother", "match": ["అన్నరో"]},
-        {"folk": "పిల్లో", "roman": "pillo", "std": "పిల్ల + ఓ", "meaning": "O girl", "match": ["పిల్లో"]},
-        {"folk": "రంగమ్మో", "roman": "rangammo", "std": "రంగమ్మ + ఓ", "meaning": "O Rangamma (calling a woman)", "match": ["రంగమ్మో|నూకమ్మో"]},
-        {"folk": "మాయమ్మా", "roman": "maayammaa", "std": "మా అమ్మ + ఆ", "meaning": "my mother (said to a baby girl)", "match": ["మాయమ్మా"]},
-        {"folk": "దొల్లండోయ్", "roman": "dollandoy", "std": "దొల్లండి + ఓయ్", "meaning": "roll it along, hey!", "match": ["దొల్లండోయ్"]},
-        {"folk": "సెయ్యండోయ్", "roman": "seyyandoy", "std": "చేయండి + ఓయ్", "meaning": "do it, hey!", "match": ["సెయ్యండోయ్"]},
-        {"folk": "సెయ్యాలయ్యో", "roman": "seyyaalayyo", "std": "చేయాలి + అయ్యో", "meaning": "how is one to do it, oh!", "match": ["సెయ్యాలయ్యో"]},
-        {"folk": "తిరిగినాడే", "roman": "thiriginaade", "std": "తిరిగినాడు + ఏ", "meaning": "he wandered all around", "match": ["తిరిగినాడే"]}
+        {
+          "folk": "కొనికితివయో",
+          "roman": "konikitivayo",
+          "std": "కొనికితివి + అయో",
+          "meaning": "where did you linger, oh?",
+          "match": [
+            "కొనికితివయో"
+          ]
+        },
+        {
+          "folk": "ఉంటివయో",
+          "roman": "untivayo",
+          "std": "ఉంటివి + అయో",
+          "meaning": "where are you now, oh?",
+          "match": [
+            "ఉంటివయో"
+          ]
+        },
+        {
+          "folk": "గురువులయ్యా",
+          "roman": "guruvulayyaa",
+          "std": "గురువులు + అయ్యా",
+          "meaning": "O chief, sir",
+          "match": [
+            "గురువులయ్యా"
+          ]
+        },
+        {
+          "folk": "మావయ్యో",
+          "roman": "maavayyo",
+          "std": "మావయ్య + ఓ",
+          "meaning": "O my dear (to a sweetheart or uncle)",
+          "match": [
+            "మావయ్యో"
+          ]
+        },
+        {
+          "folk": "బావయ్యో",
+          "roman": "baavayyo",
+          "std": "బావయ్య + ఓ",
+          "meaning": "O bava, my love",
+          "match": [
+            "బావయ్యో"
+          ]
+        },
+        {
+          "folk": "వదినరో",
+          "roman": "vadinaro",
+          "std": "వదిన + రో",
+          "meaning": "O sister-in-law",
+          "match": [
+            "వదినరో"
+          ]
+        },
+        {
+          "folk": "అన్నరో",
+          "roman": "annaro",
+          "std": "అన్న + రో",
+          "meaning": "O brother",
+          "match": [
+            "అన్నరో"
+          ]
+        },
+        {
+          "folk": "పిల్లో",
+          "roman": "pillo",
+          "std": "పిల్ల + ఓ",
+          "meaning": "O girl",
+          "match": [
+            "పిల్లో"
+          ]
+        },
+        {
+          "folk": "రంగమ్మో",
+          "roman": "rangammo",
+          "std": "రంగమ్మ + ఓ",
+          "meaning": "O Rangamma (calling a woman)",
+          "match": [
+            "రంగమ్మో|నూకమ్మో"
+          ]
+        },
+        {
+          "folk": "మాయమ్మా",
+          "roman": "maayammaa",
+          "std": "మా అమ్మ + ఆ",
+          "meaning": "my mother (said to a baby girl)",
+          "match": [
+            "మాయమ్మా"
+          ]
+        },
+        {
+          "folk": "దొల్లండోయ్",
+          "roman": "dollandoy",
+          "std": "దొల్లండి + ఓయ్",
+          "meaning": "roll it along, hey!",
+          "match": [
+            "దొల్లండోయ్"
+          ]
+        },
+        {
+          "folk": "సెయ్యండోయ్",
+          "roman": "seyyandoy",
+          "std": "చేయండి + ఓయ్",
+          "meaning": "do it, hey!",
+          "match": [
+            "సెయ్యండోయ్"
+          ]
+        },
+        {
+          "folk": "సెయ్యాలయ్యో",
+          "roman": "seyyaalayyo",
+          "std": "చేయాలి + అయ్యో",
+          "meaning": "how is one to do it, oh!",
+          "match": [
+            "సెయ్యాలయ్యో"
+          ]
+        },
+        {
+          "folk": "తిరిగినాడే",
+          "roman": "thiriginaade",
+          "std": "తిరిగినాడు + ఏ",
+          "meaning": "he wandered all around",
+          "match": [
+            "తిరిగినాడే"
+          ]
+        }
       ]
     },
     {
-      "id": "clipped", "region": "Telangana", "name": "Clipped verb endings",
+      "id": "clipped",
+      "region": "Telangana",
+      "name": "Clipped verb endings",
       "summary": "Standard endings give way to sharp, closed forms that match drum-based singing: <em>-inaadu</em> becomes <em>-indu</em>, <em>-inaaru</em> becomes <em>-indru</em>, <em>-taadu</em> becomes <em>-tadu</em> and <em>-inaamu</em> becomes <em>-inam</em>.",
-      "cite": ["kg1985", "archive"],
+      "cite": [
+        "kg1985",
+        "archive"
+      ],
       "examples": [
-        {"folk": "పట్టిండు", "roman": "pattindu", "std": "పట్టినాడు", "meaning": "he grabbed (my hand)", "match": ["పట్టిండు"]},
-        {"folk": "కొట్టిండు", "roman": "kottindu", "std": "కొట్టినాడు", "meaning": "he struck; he winked", "match": ["కొట్టిండు"]},
-        {"folk": "తెచ్చిండ్రు", "roman": "techindru", "std": "తెచ్చినారు", "meaning": "they brought", "match": ["తెచ్చిండ్రు"]},
-        {"folk": "లేపిండ్రు", "roman": "lepindru", "std": "లేపినారు", "meaning": "they raised", "match": ["లేపిండ్రు"]},
-        {"folk": "సాగుతుండ్రు", "roman": "saaguthundru", "std": "సాగుతున్నారు", "meaning": "they go on, march on", "match": ["సాగుతుండ్రు"]},
-        {"folk": "తిరుగుతుండు", "roman": "thiruguthundu", "std": "తిరుగుతున్నాడు", "meaning": "he wanders about", "match": ["తిరుగుతుండు"]},
-        {"folk": "కిందున్నడు", "roman": "kindunnadu", "std": "కింద ఉన్నాడు", "meaning": "he is waiting below", "match": ["కిందున్నడు"]},
-        {"folk": "ఎల్దామంటడు", "roman": "eldaamantadu", "std": "వెళ్దామంటాడు", "meaning": "he says, let’s go", "match": ["ఎల్దామంటడు"]},
-        {"folk": "పైకొస్తడు", "roman": "paikosthadu", "std": "పైకి వస్తాడు", "meaning": "he comes up close", "match": ["పైకొస్తడు"]},
-        {"folk": "తీస్తడు", "roman": "theesthadu", "std": "తీస్తాడు", "meaning": "he takes out", "match": ["తీస్తడు"]},
-        {"folk": "వత్తవా", "roman": "vatthavaa", "std": "వస్తావా", "meaning": "will you come?", "match": ["వత్తవా"]},
-        {"folk": "పెడతవు", "roman": "pedathavu", "std": "పెడతావు", "meaning": "you will put", "match": ["పెడతవు|నిలబెడతవు"]},
-        {"folk": "కాపాడినం", "roman": "kaapaadinam", "std": "కాపాడినాము", "meaning": "we protected", "match": ["కాపాడినం"]},
-        {"folk": "మురిసినం", "roman": "murisinam", "std": "మురిసినాము", "meaning": "we rejoiced", "match": ["మురిసినం|ఓర్చినం"]},
-        {"folk": "పోతివి", "roman": "pothivi", "std": "పోయావు", "meaning": "you went away", "match": ["పోతివి"]},
-        {"folk": "ఊరుకుంటివా", "roman": "oorukuntivaa", "std": "ఊరుకున్నావా", "meaning": "did you hold back?", "match": ["ఊరుకుంటివా"]}
+        {
+          "folk": "పట్టిండు",
+          "roman": "pattindu",
+          "std": "పట్టినాడు",
+          "meaning": "he grabbed (my hand)",
+          "match": [
+            "పట్టిండు"
+          ]
+        },
+        {
+          "folk": "కొట్టిండు",
+          "roman": "kottindu",
+          "std": "కొట్టినాడు",
+          "meaning": "he struck; he winked",
+          "match": [
+            "కొట్టిండు"
+          ]
+        },
+        {
+          "folk": "తెచ్చిండ్రు",
+          "roman": "techindru",
+          "std": "తెచ్చినారు",
+          "meaning": "they brought",
+          "match": [
+            "తెచ్చిండ్రు"
+          ]
+        },
+        {
+          "folk": "లేపిండ్రు",
+          "roman": "lepindru",
+          "std": "లేపినారు",
+          "meaning": "they raised",
+          "match": [
+            "లేపిండ్రు"
+          ]
+        },
+        {
+          "folk": "సాగుతుండ్రు",
+          "roman": "saaguthundru",
+          "std": "సాగుతున్నారు",
+          "meaning": "they go on, march on",
+          "match": [
+            "సాగుతుండ్రు"
+          ]
+        },
+        {
+          "folk": "తిరుగుతుండు",
+          "roman": "thiruguthundu",
+          "std": "తిరుగుతున్నాడు",
+          "meaning": "he wanders about",
+          "match": [
+            "తిరుగుతుండు"
+          ]
+        },
+        {
+          "folk": "కిందున్నడు",
+          "roman": "kindunnadu",
+          "std": "కింద ఉన్నాడు",
+          "meaning": "he is waiting below",
+          "match": [
+            "కిందున్నడు"
+          ]
+        },
+        {
+          "folk": "ఎల్దామంటడు",
+          "roman": "eldaamantadu",
+          "std": "వెళ్దామంటాడు",
+          "meaning": "he says, let’s go",
+          "match": [
+            "ఎల్దామంటడు"
+          ]
+        },
+        {
+          "folk": "పైకొస్తడు",
+          "roman": "paikosthadu",
+          "std": "పైకి వస్తాడు",
+          "meaning": "he comes up close",
+          "match": [
+            "పైకొస్తడు"
+          ]
+        },
+        {
+          "folk": "తీస్తడు",
+          "roman": "theesthadu",
+          "std": "తీస్తాడు",
+          "meaning": "he takes out",
+          "match": [
+            "తీస్తడు"
+          ]
+        },
+        {
+          "folk": "వత్తవా",
+          "roman": "vatthavaa",
+          "std": "వస్తావా",
+          "meaning": "will you come?",
+          "match": [
+            "వత్తవా"
+          ]
+        },
+        {
+          "folk": "పెడతవు",
+          "roman": "pedathavu",
+          "std": "పెడతావు",
+          "meaning": "you will put",
+          "match": [
+            "పెడతవు|నిలబెడతవు"
+          ]
+        },
+        {
+          "folk": "కాపాడినం",
+          "roman": "kaapaadinam",
+          "std": "కాపాడినాము",
+          "meaning": "we protected",
+          "match": [
+            "కాపాడినం"
+          ]
+        },
+        {
+          "folk": "మురిసినం",
+          "roman": "murisinam",
+          "std": "మురిసినాము",
+          "meaning": "we rejoiced",
+          "match": [
+            "మురిసినం|ఓర్చినం"
+          ]
+        },
+        {
+          "folk": "పోతివి",
+          "roman": "pothivi",
+          "std": "పోయావు",
+          "meaning": "you went away",
+          "match": [
+            "పోతివి"
+          ]
+        },
+        {
+          "folk": "ఊరుకుంటివా",
+          "roman": "oorukuntivaa",
+          "std": "ఊరుకున్నావా",
+          "meaning": "did you hold back?",
+          "match": [
+            "ఊరుకుంటివా"
+          ]
+        }
       ]
     },
     {
-      "id": "suffixes", "region": "Telangana", "name": "Layered suffixes",
+      "id": "suffixes",
+      "region": "Telangana",
+      "name": "Layered suffixes",
       "summary": "Location endings are stacked or reshaped for rhythmic bounce and emotional weight. <em>-lo</em> (“in”) grows into <em>-lona</em>, as in <em>gundellona</em>, “inside the heart”, or turns into <em>-la</em> and <em>-lla</em>, as in <em>chinukulalla</em>, “in the drizzle”.",
-      "cite": ["archive"],
+      "cite": [
+        "archive"
+      ],
       "examples": [
-        {"folk": "గుండెల్లోన", "roman": "gundellona", "std": "గుండెల్లో", "meaning": "inside the heart", "match": ["గుండెల్లోన[ా]?|గుండెలోన"]},
-        {"folk": "ఒడిలోన", "roman": "odilona", "std": "ఒడిలో", "meaning": "in the lap", "match": ["ఒడిలోన"]},
-        {"folk": "గనుల్లోన", "roman": "ganullona", "std": "గనుల్లో", "meaning": "in the mines", "match": ["గనుల్లోన"]},
-        {"folk": "పట్నంలోన", "roman": "patnamlona", "std": "పట్నంలో", "meaning": "in the town", "match": ["పట్నంలోన"]},
-        {"folk": "తిరునాళ్ళలోన", "roman": "thirunaallalona", "std": "తిరునాళ్ళలో", "meaning": "at the temple fair", "match": ["తిరునాళ్ళలోన|తిరునాళ్లలోన"]},
-        {"folk": "ఇంట్ల", "roman": "intla", "std": "ఇంట్లో", "meaning": "in the house", "match": ["ఇంట్ల|నడియింట్ల|అవ్వగారింట్ల"]},
-        {"folk": "కండ్లల్ల", "roman": "kandlalla", "std": "కళ్ళల్లో", "meaning": "in the eyes", "match": ["కండ్లల్ల"]},
-        {"folk": "సినుకులల్ల", "roman": "sinukulalla", "std": "చినుకుల్లో", "meaning": "in the drizzle", "match": ["[చస]ినుకులల్ల"]},
-        {"folk": "సింతల్ల", "roman": "sinthalla", "std": "చింతల్లో", "meaning": "in the tamarind trees", "match": ["సింతల్ల"]},
-        {"folk": "ఆకుల్ల", "roman": "aakulla", "std": "ఆకుల్లో", "meaning": "on the leaves", "match": ["ఆకుల్ల"]},
-        {"folk": "సీసల్ల", "roman": "seesalla", "std": "సీసాల్లో", "meaning": "in the bottles", "match": ["సీసల్ల"]},
-        {"folk": "నడుముల్ల", "roman": "nadumulla", "std": "నడుములో", "meaning": "at the waist", "match": ["నడుముల్ల"]},
-        {"folk": "తొవ్వల్ల", "roman": "thovvalla", "std": "తోవల్లో", "meaning": "along the paths", "match": ["తొవ్వల్ల"]},
-        {"folk": "చెట్లల్ల", "roman": "chetlalla", "std": "చెట్లల్లో", "meaning": "among the bushes", "match": ["చెట్లల్ల.*"]},
-        {"folk": "గుట్టల్ల", "roman": "guttalla", "std": "గుట్టల్లో", "meaning": "on the hills", "match": ["గుట్టల్ల"]}
+        {
+          "folk": "గుండెల్లోన",
+          "roman": "gundellona",
+          "std": "గుండెల్లో",
+          "meaning": "inside the heart",
+          "match": [
+            "గుండెల్లోన[ా]?|గుండెలోన"
+          ]
+        },
+        {
+          "folk": "ఒడిలోన",
+          "roman": "odilona",
+          "std": "ఒడిలో",
+          "meaning": "in the lap",
+          "match": [
+            "ఒడిలోన"
+          ]
+        },
+        {
+          "folk": "గనుల్లోన",
+          "roman": "ganullona",
+          "std": "గనుల్లో",
+          "meaning": "in the mines",
+          "match": [
+            "గనుల్లోన"
+          ]
+        },
+        {
+          "folk": "పట్నంలోన",
+          "roman": "patnamlona",
+          "std": "పట్నంలో",
+          "meaning": "in the town",
+          "match": [
+            "పట్నంలోన"
+          ]
+        },
+        {
+          "folk": "తిరునాళ్ళలోన",
+          "roman": "thirunaallalona",
+          "std": "తిరునాళ్ళలో",
+          "meaning": "at the temple fair",
+          "match": [
+            "తిరునాళ్ళలోన|తిరునాళ్లలోన"
+          ]
+        },
+        {
+          "folk": "ఇంట్ల",
+          "roman": "intla",
+          "std": "ఇంట్లో",
+          "meaning": "in the house",
+          "match": [
+            "ఇంట్ల|నడియింట్ల|అవ్వగారింట్ల"
+          ]
+        },
+        {
+          "folk": "కండ్లల్ల",
+          "roman": "kandlalla",
+          "std": "కళ్ళల్లో",
+          "meaning": "in the eyes",
+          "match": [
+            "కండ్లల్ల"
+          ]
+        },
+        {
+          "folk": "సినుకులల్ల",
+          "roman": "sinukulalla",
+          "std": "చినుకుల్లో",
+          "meaning": "in the drizzle",
+          "match": [
+            "[చస]ినుకులల్ల"
+          ]
+        },
+        {
+          "folk": "సింతల్ల",
+          "roman": "sinthalla",
+          "std": "చింతల్లో",
+          "meaning": "in the tamarind trees",
+          "match": [
+            "సింతల్ల"
+          ]
+        },
+        {
+          "folk": "ఆకుల్ల",
+          "roman": "aakulla",
+          "std": "ఆకుల్లో",
+          "meaning": "on the leaves",
+          "match": [
+            "ఆకుల్ల"
+          ]
+        },
+        {
+          "folk": "సీసల్ల",
+          "roman": "seesalla",
+          "std": "సీసాల్లో",
+          "meaning": "in the bottles",
+          "match": [
+            "సీసల్ల"
+          ]
+        },
+        {
+          "folk": "నడుముల్ల",
+          "roman": "nadumulla",
+          "std": "నడుములో",
+          "meaning": "at the waist",
+          "match": [
+            "నడుముల్ల"
+          ]
+        },
+        {
+          "folk": "తొవ్వల్ల",
+          "roman": "thovvalla",
+          "std": "తోవల్లో",
+          "meaning": "along the paths",
+          "match": [
+            "తొవ్వల్ల"
+          ]
+        },
+        {
+          "folk": "చెట్లల్ల",
+          "roman": "chetlalla",
+          "std": "చెట్లల్లో",
+          "meaning": "among the bushes",
+          "match": [
+            "చెట్లల్ల.*"
+          ]
+        },
+        {
+          "folk": "గుట్టల్ల",
+          "roman": "guttalla",
+          "std": "గుట్టల్లో",
+          "meaning": "on the hills",
+          "match": [
+            "గుట్టల్ల"
+          ]
+        }
       ]
     },
     {
-      "id": "deaspiration", "region": "Telangana", "name": "Deaspiration",
+      "id": "deaspiration",
+      "region": "Telangana",
+      "name": "Deaspiration",
       "summary": "Breath-heavy sounds such as “bh”, “dh” and “kh” come mostly from Sanskrit and are softened for loud outdoor performance. The lyrics in this archive are mostly written in standard spelling, so only some songs show it on the page; the first examples below are written that way, the rest are common in everyday speech.",
-      "cite": ["bhaskararao2017", "archive"],
+      "cite": [
+        "bhaskararao2017",
+        "archive"
+      ],
       "examples": [
-        {"folk": "బలే", "roman": "bale", "std": "భలే", "meaning": "wonderful! well done!", "match": ["బలే"]},
-        {"folk": "బామా", "roman": "baamaa", "std": "భామా", "meaning": "lovely lady", "match": ["బామా"]},
-        {"folk": "కత", "roman": "kata", "std": "కథ", "meaning": "story", "match": ["కత"]},
-        {"folk": "పోను", "roman": "ponu", "std": "ఫోను", "meaning": "phone (from English)", "match": ["పోను"]},
-        {"folk": "బక్తి", "roman": "bakti", "std": "భక్తి", "meaning": "devotion", "speech": true},
-        {"folk": "బయం", "roman": "bayam", "std": "భయం", "meaning": "fear", "speech": true},
-        {"folk": "బూమి", "roman": "boomi", "std": "భూమి", "meaning": "land, earth", "speech": true},
-        {"folk": "దర్మం", "roman": "darmam", "std": "ధర్మం", "meaning": "duty, righteousness", "speech": true},
-        {"folk": "సుకం", "roman": "sukam", "std": "సుఖం", "meaning": "comfort, happiness", "speech": true},
-        {"folk": "దుక్కం", "roman": "dukkam", "std": "దుఃఖం", "meaning": "grief", "speech": true}
+        {
+          "folk": "బలే",
+          "roman": "bale",
+          "std": "భలే",
+          "meaning": "wonderful! well done!",
+          "match": [
+            "బలే"
+          ]
+        },
+        {
+          "folk": "బామా",
+          "roman": "baamaa",
+          "std": "భామా",
+          "meaning": "lovely lady",
+          "match": [
+            "బామా"
+          ]
+        },
+        {
+          "folk": "కత",
+          "roman": "kata",
+          "std": "కథ",
+          "meaning": "story",
+          "match": [
+            "కత"
+          ]
+        },
+        {
+          "folk": "పోను",
+          "roman": "ponu",
+          "std": "ఫోను",
+          "meaning": "phone (from English)",
+          "match": [
+            "పోను"
+          ]
+        },
+        {
+          "folk": "బక్తి",
+          "roman": "bakti",
+          "std": "భక్తి",
+          "meaning": "devotion",
+          "speech": true
+        },
+        {
+          "folk": "బయం",
+          "roman": "bayam",
+          "std": "భయం",
+          "meaning": "fear",
+          "speech": true
+        },
+        {
+          "folk": "బూమి",
+          "roman": "boomi",
+          "std": "భూమి",
+          "meaning": "land, earth",
+          "speech": true
+        },
+        {
+          "folk": "దర్మం",
+          "roman": "darmam",
+          "std": "ధర్మం",
+          "meaning": "duty, righteousness",
+          "speech": true
+        },
+        {
+          "folk": "సుకం",
+          "roman": "sukam",
+          "std": "సుఖం",
+          "meaning": "comfort, happiness",
+          "speech": true
+        },
+        {
+          "folk": "దుక్కం",
+          "roman": "dukkam",
+          "std": "దుఃఖం",
+          "meaning": "grief",
+          "speech": true
+        }
       ]
     }
   ],
-
   "vocab": {
     "Andhra": [
-      {"group": "Field, farm and village work", "words": [
-        {"te": "మంచె", "roman": "Manche", "meaning": "A raised wooden watch-platform in the fields, the practical centre of crop-guarding and rural romance.", "match": ["మంచె.*"]},
-        {"te": "ఏరువాక", "roman": "Eruvaaka", "meaning": "The start of the farming season, when the first rains fall and ploughing begins.", "match": ["ఏరువాక.*"]},
-        {"te": "గుణపాము", "roman": "Gunapaamu", "meaning": "A heavy iron crowbar used for digging. In Ambaraye, the “-mu” ending is added to fit the rhythm.", "match": ["గుణపా.*|గునపా.*"]},
-        {"te": "కవ్వాము", "roman": "Kavvaamu", "meaning": "A wooden churning staff, used by women churning buttermilk.", "match": ["కవ్వాము|కవ్వం.*"]},
-        {"te": "దబ్బనం", "roman": "Dabbanam", "meaning": "A large, thick iron needle or awl, used for heavy work like stitching gunny bags.", "match": ["దబ్బనా.*|దబ్బనం.*"]},
-        {"te": "పగ్గాలు", "roman": "Paggaalu", "meaning": "Thick ropes used for tethering and driving draught animals.", "match": ["పగ్గా.*"]},
-        {"te": "ముగుదాడు", "roman": "Mugudaadu", "meaning": "The control rope passed through a bull’s nose.", "match": ["ముగుదా.*"]},
-        {"te": "పణకట్లు", "roman": "Panakatlu", "meaning": "The yoke attachments and bindings that tie draught animals to a plough or cart.", "match": ["పణకట్ల.*"]},
-        {"te": "దుక్కి", "roman": "Dukki", "meaning": "Ploughed land, or the ploughing itself.", "match": ["దుక్కి.*|దుక్కుల.*|దుక్కుల్లో"]},
-        {"te": "నాగలి", "roman": "Naagali", "meaning": "The wooden plough.", "match": ["నాగలి.*"]},
-        {"te": "బండ్లోళ్ళు", "roman": "Bandlollu", "meaning": "The community of cart drivers, from bandlu (carts) and vaallu (people).", "match": ["బండ్లోళ్ళ.*"]},
-        {"te": "సొప్ప బెండు", "roman": "Soppa bendu", "meaning": "Dried, hollow jowar stalks. In songs, a playful and harmless reprimand.", "match": ["సొప్ప.*"]},
-        {"te": "పైడి మోక", "roman": "Paidi moka", "meaning": "A golden sapling or precious crop sprout. Paidi is an old Dravidian word for gold.", "match": ["పైడి.*"]},
-        {"te": "బాయి", "roman": "Baayi", "meaning": "A village well (standard బావి).", "match": ["బాయి|బాయంటి|బాయిలోన"]},
-        {"te": "గుడిసె", "roman": "Gudise", "meaning": "A thatched hut, the home of the poorest families.", "match": ["గుడిసె.*"]}
-      ]},
-      {"group": "River, sea and fishing", "words": [
-        {"te": "హైలెస్సా", "roman": "Hailessa", "meaning": "A fishermen’s rhythmic chant, used to pull together on heavy nets and oars.", "match": ["హైలెస్సా.*"]},
-        {"te": "వంజరాలు", "roman": "Vanjaraalu", "meaning": "Seer fish (kingfish), showing the coastal community’s knowledge of marine life.", "match": ["వంజరా.*"]},
-        {"te": "బుర్ర మీను", "roman": "Burra meenu", "meaning": "A large-headed fish. Meenu is an ancient Dravidian word for fish.", "match": ["బుర్ర"], "songs": ["A033"]},
-        {"te": "చాకిరేవు", "roman": "Chaakirevu", "meaning": "The washing place by a river or pond, where clothes are beaten clean.", "match": ["చాకిరేవు|సాకిరేవు"]},
-        {"te": "లంక", "roman": "Lanka", "meaning": "A river island in the Godavari delta; lankallo is “on the islands”.", "match": ["లంకల్లో|లంక"]},
-        {"te": "ఏటిగట్టు", "roman": "Etigattu", "meaning": "The riverbank (eru, river + gattu, bank).", "match": ["ఏటిగట్టు.*"]},
-        {"te": "నావ", "roman": "Naava", "meaning": "A boat.", "match": ["నావ(లో|లోన|లు|ల|నంత)?"]},
-        {"te": "వల", "roman": "Vala", "meaning": "A fishing net.", "match": ["వల|వలలోన"]},
-        {"te": "కడలంచు", "roman": "Kadalanchu", "meaning": "The edge of the sea, the horizon (kadali, sea + anchu, edge).", "match": ["కడలంచు.*"]}
-      ]},
-      {"group": "Trees, birds and wild things", "words": [
-        {"te": "బొర్ర", "roman": "Borra", "meaning": "The hollow of an old tree trunk, where parrots and forest birds nest.", "match": ["బొర్ర.*"]},
-        {"te": "పిందె", "roman": "Pinde", "meaning": "A tiny, unripe fruit bud, distinct from kaaya (unripe fruit) and pandu (ripe fruit).", "match": ["పిందె.*"]},
-        {"te": "పెంట", "roman": "Penta", "meaning": "A dung heap or village waste pile.", "match": ["పెంట"]},
-        {"te": "గువ్వ", "roman": "Guvva", "meaning": "A dove, and a pet name for a girl.", "match": ["గువ్వ.*"]},
-        {"te": "గోరింక", "roman": "Gorinka", "meaning": "The myna bird, paired with the parrot in love songs.", "match": ["గోరింక.*"]},
-        {"te": "ఈత", "roman": "Eetha", "meaning": "The wild date palm, tapped for eetha kallu (date-palm toddy).", "match": [], "songs": ["A019", "A033", "A035", "T030", "T076", "T080"]},
-        {"te": "తాటి", "roman": "Thaati", "meaning": "The palmyra palm, source of toddy and ice-apples.", "match": ["తాటి.*"]}
-      ]},
-      {"group": "Food and drink", "words": [
-        {"te": "చద్ది కూడు", "roman": "Chaddi koodu", "meaning": "Fermented leftover cold rice, the food of fishermen and field labourers.", "match": ["చద్దికూడు"]},
-        {"te": "లేత ముంజులు", "roman": "Letha munjulu", "meaning": "The tender, translucent fruit of the palmyra palm, a coastal summer delicacy.", "match": ["ముంజులు"]},
-        {"te": "నల్లి కూర", "roman": "Nalli koora", "meaning": "A wild leafy green gathered by rural women.", "match": ["నల్లికూర"]},
-        {"te": "సిరిసెనగలు", "roman": "Sirisenagalu", "meaning": "Small country chickpeas, a staple crop and ritual offering.", "match": ["సిరిసెనగ.*"]},
-        {"te": "సకినాలు", "roman": "Sakinaalu", "meaning": "Crisp spirals of rice flour and sesame made for Sankranti.", "match": ["సకినాలు"]},
-        {"te": "కల్లు ముంత", "roman": "Kallu muntha", "meaning": "Palm toddy and the clay pot it is served in.", "match": ["ముంత.*"]},
-        {"te": "జొన్న రొట్టె", "roman": "Jonna rotte", "meaning": "Flatbread of jowar (sorghum), eaten with a lump of chilli paste.", "match": ["జొన్నల"]}
-      ]},
-      {"group": "Dress, ornament and the home", "words": [
-        {"te": "కోక", "roman": "Koka", "meaning": "A sari, in the older village word.", "match": ["కోక|కోకను|కోకలు"]},
-        {"te": "రైక", "roman": "Raika", "meaning": "A woman’s blouse (standard రవిక).", "match": ["రైక.*"]},
-        {"te": "పైట", "roman": "Paita", "meaning": "The loose end of the sari drawn over the shoulder.", "match": ["పైట.*"]},
-        {"te": "కొంగు", "roman": "Kongu", "meaning": "The end of a sari or cloth, where women tie small things.", "match": ["కొంగు.*"]},
-        {"te": "వడ్డాణం", "roman": "Vaddaanam", "meaning": "An ornamental waistband of gold or silver.", "match": ["వడ్డాణం.*"]},
-        {"te": "జూకాలు", "roman": "Jookaalu", "meaning": "Bell-shaped hanging earrings (jhumkas).", "match": ["జూకా.*"]},
-        {"te": "మువ్వలు", "roman": "Muvvalu", "meaning": "Little bells on anklets and on dancers’ feet.", "match": ["మువ్వ.*"]},
-        {"te": "కాటుక", "roman": "Kaatuka", "meaning": "Kohl for the eyes.", "match": ["కాటుక.*"]},
-        {"te": "బిందె", "roman": "Binde", "meaning": "A metal water pot carried on the hip.", "match": ["బిందె.*"]},
-        {"te": "చెంబు", "roman": "Chembu", "meaning": "A small round water vessel.", "match": ["చెంబు.*"]},
-        {"te": "గంప", "roman": "Gampa", "meaning": "A large basket carried on the head.", "match": ["గంప.*"]}
-      ]},
-      {"group": "Kin, people and festivals", "words": [
-        {"te": "మేనత్త", "roman": "Menattha", "meaning": "Father’s sister. Her son or daughter is the preferred match in a cross-cousin marriage.", "match": ["మేనత్త.*"]},
-        {"te": "మరదలు", "roman": "Maradalu", "meaning": "A female cross-cousin or sister-in-law, the teasing partner of love songs.", "match": ["మరదల.*"]},
-        {"te": "వియ్యాలవారు", "roman": "Viyyaalavaaru", "meaning": "The family a household marries into, honoured with feasts at weddings.", "match": ["వియ్యాల.*"]},
-        {"te": "నలుగు", "roman": "Nalugu", "meaning": "The turmeric-paste rub given to the bride and groom before a wedding.", "match": ["నలుగు.*"]},
-        {"te": "మంగలి", "roman": "Mangali", "meaning": "The village barber.", "match": ["మంగలి.*"]},
-        {"te": "కాసాలోడు", "roman": "Kaasaalodu", "meaning": "The goldsmith (standard కంసాలి).", "match": ["కాసాలో.*|కంసాలి.*"]},
-        {"te": "గొల్లోళ్ళు", "roman": "Gollollu", "meaning": "The Golla herding community, central to many Krishna songs.", "match": ["గొల్ల(ోళ్ల|ోల్ల|ొల్ల|భామ|భామల).*"]},
-        {"te": "ఎరుకల", "roman": "Erukala", "meaning": "The Yerukala, a wandering community of basket-makers and fortune-tellers.", "match": ["ఎరుకల.*"]},
-        {"te": "తిరునాళ్ళు", "roman": "Thirunaallu", "meaning": "A temple fair, with stalls, crowds and processions.", "match": ["తిరునాళ్ల.*|తిరునాళ్ళ.*"]},
-        {"te": "సంకురాతిరి", "roman": "Sankuraathiri", "meaning": "The village name for Sankranti, the harvest festival.", "match": ["సంకురాతిరి.*"]},
-        {"te": "మాపటేల", "roman": "Maapatela", "meaning": "Evening, the hour cattle come home.", "match": ["మాపటె?ల్ల.*|మాపటేళ.*"]},
-        {"te": "పొద్దు", "roman": "Poddu", "meaning": "The sun, and the time of day it marks; poddu poddunna is “at first light”.", "match": ["పొద్దు.*"]}
-      ]}
+      {
+        "group": "Field, farm and village work",
+        "words": [
+          {
+            "te": "మంచె",
+            "roman": "Manche",
+            "meaning": "A raised wooden watch-platform in the fields, the practical centre of crop-guarding and rural romance.",
+            "match": [
+              "మంచె.*"
+            ]
+          },
+          {
+            "te": "ఏరువాక",
+            "roman": "Eruvaaka",
+            "meaning": "The start of the farming season, when the first rains fall and ploughing begins.",
+            "match": [
+              "ఏరువాక.*"
+            ]
+          },
+          {
+            "te": "గుణపాము",
+            "roman": "Gunapaamu",
+            "meaning": "A heavy iron crowbar used for digging. In Ambaraye, the “-mu” ending is added to fit the rhythm.",
+            "match": [
+              "గుణపా.*|గునపా.*"
+            ]
+          },
+          {
+            "te": "కవ్వాము",
+            "roman": "Kavvaamu",
+            "meaning": "A wooden churning staff, used by women churning buttermilk.",
+            "match": [
+              "కవ్వాము|కవ్వం.*"
+            ]
+          },
+          {
+            "te": "దబ్బనం",
+            "roman": "Dabbanam",
+            "meaning": "A large, thick iron needle or awl, used for heavy work like stitching gunny bags.",
+            "match": [
+              "దబ్బనా.*|దబ్బనం.*"
+            ]
+          },
+          {
+            "te": "పగ్గాలు",
+            "roman": "Paggaalu",
+            "meaning": "Thick ropes used for tethering and driving draught animals.",
+            "match": [
+              "పగ్గా.*"
+            ]
+          },
+          {
+            "te": "ముగుదాడు",
+            "roman": "Mugudaadu",
+            "meaning": "The control rope passed through a bull’s nose.",
+            "match": [
+              "ముగుదా.*"
+            ]
+          },
+          {
+            "te": "పణకట్లు",
+            "roman": "Panakatlu",
+            "meaning": "The yoke attachments and bindings that tie draught animals to a plough or cart.",
+            "match": [
+              "పణకట్ల.*"
+            ]
+          },
+          {
+            "te": "దుక్కి",
+            "roman": "Dukki",
+            "meaning": "Ploughed land, or the ploughing itself.",
+            "match": [
+              "దుక్కి.*|దుక్కుల.*|దుక్కుల్లో"
+            ]
+          },
+          {
+            "te": "నాగలి",
+            "roman": "Naagali",
+            "meaning": "The wooden plough.",
+            "match": [
+              "నాగలి.*"
+            ]
+          },
+          {
+            "te": "బండ్లోళ్ళు",
+            "roman": "Bandlollu",
+            "meaning": "The community of cart drivers, from bandlu (carts) and vaallu (people).",
+            "match": [
+              "బండ్లోళ్ళ.*"
+            ]
+          },
+          {
+            "te": "సొప్ప బెండు",
+            "roman": "Soppa bendu",
+            "meaning": "Dried, hollow jowar stalks. In songs, a playful and harmless reprimand.",
+            "match": [
+              "సొప్ప.*"
+            ]
+          },
+          {
+            "te": "పైడి మోక",
+            "roman": "Paidi moka",
+            "meaning": "A golden sapling or precious crop sprout. Paidi is an old Dravidian word for gold.",
+            "match": [
+              "పైడి.*"
+            ]
+          },
+          {
+            "te": "బాయి",
+            "roman": "Baayi",
+            "meaning": "A village well (standard బావి).",
+            "match": [
+              "బాయి|బాయంటి|బాయిలోన"
+            ]
+          },
+          {
+            "te": "గుడిసె",
+            "roman": "Gudise",
+            "meaning": "A thatched hut, the home of the poorest families.",
+            "match": [
+              "గుడిసె.*"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "River, sea and fishing",
+        "words": [
+          {
+            "te": "హైలెస్సా",
+            "roman": "Hailessa",
+            "meaning": "A fishermen’s rhythmic chant, used to pull together on heavy nets and oars.",
+            "match": [
+              "హైలెస్సా.*"
+            ]
+          },
+          {
+            "te": "వంజరాలు",
+            "roman": "Vanjaraalu",
+            "meaning": "Seer fish (kingfish), showing the coastal community’s knowledge of marine life.",
+            "match": [
+              "వంజరా.*"
+            ]
+          },
+          {
+            "te": "బుర్ర మీను",
+            "roman": "Burra meenu",
+            "meaning": "A large-headed fish. Meenu is an ancient Dravidian word for fish.",
+            "match": [
+              "బుర్ర"
+            ],
+            "songs": [
+              "A033"
+            ]
+          },
+          {
+            "te": "చాకిరేవు",
+            "roman": "Chaakirevu",
+            "meaning": "The washing place by a river or pond, where clothes are beaten clean.",
+            "match": [
+              "చాకిరేవు|సాకిరేవు"
+            ]
+          },
+          {
+            "te": "లంక",
+            "roman": "Lanka",
+            "meaning": "A river island in the Godavari delta; lankallo is “on the islands”.",
+            "match": [
+              "లంకల్లో|లంక"
+            ]
+          },
+          {
+            "te": "ఏటిగట్టు",
+            "roman": "Etigattu",
+            "meaning": "The riverbank (eru, river + gattu, bank).",
+            "match": [
+              "ఏటిగట్టు.*"
+            ]
+          },
+          {
+            "te": "నావ",
+            "roman": "Naava",
+            "meaning": "A boat.",
+            "match": [
+              "నావ(లో|లోన|లు|ల|నంత)?"
+            ]
+          },
+          {
+            "te": "వల",
+            "roman": "Vala",
+            "meaning": "A fishing net.",
+            "match": [
+              "వల|వలలోన"
+            ]
+          },
+          {
+            "te": "కడలంచు",
+            "roman": "Kadalanchu",
+            "meaning": "The edge of the sea, the horizon (kadali, sea + anchu, edge).",
+            "match": [
+              "కడలంచు.*"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Trees, birds and wild things",
+        "words": [
+          {
+            "te": "బొర్ర",
+            "roman": "Borra",
+            "meaning": "The hollow of an old tree trunk, where parrots and forest birds nest.",
+            "match": [
+              "బొర్ర.*"
+            ]
+          },
+          {
+            "te": "పిందె",
+            "roman": "Pinde",
+            "meaning": "A tiny, unripe fruit bud, distinct from kaaya (unripe fruit) and pandu (ripe fruit).",
+            "match": [
+              "పిందె.*"
+            ]
+          },
+          {
+            "te": "పెంట",
+            "roman": "Penta",
+            "meaning": "A dung heap or village waste pile.",
+            "match": [
+              "పెంట"
+            ]
+          },
+          {
+            "te": "గువ్వ",
+            "roman": "Guvva",
+            "meaning": "A dove, and a pet name for a girl.",
+            "match": [
+              "గువ్వ.*"
+            ]
+          },
+          {
+            "te": "గోరింక",
+            "roman": "Gorinka",
+            "meaning": "The myna bird, paired with the parrot in love songs.",
+            "match": [
+              "గోరింక.*"
+            ]
+          },
+          {
+            "te": "ఈత",
+            "roman": "Eetha",
+            "meaning": "The wild date palm, tapped for eetha kallu (date-palm toddy).",
+            "match": [],
+            "songs": [
+              "A019",
+              "A033",
+              "A035",
+              "T030",
+              "T076",
+              "T080"
+            ]
+          },
+          {
+            "te": "తాటి",
+            "roman": "Thaati",
+            "meaning": "The palmyra palm, source of toddy and ice-apples.",
+            "match": [
+              "తాటి.*"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Food and drink",
+        "words": [
+          {
+            "te": "చద్ది కూడు",
+            "roman": "Chaddi koodu",
+            "meaning": "Fermented leftover cold rice, the food of fishermen and field labourers.",
+            "match": [
+              "చద్దికూడు"
+            ]
+          },
+          {
+            "te": "లేత ముంజులు",
+            "roman": "Letha munjulu",
+            "meaning": "The tender, translucent fruit of the palmyra palm, a coastal summer delicacy.",
+            "match": [
+              "ముంజులు"
+            ]
+          },
+          {
+            "te": "నల్లి కూర",
+            "roman": "Nalli koora",
+            "meaning": "A wild leafy green gathered by rural women.",
+            "match": [
+              "నల్లికూర"
+            ]
+          },
+          {
+            "te": "సిరిసెనగలు",
+            "roman": "Sirisenagalu",
+            "meaning": "Small country chickpeas, a staple crop and ritual offering.",
+            "match": [
+              "సిరిసెనగ.*"
+            ]
+          },
+          {
+            "te": "సకినాలు",
+            "roman": "Sakinaalu",
+            "meaning": "Crisp spirals of rice flour and sesame made for Sankranti.",
+            "match": [
+              "సకినాలు"
+            ]
+          },
+          {
+            "te": "కల్లు ముంత",
+            "roman": "Kallu muntha",
+            "meaning": "Palm toddy and the clay pot it is served in.",
+            "match": [
+              "ముంత.*"
+            ]
+          },
+          {
+            "te": "జొన్న రొట్టె",
+            "roman": "Jonna rotte",
+            "meaning": "Flatbread of jowar (sorghum), eaten with a lump of chilli paste.",
+            "match": [
+              "జొన్నల"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Dress, ornament and the home",
+        "words": [
+          {
+            "te": "కోక",
+            "roman": "Koka",
+            "meaning": "A sari, in the older village word.",
+            "match": [
+              "కోక|కోకను|కోకలు"
+            ]
+          },
+          {
+            "te": "రైక",
+            "roman": "Raika",
+            "meaning": "A woman’s blouse (standard రవిక).",
+            "match": [
+              "రైక.*"
+            ]
+          },
+          {
+            "te": "పైట",
+            "roman": "Paita",
+            "meaning": "The loose end of the sari drawn over the shoulder.",
+            "match": [
+              "పైట.*"
+            ]
+          },
+          {
+            "te": "కొంగు",
+            "roman": "Kongu",
+            "meaning": "The end of a sari or cloth, where women tie small things.",
+            "match": [
+              "కొంగు.*"
+            ]
+          },
+          {
+            "te": "వడ్డాణం",
+            "roman": "Vaddaanam",
+            "meaning": "An ornamental waistband of gold or silver.",
+            "match": [
+              "వడ్డాణం.*"
+            ]
+          },
+          {
+            "te": "జూకాలు",
+            "roman": "Jookaalu",
+            "meaning": "Bell-shaped hanging earrings (jhumkas).",
+            "match": [
+              "జూకా.*"
+            ]
+          },
+          {
+            "te": "మువ్వలు",
+            "roman": "Muvvalu",
+            "meaning": "Little bells on anklets and on dancers’ feet.",
+            "match": [
+              "మువ్వ.*"
+            ]
+          },
+          {
+            "te": "కాటుక",
+            "roman": "Kaatuka",
+            "meaning": "Kohl for the eyes.",
+            "match": [
+              "కాటుక.*"
+            ]
+          },
+          {
+            "te": "బిందె",
+            "roman": "Binde",
+            "meaning": "A metal water pot carried on the hip.",
+            "match": [
+              "బిందె.*"
+            ]
+          },
+          {
+            "te": "చెంబు",
+            "roman": "Chembu",
+            "meaning": "A small round water vessel.",
+            "match": [
+              "చెంబు.*"
+            ]
+          },
+          {
+            "te": "గంప",
+            "roman": "Gampa",
+            "meaning": "A large basket carried on the head.",
+            "match": [
+              "గంప.*"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Kin, people and festivals",
+        "words": [
+          {
+            "te": "మేనత్త",
+            "roman": "Menattha",
+            "meaning": "Father’s sister. Her son or daughter is the preferred match in a cross-cousin marriage.",
+            "match": [
+              "మేనత్త.*"
+            ]
+          },
+          {
+            "te": "మరదలు",
+            "roman": "Maradalu",
+            "meaning": "A female cross-cousin or sister-in-law, the teasing partner of love songs.",
+            "match": [
+              "మరదల.*"
+            ]
+          },
+          {
+            "te": "వియ్యాలవారు",
+            "roman": "Viyyaalavaaru",
+            "meaning": "The family a household marries into, honoured with feasts at weddings.",
+            "match": [
+              "వియ్యాల.*"
+            ]
+          },
+          {
+            "te": "నలుగు",
+            "roman": "Nalugu",
+            "meaning": "The turmeric-paste rub given to the bride and groom before a wedding.",
+            "match": [
+              "నలుగు.*"
+            ]
+          },
+          {
+            "te": "మంగలి",
+            "roman": "Mangali",
+            "meaning": "The village barber.",
+            "match": [
+              "మంగలి.*"
+            ]
+          },
+          {
+            "te": "కాసాలోడు",
+            "roman": "Kaasaalodu",
+            "meaning": "The goldsmith (standard కంసాలి).",
+            "match": [
+              "కాసాలో.*|కంసాలి.*"
+            ]
+          },
+          {
+            "te": "గొల్లోళ్ళు",
+            "roman": "Gollollu",
+            "meaning": "The Golla herding community, central to many Krishna songs.",
+            "match": [
+              "గొల్ల(ోళ్ల|ోల్ల|ొల్ల|భామ|భామల).*"
+            ]
+          },
+          {
+            "te": "ఎరుకల",
+            "roman": "Erukala",
+            "meaning": "The Yerukala, a wandering community of basket-makers and fortune-tellers.",
+            "match": [
+              "ఎరుకల.*"
+            ]
+          },
+          {
+            "te": "తిరునాళ్ళు",
+            "roman": "Thirunaallu",
+            "meaning": "A temple fair, with stalls, crowds and processions.",
+            "match": [
+              "తిరునాళ్ల.*|తిరునాళ్ళ.*"
+            ]
+          },
+          {
+            "te": "సంకురాతిరి",
+            "roman": "Sankuraathiri",
+            "meaning": "The village name for Sankranti, the harvest festival.",
+            "match": [
+              "సంకురాతిరి.*"
+            ]
+          },
+          {
+            "te": "మాపటేల",
+            "roman": "Maapatela",
+            "meaning": "Evening, the hour cattle come home.",
+            "match": [
+              "మాపటె?ల్ల.*|మాపటేళ.*"
+            ]
+          },
+          {
+            "te": "పొద్దు",
+            "roman": "Poddu",
+            "meaning": "The sun, and the time of day it marks; poddu poddunna is “at first light”.",
+            "match": [
+              "పొద్దు.*"
+            ]
+          }
+        ]
+      }
     ],
     "Telangana": [
-      {"group": "Farming, food and labour", "words": [
-        {"te": "మాగాణి", "roman": "Maagaani", "meaning": "Highly fertile, irrigated wetland. In dry regions, a metaphor for radiance or wealth.", "std": "సారవంతమైన భూమి", "match": ["మాగాణి.*"]},
-        {"te": "చెలకలు / సేను", "roman": "Chelakalu / Senu", "meaning": "Dry, rain-dependent fields of the Deccan plateau.", "std": "పొలము", "match": ["చెలక.*|సెలక.*"]},
-        {"te": "అరకలు", "roman": "Arakalu", "meaning": "Ploughs with their pair of bullocks; to “hold the arakalu” is to work the land.", "std": "నాగళ్ళు", "match": ["అరక(లు|ల).*"]},
-        {"te": "కాడి", "roman": "Kaadi", "meaning": "The yoke laid across the bullocks’ necks.", "std": "కాడి", "match": ["కాడి(ని|యే)?"], "songs": ["T008", "T036", "T037"]},
-        {"te": "ఎసరు", "roman": "Yesaru", "meaning": "Boiling water kept on the stove for cooking rice or porridge.", "std": "వంట నీరు", "match": ["ఎసరు.*"]},
-        {"te": "గడక / అంబలి", "roman": "Gadaka / Ambali", "meaning": "A thick millet porridge, the everyday food of the poorest families.", "std": "జావ", "match": ["గడక|అంబలి.*"]},
-        {"te": "చల్ల", "roman": "Challa / Salla", "meaning": "Buttermilk, a staple drink in the heat; often softened to salla in speech.", "std": "మజ్జిగ", "match": ["చల్లాల"], "songs": ["T075"]},
-        {"te": "పలుగు", "roman": "Palugu", "meaning": "A crowbar or iron digging bar, a tool of physical labour.", "std": "గునపము", "match": ["పలుగు|పలుగులై"]},
-        {"te": "సుక్కెంట", "roman": "Sukkenta", "meaning": "A drop of toddy or liquor, often in songs of the toddy-tapper community.", "std": "చుక్క", "match": ["సుక్కెంట.*"]},
-        {"te": "సారా", "roman": "Saara", "meaning": "Arrack, country liquor; the ruin of many households in the songs.", "std": "సారాయి", "match": ["సారా|సారాయి|సారాలు"]},
-        {"te": "సిగురు సింతల్ల", "roman": "Siguru sinthalla", "meaning": "Among the tender tamarind leaves, a poetic backdrop.", "std": "చింత చిగురు", "match": ["సింతల్ల"]},
-        {"te": "కూలి", "roman": "Kooli", "meaning": "Daily wage labour, and the wage itself.", "std": "కూలి", "match": ["కూలి.*"]},
-        {"te": "పత్తి", "roman": "Patthi", "meaning": "Cotton, the cash crop that brought debt to many farmers.", "std": "పత్తి", "match": ["పత్తి"]},
-        {"te": "బుంగ", "roman": "Bunga", "meaning": "A round clay or metal water pot.", "std": "కుండ", "match": ["బుంగ"]},
-        {"te": "మిరిచి", "roman": "Mirichi", "meaning": "Chilli (standard మిరప).", "std": "మిరప", "match": ["మిరిచి.*"]},
-        {"te": "వాగు", "roman": "Vaagu", "meaning": "A seasonal stream that runs only in the rains.", "std": "ఏరు", "match": ["వాగు(ల|లు|కు|ల్లో|ల్లా)?"]},
-        {"te": "తొవ్వ", "roman": "Thovva", "meaning": "A path or road.", "std": "దారి", "match": ["తొవ్వ.*|తోవ(ల్లో|ల్లోన|ట్ల)"]},
-        {"te": "సందెకాడ", "roman": "Sandekaada", "meaning": "At dusk, when work ends and lovers meet.", "std": "సాయంత్రం", "match": ["సందెకాడ"]}
-      ]},
-      {"group": "Land, debt and power", "words": [
-        {"te": "లాగోడి", "roman": "Laagodi", "meaning": "The money borrowed to start a crop, a sign of the burden of rural debt.", "std": "పెట్టుబడి", "match": ["లాగోడి.*"]},
-        {"te": "మిత్తి", "roman": "Mitthi", "meaning": "Interest on a loan, usually at a moneylender’s crushing rate.", "std": "వడ్డీ", "match": ["మిత్తీ.*|మిత్తి.*"]},
-        {"te": "కయ్యలు", "roman": "Kayyalu", "meaning": "Pits and ruined land, describing the devastation of open-cast mining.", "std": "గుంతలు", "match": ["కయ్యలు"]},
-        {"te": "దొర", "roman": "Dora", "meaning": "The village landlord, master of land and labour under the old feudal order.", "std": "భూస్వామి", "match": ["దొర|దొరలు|దొరల|దొరలకు"]},
-        {"te": "గడీ", "roman": "Gadi", "meaning": "The fortified mansion of a dora, the seat of his power over the village.", "std": "కోట", "match": ["గడీ.*"]},
-        {"te": "పటేలు", "roman": "Patelu", "meaning": "The village headman (from Marathi pāṭīl).", "std": "గ్రామపెద్ద", "match": ["పటేలు.*"]},
-        {"te": "షావుకారు", "roman": "Shaavukaaru", "meaning": "The moneylender (from Hindi sāhūkār).", "std": "వడ్డీ వ్యాపారి", "match": ["షావుకా.*|సావుకా.*"]},
-        {"te": "సింగరేణి", "roman": "Singareni", "meaning": "The coal mines of northern Telangana, a symbol of both work and loss.", "std": "", "match": ["సింగరేణి.*"]},
-        {"te": "గవ్వ", "roman": "Gavva", "meaning": "A cowrie shell; chilligavva, “a cracked cowrie”, means not a single coin.", "std": "పైసా", "match": ["గవ్వ|చిల్లిగవ్వ.*"]}
-      ]},
-      {"group": "Emotion, expression and kinship", "words": [
-        {"te": "అరిగోస / గోస", "roman": "Arigosa / Gosa", "meaning": "Severe suffering, profound grief or unbearable torment.", "std": "కష్టము / దుఃఖము", "match": ["గోస|అరిగోస"]},
-        {"te": "రంధి", "roman": "Randhi", "meaning": "Deep worry, intense anxiety or mental distress.", "std": "విచారము / ఆందోళన", "match": ["రంధి.*|రంది(లో)?"]},
-        {"te": "లొల్లి", "roman": "Lolli", "meaning": "A noisy quarrel or disturbance, common in songs about domestic disputes.", "std": "గొడవ", "match": ["లొల్లి.*"]},
-        {"te": "గయ్యాలి గంప", "roman": "Gayyaali gampa", "meaning": "“A basket of quarrels”: an idiom for an extremely argumentative woman.", "std": "గయ్యాళి", "match": ["గయ్యాలి.*"]},
-        {"te": "బవురుపొలేశాలు", "roman": "Bavurupoleshalu", "meaning": "Fake crying, or exaggerated wailing to win sympathy.", "std": "దొంగ ఏడుపు", "match": ["బవురు.*"]},
-        {"te": "ఆగం", "roman": "Aagam", "meaning": "A mess, an uproar; aagam jeyyi is to throw everything into turmoil.", "std": "అల్లకల్లోలం", "match": ["ఆగం.*"]},
-        {"te": "పోరగాడు / పోరి", "roman": "Poragaadu / Pori", "meaning": "A young lad, a young girl. Purely native words.", "std": "బాలుడు / బాలిక", "match": ["పోరగా.*|పోరి"]},
-        {"te": "అవ్వ", "roman": "Avva", "meaning": "Mother, or grandmother; avvagaarillu is a married woman’s mother’s home.", "std": "అమ్మ", "match": ["అవ్వ|అవ్వగారింట్ల"]},
-        {"te": "బాపు", "roman": "Baapu", "meaning": "Father.", "std": "నాన్న", "match": ["బాపు"], "songs": ["T011"]},
-        {"te": "బిడ్డ", "roman": "Bidda", "meaning": "In Telangana, a daughter (elsewhere, any child).", "std": "కూతురు", "match": ["బిడ్డ|బిడ్డను"]},
-        {"te": "పెండ్లాం", "roman": "Pendlaam", "meaning": "Wife (standard పెళ్ళాం).", "std": "భార్య", "match": ["పెండ్లా.*"]},
-        {"te": "మొగుడు", "roman": "Mogudu", "meaning": "Husband; mogodu is a man, a he-man.", "std": "భర్త", "match": ["మొగుడ.*|మొగోడ.*"]},
-        {"te": "కండ్లు", "roman": "Kandlu", "meaning": "Eyes (standard కళ్ళు).", "std": "కళ్ళు", "match": ["కండ్ల.*|కండ్లు"]},
-        {"te": "పెండ్లి", "roman": "Pendli", "meaning": "Wedding (standard పెళ్ళి).", "std": "పెళ్ళి", "match": ["పెండ్లి.*"]},
-        {"te": "రాతిరి", "roman": "Raathiri", "meaning": "Night (standard రాత్రి).", "std": "రాత్రి", "match": ["రాతిరి.*"]},
-        {"te": "ఏంది", "roman": "Endi", "meaning": "What? (standard ఏమిటి).", "std": "ఏమిటి", "match": ["ఏంది.*"]},
-        {"te": "ఎట్ల / గిట్ల", "roman": "Etla / Gitla", "meaning": "How? / like this.", "std": "ఎలా / ఇలా", "match": ["ఎట్ల|గిట్ల"]},
-        {"te": "ఇగ", "roman": "Iga", "meaning": "Now, from now on.", "std": "ఇక", "match": ["ఇగ"]}
-      ]},
-      {"group": "Goddesses, fairs and the village", "words": [
-        {"te": "బోనాలు", "roman": "Bonaalu", "meaning": "Pots of cooked rice carried on the head as an offering to the goddess.", "std": "నైవేద్యం", "match": ["బోనా?(ం|లు|ల)"]},
-        {"te": "పోతురాజు", "roman": "Pothuraaju", "meaning": "The goddess’s brother, danced by a man with a whip at Bonalu.", "std": "", "match": ["పోతురాజు.*|పోతురాజుల"]},
-        {"te": "శివసత్తులు", "roman": "Shivasatthulu", "meaning": "Women devotees who become possessed by the goddess during the festival.", "std": "", "match": ["శివసత్తు.*"]},
-        {"te": "జాతర", "roman": "Jaathara", "meaning": "A village or forest fair held for a deity.", "std": "ఉత్సవం", "match": ["జాతర.*"]},
-        {"te": "గూడెం", "roman": "Goodem", "meaning": "A tribal hamlet in the forest.", "std": "పల్లె", "match": ["గూడెం.*|గూడానికి|గూడాలు.*"]},
-        {"te": "తండా", "roman": "Thanda", "meaning": "A Lambadi (Banjara) settlement.", "std": "", "match": ["తండా.*"]}
-      ]},
-      {"group": "From Dakhni Urdu, Persian and Marathi", "id": "dakhni", "words": [
-        {"te": "మస్తు", "roman": "Masthu", "meaning": "Plenty, great, fine-looking.", "root": "Persian mast", "match": ["మస్తు.*"]},
-        {"te": "జర", "roman": "Jara", "meaning": "A little, just.", "root": "Urdu zarā", "match": ["జర"]},
-        {"te": "లడాయి", "roman": "Ladaayi", "meaning": "A fight, a battle.", "root": "Urdu laṛāī", "match": ["లడాయి.*"]},
-        {"te": "జాలిం", "roman": "Jaalim", "meaning": "A tyrant, an oppressor; “jaalim kaun re?” is “who is the tyrant?”", "root": "Arabic-Urdu zālim", "match": ["జాలిం"]},
-        {"te": "జులుం", "roman": "Julum", "meaning": "Oppression, high-handedness.", "root": "Arabic-Urdu zulm", "match": ["జులుం.*|జులుమ.*"]},
-        {"te": "సర్కారు", "roman": "Sarkaaru", "meaning": "The government.", "root": "Persian sarkār", "match": ["సర్కా(రు|ర).*"]},
-        {"te": "హక్కు", "roman": "Hakku", "meaning": "A right, a rightful claim.", "root": "Arabic ḥaqq", "match": ["హక్కు.*"]},
-        {"te": "బజారు", "roman": "Bajaaru", "meaning": "The market, the street.", "root": "Persian bāzār", "match": ["బజారు.*|బజార్.*"]},
-        {"te": "దుకాణం", "roman": "Dukaanam", "meaning": "A shop; kallu dukaanam is the toddy shop.", "root": "Arabic-Persian dukān", "match": ["దుకా.*"]},
-        {"te": "దోస్తు", "roman": "Dosthu", "meaning": "A friend.", "root": "Persian dost", "match": ["దోస్తు.*"]},
-        {"te": "జవాబు", "roman": "Javaabu", "meaning": "An answer, a reply.", "root": "Arabic-Persian jawāb", "match": ["జవాబు.*"]},
-        {"te": "జానా", "roman": "Jaana", "meaning": "Darling, beloved.", "root": "Persian jān", "match": ["జానా"]},
-        {"te": "జబర్దస్తు", "roman": "Jabardasthu", "meaning": "Terrific, powerful, striking.", "root": "Persian zabardast", "match": ["జబర్ద.*"]},
-        {"te": "అత్తరు", "roman": "Attharu", "meaning": "Perfume; attaru saayabu is the perfume-seller.", "root": "Arabic-Persian ʿiṭr", "match": ["అత్తరు.*"]},
-        {"te": "సాయబు", "roman": "Saayabu", "meaning": "Sir, gentleman; a polite word for a Muslim man.", "root": "Arabic-Urdu ṣāḥib", "match": ["సాయబు|సాయబో"]},
-        {"te": "సిపాయి", "roman": "Sipaayi", "meaning": "A soldier.", "root": "Persian sipāhī", "match": ["సిపాయి.*"]},
-        {"te": "ధూమ్ ధామ్", "roman": "Dhoom dhaam", "meaning": "A noisy, festive celebration.", "root": "Urdu dhūm-dhām", "match": ["ధూమ్"]},
-        {"te": "రుమాలు", "roman": "Rumaalu", "meaning": "A handkerchief.", "root": "Persian rūmāl", "match": ["రుమా.*"]},
-        {"te": "దారు", "roman": "Daaru", "meaning": "Liquor.", "root": "Persian dārū", "match": ["దారు"], "songs": ["T008"]},
-        {"te": "బేటీ", "roman": "Beti", "meaning": "Daughter; sung in a Lambadi song about a mother-in-law.", "root": "Hindi-Urdu beṭī", "match": ["బేటీ.*"]},
-        {"te": "సాసు", "roman": "Saasu", "meaning": "Mother-in-law, used in Lambadi songs.", "root": "Hindi-Marathi sāsū", "match": ["సాసు.*"]},
-        {"te": "పైసలు", "roman": "Paisalu", "meaning": "Money or wealth.", "root": "Hindi-Urdu paisā", "match": ["పైసలు|పైసలన్నీ|పైసలేదు"]},
-        {"te": "అంగి", "roman": "Angi", "meaning": "A shirt or upper-body garment.", "root": "Ang (body covering)", "match": ["అంగి.*"]},
-        {"te": "మాయదారి", "roman": "Maayadaari", "meaning": "Deceptive, magical or tricky. Often used of local deities.", "root": "Maya (illusion) + Dar (holder)", "match": ["మాయదారి.*"]},
-        {"te": "బట్టీ సారా", "roman": "Bhatti saara", "meaning": "Distilled country liquor.", "root": "Bhatti (kiln, still)", "match": [], "songs": ["A018", "T075"]},
-        {"te": "లష్కర్", "roman": "Lashkar", "meaning": "A military camp. In songs, the city of Secunderabad.", "root": "Persian lashkar (army, camp)", "match": ["లష్క.*"]}
-      ]}
+      {
+        "group": "Farming, food and labour",
+        "words": [
+          {
+            "te": "మాగాణి",
+            "roman": "Maagaani",
+            "meaning": "Highly fertile, irrigated wetland. In dry regions, a metaphor for radiance or wealth.",
+            "std": "సారవంతమైన భూమి",
+            "match": [
+              "మాగాణి.*"
+            ]
+          },
+          {
+            "te": "చెలకలు / సేను",
+            "roman": "Chelakalu / Senu",
+            "meaning": "Dry, rain-dependent fields of the Deccan plateau.",
+            "std": "పొలము",
+            "match": [
+              "చెలక.*|సెలక.*"
+            ]
+          },
+          {
+            "te": "అరకలు",
+            "roman": "Arakalu",
+            "meaning": "Ploughs with their pair of bullocks; to “hold the arakalu” is to work the land.",
+            "std": "నాగళ్ళు",
+            "match": [
+              "అరక(లు|ల).*"
+            ]
+          },
+          {
+            "te": "కాడి",
+            "roman": "Kaadi",
+            "meaning": "The yoke laid across the bullocks’ necks.",
+            "std": "కాడి",
+            "match": [
+              "కాడి(ని|యే)?"
+            ],
+            "songs": [
+              "T008",
+              "T036",
+              "T037"
+            ]
+          },
+          {
+            "te": "ఎసరు",
+            "roman": "Yesaru",
+            "meaning": "Boiling water kept on the stove for cooking rice or porridge.",
+            "std": "వంట నీరు",
+            "match": [
+              "ఎసరు.*"
+            ]
+          },
+          {
+            "te": "గడక / అంబలి",
+            "roman": "Gadaka / Ambali",
+            "meaning": "A thick millet porridge, the everyday food of the poorest families.",
+            "std": "జావ",
+            "match": [
+              "గడక|అంబలి.*"
+            ]
+          },
+          {
+            "te": "చల్ల",
+            "roman": "Challa / Salla",
+            "meaning": "Buttermilk, a staple drink in the heat; often softened to salla in speech.",
+            "std": "మజ్జిగ",
+            "match": [
+              "చల్లాల"
+            ],
+            "songs": [
+              "T075"
+            ]
+          },
+          {
+            "te": "పలుగు",
+            "roman": "Palugu",
+            "meaning": "A crowbar or iron digging bar, a tool of physical labour.",
+            "std": "గునపము",
+            "match": [
+              "పలుగు|పలుగులై"
+            ]
+          },
+          {
+            "te": "సుక్కెంట",
+            "roman": "Sukkenta",
+            "meaning": "A drop of toddy or liquor, often in songs of the toddy-tapper community.",
+            "std": "చుక్క",
+            "match": [
+              "సుక్కెంట.*"
+            ]
+          },
+          {
+            "te": "సారా",
+            "roman": "Saara",
+            "meaning": "Arrack, country liquor; the ruin of many households in the songs.",
+            "std": "సారాయి",
+            "match": [
+              "సారా|సారాయి|సారాలు"
+            ]
+          },
+          {
+            "te": "సిగురు సింతల్ల",
+            "roman": "Siguru sinthalla",
+            "meaning": "Among the tender tamarind leaves, a poetic backdrop.",
+            "std": "చింత చిగురు",
+            "match": [
+              "సింతల్ల"
+            ]
+          },
+          {
+            "te": "కూలి",
+            "roman": "Kooli",
+            "meaning": "Daily wage labour, and the wage itself.",
+            "std": "కూలి",
+            "match": [
+              "కూలి.*"
+            ]
+          },
+          {
+            "te": "పత్తి",
+            "roman": "Patthi",
+            "meaning": "Cotton, the cash crop that brought debt to many farmers.",
+            "std": "పత్తి",
+            "match": [
+              "పత్తి"
+            ]
+          },
+          {
+            "te": "బుంగ",
+            "roman": "Bunga",
+            "meaning": "A round clay or metal water pot.",
+            "std": "కుండ",
+            "match": [
+              "బుంగ"
+            ]
+          },
+          {
+            "te": "మిరిచి",
+            "roman": "Mirichi",
+            "meaning": "Chilli (standard మిరప).",
+            "std": "మిరప",
+            "match": [
+              "మిరిచి.*"
+            ]
+          },
+          {
+            "te": "వాగు",
+            "roman": "Vaagu",
+            "meaning": "A seasonal stream that runs only in the rains.",
+            "std": "ఏరు",
+            "match": [
+              "వాగు(ల|లు|కు|ల్లో|ల్లా)?"
+            ]
+          },
+          {
+            "te": "తొవ్వ",
+            "roman": "Thovva",
+            "meaning": "A path or road.",
+            "std": "దారి",
+            "match": [
+              "తొవ్వ.*|తోవ(ల్లో|ల్లోన|ట్ల)"
+            ]
+          },
+          {
+            "te": "సందెకాడ",
+            "roman": "Sandekaada",
+            "meaning": "At dusk, when work ends and lovers meet.",
+            "std": "సాయంత్రం",
+            "match": [
+              "సందెకాడ"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Land, debt and power",
+        "words": [
+          {
+            "te": "లాగోడి",
+            "roman": "Laagodi",
+            "meaning": "The money borrowed to start a crop, a sign of the burden of rural debt.",
+            "std": "పెట్టుబడి",
+            "match": [
+              "లాగోడి.*"
+            ]
+          },
+          {
+            "te": "మిత్తి",
+            "roman": "Mitthi",
+            "meaning": "Interest on a loan, usually at a moneylender’s crushing rate.",
+            "std": "వడ్డీ",
+            "match": [
+              "మిత్తీ.*|మిత్తి.*"
+            ]
+          },
+          {
+            "te": "కయ్యలు",
+            "roman": "Kayyalu",
+            "meaning": "Pits and ruined land, describing the devastation of open-cast mining.",
+            "std": "గుంతలు",
+            "match": [
+              "కయ్యలు"
+            ]
+          },
+          {
+            "te": "దొర",
+            "roman": "Dora",
+            "meaning": "The village landlord, master of land and labour under the old feudal order.",
+            "std": "భూస్వామి",
+            "match": [
+              "దొర|దొరలు|దొరల|దొరలకు"
+            ]
+          },
+          {
+            "te": "గడీ",
+            "roman": "Gadi",
+            "meaning": "The fortified mansion of a dora, the seat of his power over the village.",
+            "std": "కోట",
+            "match": [
+              "గడీ.*"
+            ]
+          },
+          {
+            "te": "పటేలు",
+            "roman": "Patelu",
+            "meaning": "The village headman (from Marathi pāṭīl).",
+            "std": "గ్రామపెద్ద",
+            "match": [
+              "పటేలు.*"
+            ]
+          },
+          {
+            "te": "షావుకారు",
+            "roman": "Shaavukaaru",
+            "meaning": "The moneylender (from Hindi sāhūkār).",
+            "std": "వడ్డీ వ్యాపారి",
+            "match": [
+              "షావుకా.*|సావుకా.*"
+            ]
+          },
+          {
+            "te": "సింగరేణి",
+            "roman": "Singareni",
+            "meaning": "The coal mines of northern Telangana, a symbol of both work and loss.",
+            "std": "",
+            "match": [
+              "సింగరేణి.*"
+            ]
+          },
+          {
+            "te": "గవ్వ",
+            "roman": "Gavva",
+            "meaning": "A cowrie shell; chilligavva, “a cracked cowrie”, means not a single coin.",
+            "std": "పైసా",
+            "match": [
+              "గవ్వ|చిల్లిగవ్వ.*"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Emotion, expression and kinship",
+        "words": [
+          {
+            "te": "అరిగోస / గోస",
+            "roman": "Arigosa / Gosa",
+            "meaning": "Severe suffering, profound grief or unbearable torment.",
+            "std": "కష్టము / దుఃఖము",
+            "match": [
+              "గోస|అరిగోస"
+            ]
+          },
+          {
+            "te": "రంధి",
+            "roman": "Randhi",
+            "meaning": "Deep worry, intense anxiety or mental distress.",
+            "std": "విచారము / ఆందోళన",
+            "match": [
+              "రంధి.*|రంది(లో)?"
+            ]
+          },
+          {
+            "te": "లొల్లి",
+            "roman": "Lolli",
+            "meaning": "A noisy quarrel or disturbance, common in songs about domestic disputes.",
+            "std": "గొడవ",
+            "match": [
+              "లొల్లి.*"
+            ]
+          },
+          {
+            "te": "గయ్యాలి గంప",
+            "roman": "Gayyaali gampa",
+            "meaning": "“A basket of quarrels”: an idiom for an extremely argumentative woman.",
+            "std": "గయ్యాళి",
+            "match": [
+              "గయ్యాలి.*"
+            ]
+          },
+          {
+            "te": "బవురుపొలేశాలు",
+            "roman": "Bavurupoleshalu",
+            "meaning": "Fake crying, or exaggerated wailing to win sympathy.",
+            "std": "దొంగ ఏడుపు",
+            "match": [
+              "బవురు.*"
+            ]
+          },
+          {
+            "te": "ఆగం",
+            "roman": "Aagam",
+            "meaning": "A mess, an uproar; aagam jeyyi is to throw everything into turmoil.",
+            "std": "అల్లకల్లోలం",
+            "match": [
+              "ఆగం.*"
+            ]
+          },
+          {
+            "te": "పోరగాడు / పోరి",
+            "roman": "Poragaadu / Pori",
+            "meaning": "A young lad, a young girl. Purely native words.",
+            "std": "బాలుడు / బాలిక",
+            "match": [
+              "పోరగా.*|పోరి"
+            ]
+          },
+          {
+            "te": "అవ్వ",
+            "roman": "Avva",
+            "meaning": "Mother, or grandmother; avvagaarillu is a married woman’s mother’s home.",
+            "std": "అమ్మ",
+            "match": [
+              "అవ్వ|అవ్వగారింట్ల"
+            ]
+          },
+          {
+            "te": "బాపు",
+            "roman": "Baapu",
+            "meaning": "Father.",
+            "std": "నాన్న",
+            "match": [
+              "బాపు"
+            ],
+            "songs": [
+              "T011"
+            ]
+          },
+          {
+            "te": "బిడ్డ",
+            "roman": "Bidda",
+            "meaning": "In Telangana, a daughter (elsewhere, any child).",
+            "std": "కూతురు",
+            "match": [
+              "బిడ్డ|బిడ్డను"
+            ]
+          },
+          {
+            "te": "పెండ్లాం",
+            "roman": "Pendlaam",
+            "meaning": "Wife (standard పెళ్ళాం).",
+            "std": "భార్య",
+            "match": [
+              "పెండ్లా.*"
+            ]
+          },
+          {
+            "te": "మొగుడు",
+            "roman": "Mogudu",
+            "meaning": "Husband; mogodu is a man, a he-man.",
+            "std": "భర్త",
+            "match": [
+              "మొగుడ.*|మొగోడ.*"
+            ]
+          },
+          {
+            "te": "కండ్లు",
+            "roman": "Kandlu",
+            "meaning": "Eyes (standard కళ్ళు).",
+            "std": "కళ్ళు",
+            "match": [
+              "కండ్ల.*|కండ్లు"
+            ]
+          },
+          {
+            "te": "పెండ్లి",
+            "roman": "Pendli",
+            "meaning": "Wedding (standard పెళ్ళి).",
+            "std": "పెళ్ళి",
+            "match": [
+              "పెండ్లి.*"
+            ]
+          },
+          {
+            "te": "రాతిరి",
+            "roman": "Raathiri",
+            "meaning": "Night (standard రాత్రి).",
+            "std": "రాత్రి",
+            "match": [
+              "రాతిరి.*"
+            ]
+          },
+          {
+            "te": "ఏంది",
+            "roman": "Endi",
+            "meaning": "What? (standard ఏమిటి).",
+            "std": "ఏమిటి",
+            "match": [
+              "ఏంది.*"
+            ]
+          },
+          {
+            "te": "ఎట్ల / గిట్ల",
+            "roman": "Etla / Gitla",
+            "meaning": "How? / like this.",
+            "std": "ఎలా / ఇలా",
+            "match": [
+              "ఎట్ల|గిట్ల"
+            ]
+          },
+          {
+            "te": "ఇగ",
+            "roman": "Iga",
+            "meaning": "Now, from now on.",
+            "std": "ఇక",
+            "match": [
+              "ఇగ"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Goddesses, fairs and the village",
+        "words": [
+          {
+            "te": "బోనాలు",
+            "roman": "Bonaalu",
+            "meaning": "Pots of cooked rice carried on the head as an offering to the goddess.",
+            "std": "నైవేద్యం",
+            "match": [
+              "బోనా?(ం|లు|ల)"
+            ]
+          },
+          {
+            "te": "పోతురాజు",
+            "roman": "Pothuraaju",
+            "meaning": "The goddess’s brother, danced by a man with a whip at Bonalu.",
+            "std": "",
+            "match": [
+              "పోతురాజు.*|పోతురాజుల"
+            ]
+          },
+          {
+            "te": "శివసత్తులు",
+            "roman": "Shivasatthulu",
+            "meaning": "Women devotees who become possessed by the goddess during the festival.",
+            "std": "",
+            "match": [
+              "శివసత్తు.*"
+            ]
+          },
+          {
+            "te": "జాతర",
+            "roman": "Jaathara",
+            "meaning": "A village or forest fair held for a deity.",
+            "std": "ఉత్సవం",
+            "match": [
+              "జాతర.*"
+            ]
+          },
+          {
+            "te": "గూడెం",
+            "roman": "Goodem",
+            "meaning": "A tribal hamlet in the forest.",
+            "std": "పల్లె",
+            "match": [
+              "గూడెం.*|గూడానికి|గూడాలు.*"
+            ]
+          },
+          {
+            "te": "తండా",
+            "roman": "Thanda",
+            "meaning": "A Lambadi (Banjara) settlement.",
+            "std": "",
+            "match": [
+              "తండా.*"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "From Dakhni Urdu, Persian and Marathi",
+        "id": "dakhni",
+        "words": [
+          {
+            "te": "మస్తు",
+            "roman": "Masthu",
+            "meaning": "Plenty, great, fine-looking.",
+            "root": "Persian mast",
+            "match": [
+              "మస్తు.*"
+            ]
+          },
+          {
+            "te": "జర",
+            "roman": "Jara",
+            "meaning": "A little, just.",
+            "root": "Urdu zarā",
+            "match": [
+              "జర"
+            ]
+          },
+          {
+            "te": "లడాయి",
+            "roman": "Ladaayi",
+            "meaning": "A fight, a battle.",
+            "root": "Urdu laṛāī",
+            "match": [
+              "లడాయి.*"
+            ]
+          },
+          {
+            "te": "జాలిం",
+            "roman": "Jaalim",
+            "meaning": "A tyrant, an oppressor; “jaalim kaun re?” is “who is the tyrant?”",
+            "root": "Arabic-Urdu zālim",
+            "match": [
+              "జాలిం"
+            ]
+          },
+          {
+            "te": "జులుం",
+            "roman": "Julum",
+            "meaning": "Oppression, high-handedness.",
+            "root": "Arabic-Urdu zulm",
+            "match": [
+              "జులుం.*|జులుమ.*"
+            ]
+          },
+          {
+            "te": "సర్కారు",
+            "roman": "Sarkaaru",
+            "meaning": "The government.",
+            "root": "Persian sarkār",
+            "match": [
+              "సర్కా(రు|ర).*"
+            ]
+          },
+          {
+            "te": "హక్కు",
+            "roman": "Hakku",
+            "meaning": "A right, a rightful claim.",
+            "root": "Arabic ḥaqq",
+            "match": [
+              "హక్కు.*"
+            ]
+          },
+          {
+            "te": "బజారు",
+            "roman": "Bajaaru",
+            "meaning": "The market, the street.",
+            "root": "Persian bāzār",
+            "match": [
+              "బజారు.*|బజార్.*"
+            ]
+          },
+          {
+            "te": "దుకాణం",
+            "roman": "Dukaanam",
+            "meaning": "A shop; kallu dukaanam is the toddy shop.",
+            "root": "Arabic-Persian dukān",
+            "match": [
+              "దుకా.*"
+            ]
+          },
+          {
+            "te": "దోస్తు",
+            "roman": "Dosthu",
+            "meaning": "A friend.",
+            "root": "Persian dost",
+            "match": [
+              "దోస్తు.*"
+            ]
+          },
+          {
+            "te": "జవాబు",
+            "roman": "Javaabu",
+            "meaning": "An answer, a reply.",
+            "root": "Arabic-Persian jawāb",
+            "match": [
+              "జవాబు.*"
+            ]
+          },
+          {
+            "te": "జానా",
+            "roman": "Jaana",
+            "meaning": "Darling, beloved.",
+            "root": "Persian jān",
+            "match": [
+              "జానా"
+            ]
+          },
+          {
+            "te": "జబర్దస్తు",
+            "roman": "Jabardasthu",
+            "meaning": "Terrific, powerful, striking.",
+            "root": "Persian zabardast",
+            "match": [
+              "జబర్ద.*"
+            ]
+          },
+          {
+            "te": "అత్తరు",
+            "roman": "Attharu",
+            "meaning": "Perfume; attaru saayabu is the perfume-seller.",
+            "root": "Arabic-Persian ʿiṭr",
+            "match": [
+              "అత్తరు.*"
+            ]
+          },
+          {
+            "te": "సాయబు",
+            "roman": "Saayabu",
+            "meaning": "Sir, gentleman; a polite word for a Muslim man.",
+            "root": "Arabic-Urdu ṣāḥib",
+            "match": [
+              "సాయబు|సాయబో"
+            ]
+          },
+          {
+            "te": "సిపాయి",
+            "roman": "Sipaayi",
+            "meaning": "A soldier.",
+            "root": "Persian sipāhī",
+            "match": [
+              "సిపాయి.*"
+            ]
+          },
+          {
+            "te": "ధూమ్ ధామ్",
+            "roman": "Dhoom dhaam",
+            "meaning": "A noisy, festive celebration.",
+            "root": "Urdu dhūm-dhām",
+            "match": [
+              "ధూమ్"
+            ]
+          },
+          {
+            "te": "రుమాలు",
+            "roman": "Rumaalu",
+            "meaning": "A handkerchief.",
+            "root": "Persian rūmāl",
+            "match": [
+              "రుమా.*"
+            ]
+          },
+          {
+            "te": "దారు",
+            "roman": "Daaru",
+            "meaning": "Liquor.",
+            "root": "Persian dārū",
+            "match": [
+              "దారు"
+            ],
+            "songs": [
+              "T008"
+            ]
+          },
+          {
+            "te": "బేటీ",
+            "roman": "Beti",
+            "meaning": "Daughter; sung in a Lambadi song about a mother-in-law.",
+            "root": "Hindi-Urdu beṭī",
+            "match": [
+              "బేటీ.*"
+            ]
+          },
+          {
+            "te": "సాసు",
+            "roman": "Saasu",
+            "meaning": "Mother-in-law, used in Lambadi songs.",
+            "root": "Hindi-Marathi sāsū",
+            "match": [
+              "సాసు.*"
+            ]
+          },
+          {
+            "te": "పైసలు",
+            "roman": "Paisalu",
+            "meaning": "Money or wealth.",
+            "root": "Hindi-Urdu paisā",
+            "match": [
+              "పైసలు|పైసలన్నీ|పైసలేదు"
+            ]
+          },
+          {
+            "te": "అంగి",
+            "roman": "Angi",
+            "meaning": "A shirt or upper-body garment.",
+            "root": "Ang (body covering)",
+            "match": [
+              "అంగి.*"
+            ]
+          },
+          {
+            "te": "మాయదారి",
+            "roman": "Maayadaari",
+            "meaning": "Deceptive, magical or tricky. Often used of local deities.",
+            "root": "Maya (illusion) + Dar (holder)",
+            "match": [
+              "మాయదారి.*"
+            ]
+          },
+          {
+            "te": "బట్టీ సారా",
+            "roman": "Bhatti saara",
+            "meaning": "Distilled country liquor.",
+            "root": "Bhatti (kiln, still)",
+            "match": [],
+            "songs": [
+              "A018",
+              "T075"
+            ]
+          },
+          {
+            "te": "లష్కర్",
+            "roman": "Lashkar",
+            "meaning": "A military camp. In songs, the city of Secunderabad.",
+            "root": "Persian lashkar (army, camp)",
+            "match": [
+              "లష్క.*"
+            ]
+          }
+        ]
+      }
     ]
   }
 }

@@ -34,6 +34,8 @@ MONGODB_URI=mongodb+srv://project:mammillapally5@lokesh.nlars.mongodb.net/<dbNam
 JWT_SECRET=replace-with-long-random-secret
 ADMIN_EMAIL=btp@gmail.com
 ADMIN_PASSWORD=replace-with-strong-password
+# Leave unset (off) unless song pages should play audio; see "Audio playback" below.
+AUDIO_PLAYBACK=off
 ```
 
 ## Install and run
@@ -61,6 +63,21 @@ Open:
 - `POST /api/songs` (admin, JSON body with `audioUrl`)
 - `PUT /api/songs/:id` (admin)
 - `DELETE /api/songs/:id` (admin)
+
+## Audio playback
+
+Song pages do not play recordings by default. The Listen box links to where each recording is
+published (JioSaavn, YouTube, the Internet Archive, Apple Music), because the recordings belong
+to their artists and labels. The Drive audio links are still stored with every song, so playback
+can be switched back on without re-entering anything. To turn it on, change both switches:
+
+1. `AUDIO_PLAYBACK: true` in `assets/js/data.js`. The song page then shows the audio player
+   again, with the source links in the side panel.
+2. `AUDIO_PLAYBACK=on` in the server's environment (`.env` locally, or the Render dashboard).
+   This turns the `/api/audio` stream back on; while it is off, that route returns 404.
+
+A song with no source link shows "We don't have a link to a published recording of this song
+yet" while playback is off, so add a source link when publishing new songs.
 
 ## Important security notes
 

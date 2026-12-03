@@ -1,5 +1,5 @@
 (function () {
-  const { API_BASE = "" } = window.FolkSiteConfig || {};
+  const { API_BASE = "", AUDIO_PLAYBACK = false } = window.FolkSiteConfig || {};
 
   const {
     el,
@@ -404,6 +404,59 @@
     `;
   }
 
+  const LISTEN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>';
+
+  // The "Listen" card. With AUDIO_PLAYBACK on (assets/js/data.js) it holds the audio player;
+  // otherwise it sends people to the page where the recording is published.
+  function listenCardHTML(sourceLinks) {
+    if (AUDIO_PLAYBACK) {
+      return `
+          <section class="card audio-card" aria-labelledby="audio-title">
+            <h2 class="card-title" id="audio-title">${LISTEN_ICON} Listen</h2>
+            <audio id="main-audio" controls preload="none"></audio>
+            <p class="audio-note">Audio streams from Google Drive, so the first play can take a few seconds to start.</p>
+          </section>`;
+    }
+    // Button text is the "Listen on …" part of the label; the album is already in the page header.
+    const buttons = sourceLinks
+      .map((link, i) => `<a class="${i === 0 ? "btn" : "btn-secondary"}" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(stripYear(link.label).split(" — ")[0] || "Original source")} <span aria-hidden="true">↗</span></a>`)
+      .join("");
+    return `
+          <section class="card audio-card" aria-labelledby="audio-title">
+            <h2 class="card-title" id="audio-title">${LISTEN_ICON} Listen</h2>
+            ${buttons
+              ? `<div class="listen-links">${buttons}</div>
+            <p class="audio-note">Opens in a new tab. The recording belongs to its artists and label, so we link to where they have published it.</p>`
+              : '<p class="audio-note">We don’t have a link to a published recording of this song yet.</p>'}
+          </section>`;
+  }
+
+  function setupAudioPlayer(song) {
+    const audio = el("#main-audio");
+    if (!audio) {
+      return;
+    }
+    const primaryAudioUrl = String(song.audioVersions[0]?.url || "").trim();
+    const sourceCandidates = Array.from(new Set([primaryAudioUrl, ...getDriveFallbackUrls(primaryAudioUrl)])).filter(Boolean);
+    const apiBaseCandidates = resolveApiBaseCandidates();
+    const proxiedCandidates = sourceCandidates
+      .flatMap((sourceUrl) => apiBaseCandidates.map((baseUrl) => toAudioProxyUrl(sourceUrl, baseUrl)))
+      .filter(Boolean);
+
+    let candidateIndex = 0;
+    if (proxiedCandidates.length) {
+      audio.src = proxiedCandidates[0];
+    }
+
+    audio.addEventListener("error", () => {
+      candidateIndex += 1;
+      if (candidateIndex < proxiedCandidates.length) {
+        audio.src = proxiedCandidates[candidateIndex];
+        audio.play().catch(() => {});
+      }
+    });
+  }
+
   async function bootstrap() {
     if (!id) {
       root.innerHTML = messageHTML("Song not found", "Please go back to the songs list and choose a song.");
@@ -461,11 +514,7 @@
 
       <div class="song-layout">
         <div class="song-main">
-          <section class="card audio-card" aria-labelledby="audio-title">
-            <h2 class="card-title" id="audio-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Listen</h2>
-            <audio id="main-audio" controls preload="none"></audio>
-            <p class="audio-note">Audio streams from Google Drive, so the first play can take a few seconds to start.</p>
-          </section>
+          ${listenCardHTML(safeLinks)}
 
           ${lyricsHTML(song)}
           ${summaryHTML(song)}
@@ -489,7 +538,7 @@
 
           <div id="women-note"></div>
 
-          ${safeLinks.length ? `
+          ${AUDIO_PLAYBACK && safeLinks.length ? `
           <section class="card">
             <h2 class="card-title">Source</h2>
             <div class="link-list">
@@ -510,26 +559,9 @@
     setupSummaryTabs();
     showWomenNote(song);
 
-    const audio = el("#main-audio");
-    const primaryAudioUrl = String(song.audioVersions[0]?.url || "").trim();
-    const sourceCandidates = Array.from(new Set([primaryAudioUrl, ...getDriveFallbackUrls(primaryAudioUrl)])).filter(Boolean);
-    const apiBaseCandidates = resolveApiBaseCandidates();
-    const proxiedCandidates = sourceCandidates
-      .flatMap((sourceUrl) => apiBaseCandidates.map((baseUrl) => toAudioProxyUrl(sourceUrl, baseUrl)))
-      .filter(Boolean);
-
-    let candidateIndex = 0;
-    if (proxiedCandidates.length) {
-      audio.src = proxiedCandidates[0];
+    if (AUDIO_PLAYBACK) {
+      setupAudioPlayer(song);
     }
-
-    audio.addEventListener("error", () => {
-      candidateIndex += 1;
-      if (candidateIndex < proxiedCandidates.length) {
-        audio.src = proxiedCandidates[candidateIndex];
-        audio.play().catch(() => {});
-      }
-    });
 
     const relatedRoot = el("#related-songs");
     if (!related.length) {

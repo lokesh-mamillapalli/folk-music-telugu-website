@@ -15,6 +15,10 @@ const MONGODB_URI = process.env.MONGODB_URI;
 const JWT_SECRET = process.env.JWT_SECRET || "change-this-secret";
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "btp@gmail.com";
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "12345678";
+// The /api/audio stream that plays recordings on the song page. Off unless AUDIO_PLAYBACK=on, because
+// the recordings belong to their artists and labels; song pages link to the published source instead.
+// The site's own switch is AUDIO_PLAYBACK in assets/js/data.js. Turn both on together.
+const AUDIO_PLAYBACK = String(process.env.AUDIO_PLAYBACK || "").trim().toLowerCase() === "on";
 
 if (!process.env.JWT_SECRET) {
   // With the default secret anyone who reads this file can forge an admin login. Set JWT_SECRET.
@@ -253,6 +257,10 @@ function rememberAudioType(url, type) {
 }
 
 app.get("/api/audio", async (req, res) => {
+  if (!AUDIO_PLAYBACK) {
+    res.status(404).json({ error: "Audio playback is turned off on this site" });
+    return;
+  }
   const sourceUrl = String(req.query.url || "").trim();
   if (!sourceUrl) {
     res.status(400).json({ error: "Missing audio url" });

@@ -56,6 +56,9 @@ def header(prefix, current):
         ("contribute", f"{prefix}contribute/index.html", "Contribute"),
         ("admin", f"{prefix}admin/login.html", "Admin"),
     ]
+    if current == "admin":
+        # Contributing is for site visitors, so admin pages leave the link out.
+        items = [item for item in items if item[0] != "contribute"]
     current_attr = ' aria-current="page"'
     links = "\n".join(
         f'          <a href="{href}"{current_attr if key == current else ""}>{label}</a>' for key, href, label in items
@@ -87,7 +90,9 @@ def header(prefix, current):
 """
 
 
-def footer(prefix):
+def footer(prefix, current=""):
+    contribute = "" if current == "admin" else f'''
+          <li><a href="{prefix}contribute/index.html">Contribute a song</a></li>'''
     return f"""
   <footer class="site-footer">
     <div class="container footer-grid">
@@ -109,8 +114,7 @@ def footer(prefix):
           <li><a href="{prefix}songs/index.html">All Songs</a></li>
           <li><a href="{prefix}women/index.html">Women’s Songs</a></li>
           <li><a href="{prefix}instruments/index.html">Instruments</a></li>
-          <li><a href="{prefix}artists/index.html">Artists</a></li>
-          <li><a href="{prefix}contribute/index.html">Contribute a song</a></li>
+          <li><a href="{prefix}artists/index.html">Artists</a></li>{contribute}
         </ul>
       </nav>
       <div class="footer-project">
@@ -134,7 +138,7 @@ def scripts(prefix, names):
 
 
 def page(path, title, description, prefix, current, main, js):
-    html = head(title, description, prefix) + "\n" + header(prefix, current) + "\n" + main.strip("\n") + "\n" + footer(prefix) + "\n" + scripts(prefix, js)
+    html = head(title, description, prefix) + "\n" + header(prefix, current) + "\n" + main.strip("\n") + "\n" + footer(prefix, current) + "\n" + scripts(prefix, js)
     target = Path(P) / path
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(html, encoding="utf-8")

@@ -52,6 +52,7 @@ def header(prefix, current):
         ("telangana", f"{prefix}songs/telangana.html", "Telangana Songs"),
         ("instruments", f"{prefix}instruments/index.html", "Instruments"),
         ("artists", f"{prefix}artists/index.html", "Artists"),
+        ("contribute", f"{prefix}contribute/index.html", "Contribute"),
         ("admin", f"{prefix}admin/login.html", "Admin"),
     ]
     current_attr = ' aria-current="page"'
@@ -107,6 +108,7 @@ def footer(prefix):
           <li><a href="{prefix}songs/index.html">All Songs</a></li>
           <li><a href="{prefix}instruments/index.html">Instruments</a></li>
           <li><a href="{prefix}artists/index.html">Artists</a></li>
+          <li><a href="{prefix}contribute/index.html">Contribute a song</a></li>
         </ul>
       </nav>
       <div class="footer-project">
@@ -294,6 +296,190 @@ page(
     ["artists.js"],
 )
 
+# ---------------------------------------------------------------- song submission form
+def song_fields(p, extra_notes=True, admin=False):
+    """Form fields shared by the Contribute page and the admin review panel. `p` prefixes every id."""
+    note = f"""
+          <label class="full-row">
+            Note for the reviewer (optional)
+            <textarea id="{p}-note" rows="3" maxlength="2000" placeholder="Where the song comes from, who sings it, whether you recorded it yourself…"></textarea>
+          </label>""" if extra_notes else ""
+    return f"""
+          <label>
+            <span class="label-row">Telugu title <span class="req">required</span></span>
+            <input id="{p}-title-te" type="text" lang="te" maxlength="200" required />
+          </label>
+          <label>
+            <span class="label-row">English title <span class="req">required</span></span>
+            <input id="{p}-title-en" type="text" maxlength="200" placeholder="e.g. Bandenaka Bandi" required />
+          </label>
+          <label>
+            <span class="label-row">Region <span class="req">required</span></span>
+            <select id="{p}-region" required>
+              <option value="">Choose…</option>
+              <option value="Andhra">Andhra Pradesh</option>
+              <option value="Telangana">Telangana</option>
+            </select>
+          </label>
+          <label>
+            <span class="label-row">Category <span class="req">required</span></span>
+            <input id="{p}-category" list="{p}-category-options" type="text" maxlength="80" placeholder="e.g. Work Songs" required />
+            <datalist id="{p}-category-options"></datalist>
+          </label>
+          <label>
+            Singers (comma separated, optional)
+            <input id="{p}-artist" type="text" maxlength="300" placeholder="Leave blank if not known" />
+          </label>
+          <label>
+            Album or collection (optional)
+            <input id="{p}-album" type="text" maxlength="200" />
+          </label>
+          <label class="full-row">
+            {"Audio link" if admin else "Audio link (optional)"}
+            <input id="{p}-audio-url" type="url" maxlength="500" placeholder="https://drive.google.com/file/d/…" />
+            <span class="hint">{"Required before approving. A Google Drive file shared with “Anyone with the link”, or another direct audio link." if admin else "A Google Drive file shared with “Anyone with the link”, or another direct audio link. Every published song needs a recording, so the admin adds one if you can’t."}</span>
+          </label>
+          <label>
+            Source link label (optional)
+            <input id="{p}-link-label" type="text" maxlength="120" placeholder="YouTube performance" />
+          </label>
+          <label>
+            Source link (optional)
+            <input id="{p}-link-url" type="url" maxlength="500" placeholder="https://…" />
+          </label>
+          <label class="full-row">
+            <span class="label-row">Telugu lyrics, one line per line <span class="req">required</span></span>
+            <textarea id="{p}-lyrics" rows="8" lang="te" maxlength="20000" required></textarea>
+          </label>
+          <label class="full-row">
+            Transliteration (optional, same lines in the same order)
+            <textarea id="{p}-transliteration" rows="6" maxlength="20000"></textarea>
+          </label>
+          <label class="full-row">
+            English translation (optional, same lines in the same order)
+            <textarea id="{p}-translation" rows="6" maxlength="20000"></textarea>
+          </label>
+          <label class="full-row">
+            About this song, English (optional)
+            <textarea id="{p}-summary-en" rows="4" maxlength="5000"></textarea>
+          </label>
+          <label class="full-row">
+            పాట గురించి, Telugu (optional)
+            <textarea id="{p}-summary-te" rows="4" lang="te" maxlength="5000"></textarea>
+          </label>{note}"""
+
+
+# ---------------------------------------------------------------- contribute
+page(
+    "contribute/index.html",
+    "Contribute a Song | Telugu Folk Songs",
+    "Know a Telugu folk song that is missing from the archive? Create a free account and send it in. An admin reviews every song before it is published.",
+    "../", "contribute",
+    f"""
+  <main id="main" class="page-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contribute</p>
+        <h1>Add a song to the archive</h1>
+        <p class="page-hero__lead">Know a folk song that is missing? Create a free account and send it in. An admin reviews every song before it appears on the site, and you can follow its progress here.</p>
+      </div>
+    </section>
+
+    <div class="container contribute-layout">
+      <p id="contribute-loading" class="muted">Loading…</p>
+
+      <!-- Signed out -->
+      <section id="auth-panel" class="card auth-card" hidden>
+        <div class="segmented" role="tablist" aria-label="Sign in or create an account">
+          <button type="button" role="tab" id="tab-login" aria-selected="true" aria-pressed="true" aria-controls="login-form">Sign in</button>
+          <button type="button" role="tab" id="tab-register" aria-selected="false" aria-pressed="false" aria-controls="register-form">Create account</button>
+        </div>
+
+        <form id="login-form" class="admin-form" novalidate>
+          <label>
+            Email
+            <input id="login-email" type="email" autocomplete="username" required />
+          </label>
+          <label>
+            Password
+            <input id="login-password" type="password" autocomplete="current-password" required />
+          </label>
+          <button class="btn" type="submit">Sign in</button>
+        </form>
+
+        <form id="register-form" class="admin-form" novalidate hidden>
+          <label>
+            Your name
+            <input id="register-name" type="text" autocomplete="name" maxlength="80" required />
+            <span class="hint">Shown to the admin who reviews your songs.</span>
+          </label>
+          <label>
+            Email
+            <input id="register-email" type="email" autocomplete="email" maxlength="200" required />
+          </label>
+          <label>
+            Password
+            <input id="register-password" type="password" autocomplete="new-password" minlength="8" required />
+            <span class="hint">At least 8 characters.</span>
+          </label>
+          <label class="hp" aria-hidden="true">
+            Leave this empty
+            <input id="register-website" type="text" tabindex="-1" autocomplete="off" />
+          </label>
+          <button class="btn" type="submit">Create account</button>
+        </form>
+        <p id="auth-message" class="form-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <!-- Signed in -->
+      <div id="contributor-panel" hidden>
+        <div class="contributor-bar">
+          <p>Signed in as <strong id="contributor-name"></strong> <span class="muted" id="contributor-email"></span></p>
+          <button id="contributor-logout" class="btn-secondary" type="button">Sign out</button>
+        </div>
+
+        <section class="card" id="submit-card">
+          <div class="section-head">
+            <h2 id="submit-title">Send a song</h2>
+            <button id="submit-cancel" class="btn-secondary" type="button" hidden>Cancel editing</button>
+          </div>
+          <p class="muted" id="submit-lead">Only the fields marked “required” are needed. The more you add, the faster the song can be published.</p>
+          <form id="submit-form" class="admin-form-grid" novalidate>
+            <input id="sub-id" type="hidden" />{song_fields("sub")}
+            <label class="hp" aria-hidden="true">
+              Leave this empty
+              <input id="sub-website" type="text" tabindex="-1" autocomplete="off" />
+            </label>
+            <div class="admin-actions full-row">
+              <button class="btn" type="submit" id="submit-btn">Send for review</button>
+            </div>
+          </form>
+          <p id="submit-message" class="form-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="card">
+          <h2>Your songs</h2>
+          <div id="my-submissions" class="submission-list"></div>
+        </section>
+      </div>
+
+      <aside class="card contribute-guide">
+        <h2>Before you send a song</h2>
+        <ul>
+          <li><strong>Folk songs only:</strong> songs from Andhra Pradesh or Telangana that are sung in villages, at work, at festivals or in movements.</li>
+          <li><strong>Lyrics in Telugu script,</strong> one sung line per line. A transliteration and translation are welcome, line by line in the same order.</li>
+          <li><strong>Credit the singers</strong> and the album or source if you know them.</li>
+          <li><strong>Only share recordings you are allowed to share,</strong> such as your own recordings or ones that are already public.</li>
+          <li>An admin may correct spellings or details before publishing. If a song can’t be published, you’ll see the reason here and can edit and send it again.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+""",
+    ["contribute.js"],
+)
+
+
 # ---------------------------------------------------------------- admin
 page(
     "admin/login.html",
@@ -332,6 +518,53 @@ if 'class="container admin-sections"' in main_inner:
 cards = main_inner[main_inner.index('<section class="card">'):].strip()
 cards = "\n".join(line[2:] if line.startswith("  ") else line for line in cards.split("\n"))
 cards = "\n".join("  " + line if line.strip() else line for line in cards.rstrip().split("\n"))
+# The review queue is generated here (not read back from admin/index.html), so it uses its own
+# class names and sits before the first plain <section class="card"> that the lines above look for.
+review_sections = f"""<section class="card review-card" id="review-section" aria-labelledby="review-heading">
+        <div class="section-head">
+          <h2 id="review-heading">Submissions</h2>
+        </div>
+        <p class="muted">Songs sent in by contributors. Nothing here is public until you approve it.</p>
+        <div class="segmented review-tabs" id="review-tabs" role="group" aria-label="Show submissions by status">
+          <button type="button" data-status="pending" aria-pressed="true">Pending <span class="count" data-count="pending"></span></button>
+          <button type="button" data-status="approved" aria-pressed="false">Approved <span class="count" data-count="approved"></span></button>
+          <button type="button" data-status="rejected" aria-pressed="false">Rejected <span class="count" data-count="rejected"></span></button>
+        </div>
+        <div id="review-list" class="submission-list"></div>
+
+        <div id="review-panel" class="review-panel" hidden>
+          <div class="section-head">
+            <div>
+              <h3 id="review-title" lang="te"></h3>
+              <p id="review-meta" class="muted"></p>
+            </div>
+            <button id="review-back" class="btn-secondary" type="button">← Back to list</button>
+          </div>
+          <div id="review-duplicates" class="notice notice--warn" hidden></div>
+          <div id="review-contributor-note" class="review-note" hidden></div>
+          <form id="review-form" class="admin-form-grid" novalidate>{song_fields("rev", extra_notes=False, admin=True)}
+            <label class="full-row">
+              <span class="label-row">Note to the contributor <span class="hint-inline">(needed to reject; shown to them)</span></span>
+              <textarea id="rev-review-note" rows="3" maxlength="2000" placeholder="e.g. This song is already on the site, or: please add the Telugu lyrics line by line."></textarea>
+            </label>
+            <div class="admin-actions full-row" id="review-actions">
+              <button class="btn" type="button" id="review-approve">Approve and publish</button>
+              <button class="btn-secondary" type="button" id="review-save">Save changes</button>
+              <button class="btn-secondary btn-danger" type="button" id="review-reject">Reject</button>
+            </div>
+          </form>
+          <p id="review-message" class="form-message" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="card review-card" id="contributors-section">
+        <h2>Contributors</h2>
+        <p class="muted">People who have registered to send songs. Blocking someone stops them signing in or sending songs.</p>
+        <div id="contributor-list" class="contributor-list"></div>
+      </section>
+
+      """
+cards = "      " + review_sections + cards.lstrip()
 page(
     "admin/index.html",
     "Admin Dashboard | Telugu Folk Songs",
@@ -344,7 +577,7 @@ page(
         <div>
           <p class="eyebrow">Admin</p>
           <h1>Dashboard</h1>
-          <p class="page-hero__lead">Add, edit and delete songs and categories. Every public page updates from this data.</p>
+          <p class="page-hero__lead">Review songs sent in by contributors, and add, edit and delete songs and categories. Every public page updates from this data.</p>
         </div>
         <div class="admin-head-actions">
           <button id="admin-logout-btn" class="btn-secondary" type="button">Log out</button>
@@ -357,18 +590,26 @@ page(
     </div>
   </main>
 """,
-    ["admin.js"],
+    ["admin.js", "admin-review.js"],
 )
 
 # ---------------------------------------------------------------- home
+import sys as _sys
+_sys.path.insert(0, str(HERE))
+from language import Renderer  # noqa: E402
+
+_language = Renderer(prefix="")
 page(
     "index.html",
     "Telugu Folk Songs — Folk Music of Andhra Pradesh & Telangana",
     "A digital archive of folk songs from Andhra Pradesh and Telangana with Telugu lyrics, transliteration, English translation, and notes on language, music and culture.",
     "", "home",
-    (HERE / "home.html").read_text(encoding="utf-8"),
+    _language.fill((HERE / "home.html").read_text(encoding="utf-8")),
     ["home.js"],
 )
+# A list of every word and the songs it was linked to, for checking the matches by hand.
+(HERE / "language-report.txt").write_text(
+    "\n".join("{}\t{}".format(label, " ".join(keys) or "(none)") for label, keys in _language.report) + "\n", encoding="utf-8")
 
 
 # ---------------------------------------------------------------- instruments

@@ -279,6 +279,76 @@
     setAuthToken("");
   }
 
+  // ---------------------------------------------------------------- contributors
+  // Contributors have their own token, kept apart from the admin token so the two never mix.
+  const CONTRIBUTOR_TOKEN_KEY = "folkSite.contributorToken";
+
+  function getContributorToken() {
+    return localStorage.getItem(CONTRIBUTOR_TOKEN_KEY) || "";
+  }
+
+  function setContributorToken(token) {
+    if (token) {
+      localStorage.setItem(CONTRIBUTOR_TOKEN_KEY, token);
+    } else {
+      localStorage.removeItem(CONTRIBUTOR_TOKEN_KEY);
+    }
+  }
+
+  function contributorFetch(url, options = {}) {
+    const headers = new Headers(options.headers || {});
+    headers.set("Authorization", `Bearer ${getContributorToken()}`);
+    return apiFetch(url, { ...options, headers });
+  }
+
+  async function contributorRegister(details) {
+    const result = await apiFetch("/api/contributors/register", { method: "POST", body: details, headers: { Authorization: "" } });
+    setContributorToken(result.token);
+    return result.contributor;
+  }
+
+  async function contributorLogin(email, password) {
+    const result = await apiFetch("/api/contributors/login", { method: "POST", body: { email, password }, headers: { Authorization: "" } });
+    setContributorToken(result.token);
+    return result.contributor;
+  }
+
+  // The signed-in contributor, or null.
+  async function currentContributor() {
+    if (!getContributorToken()) {
+      return null;
+    }
+    try {
+      return await contributorFetch("/api/contributors/me");
+    } catch (error) {
+      if (error.status === 401 || error.status === 403) {
+        setContributorToken("");
+      }
+      if (error.status === 403) {
+        throw error;
+      }
+      return null;
+    }
+  }
+
+  function contributorLogout() {
+    setContributorToken("");
+  }
+
+  const mySubmissions = () => contributorFetch("/api/submissions/mine");
+  const createSubmission = (payload) => contributorFetch("/api/submissions", { method: "POST", body: payload });
+  const updateSubmission = (id, payload) => contributorFetch(`/api/submissions/${encodeURIComponent(id)}`, { method: "PUT", body: payload });
+  const withdrawSubmission = (id) => contributorFetch(`/api/submissions/${encodeURIComponent(id)}`, { method: "DELETE" });
+
+  // ---------------------------------------------------------------- admin review
+  const listSubmissions = (status) => apiFetch(`/api/admin/submissions?status=${encodeURIComponent(status)}`);
+  const getSubmission = (id) => apiFetch(`/api/admin/submissions/${encodeURIComponent(id)}`);
+  const saveSubmission = (id, payload) => apiFetch(`/api/admin/submissions/${encodeURIComponent(id)}`, { method: "PUT", body: payload });
+  const approveSubmission = (id) => apiFetch(`/api/admin/submissions/${encodeURIComponent(id)}/approve`, { method: "POST", body: {} });
+  const rejectSubmission = (id, note) => apiFetch(`/api/admin/submissions/${encodeURIComponent(id)}/reject`, { method: "POST", body: { note } });
+  const listContributors = () => apiFetch("/api/admin/contributors");
+  const setContributorBlocked = (id, blocked) => apiFetch(`/api/admin/contributors/${encodeURIComponent(id)}`, { method: "PUT", body: { blocked } });
+
   // Group songs by individual artist name, sorted by name.
   function groupSongsByArtist(songs) {
     const byArtist = new Map();
@@ -356,6 +426,21 @@
     removeSong,
     adminLogin,
     checkAdminAuth,
-    adminLogout
+    adminLogout,
+    contributorRegister,
+    contributorLogin,
+    currentContributor,
+    contributorLogout,
+    mySubmissions,
+    createSubmission,
+    updateSubmission,
+    withdrawSubmission,
+    listSubmissions,
+    getSubmission,
+    saveSubmission,
+    approveSubmission,
+    rejectSubmission,
+    listContributors,
+    setContributorBlocked
   };
 })();

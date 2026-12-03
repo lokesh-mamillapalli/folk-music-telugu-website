@@ -5,6 +5,7 @@ const jwt = require("jsonwebtoken");
 const { Readable, pipeline } = require("stream");
 require("dotenv").config();
 const { Song, Category, AdminUser, slugify, escapeRegex, normalizeAudioUrl } = require("./models");
+const { registerSubmissionRoutes, rateLimit } = require("./submissions");
 
 const app = express();
 const ROOT = __dirname;
@@ -14,6 +15,11 @@ const MONGODB_URI = process.env.MONGODB_URI;
 const JWT_SECRET = process.env.JWT_SECRET || "change-this-secret";
 const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "btp@gmail.com";
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "12345678";
+
+if (!process.env.JWT_SECRET) {
+  // With the default secret anyone who reads this file can forge an admin login. Set JWT_SECRET.
+  console.warn("WARNING: JWT_SECRET is not set. Set it to a long random value before going live.");
+}
 
 if (!MONGODB_URI) {
   console.error("Missing MONGODB_URI. Add it to .env before starting server.");
@@ -49,7 +55,10 @@ function getToken(req) {
   return header.slice(7);
 }
 
-function requireAuth(req, res, next) {
+// Admin-only routes. Contributor accounts use the same signing secret, so the token's role must be
+// checked: a contributor token must never pass here. (Admin tokens issued before roles existed have
+// no role and are refused, so admins sign in once more after this change.)
+function requireAdmin(req, res, next) {
   const token = getToken(req);
   if (!token) {
     res.status(401).json({ error: "Unauthorized" });
@@ -57,6 +66,10 @@ function requireAuth(req, res, next) {
   }
   try {
     const payload = jwt.verify(token, JWT_SECRET);
+    if (payload.role !== "admin") {
+      res.status(401).json({ error: "Unauthorized" });
+      return;
+    }
     req.auth = payload;
     next();
   } catch {
@@ -120,6 +133,9 @@ app.use((req, res, next) => {
   next();
 });
 
+// Render runs the app behind one proxy; this makes req.ip the visitor's address for rate limits.
+app.set("trust proxy", 1);
+
 app.use(express.json({ limit: "2mb" }));
 app.use(express.urlencoded({ extended: true }));
 
@@ -127,7 +143,7 @@ app.get("/api/health", (req, res) => {
   res.json({ ok: true });
 });
 
-app.post("/api/auth/login", async (req, res) => {
+app.post("/api/auth/login", rateLimit("admin-login", 20, 15 * 60 * 1000), async (req, res) => {
   const email = String(req.body.email || "").trim().toLowerCase();
   const password = String(req.body.password || "");
   const user = await AdminUser.findOne({ email });
@@ -140,11 +156,11 @@ app.post("/api/auth/login", async (req, res) => {
     res.status(401).json({ error: "Invalid credentials" });
     return;
   }
-  const token = jwt.sign({ sub: user._id.toString(), email: user.email }, JWT_SECRET, { expiresIn: "7d" });
+  const token = jwt.sign({ sub: user._id.toString(), email: user.email, role: "admin" }, JWT_SECRET, { expiresIn: "7d" });
   res.json({ token, email: user.email });
 });
 
-app.get("/api/auth/me", requireAuth, (req, res) => {
+app.get("/api/auth/me", requireAdmin, (req, res) => {
   res.json({ email: req.auth.email });
 });
 
@@ -153,7 +169,7 @@ app.get("/api/categories", async (req, res) => {
   res.json(categories.map((item) => item.name));
 });
 
-app.post("/api/categories", requireAuth, async (req, res) => {
+app.post("/api/categories", requireAdmin, async (req, res) => {
   const name = String(req.body.name || "").trim();
   if (!name) {
     res.status(400).json({ error: "Category name is required" });
@@ -164,7 +180,7 @@ app.post("/api/categories", requireAuth, async (req, res) => {
   res.json(categories.map((item) => item.name));
 });
 
-app.delete("/api/categories/:name", requireAuth, async (req, res) => {
+app.delete("/api/categories/:name", requireAdmin, async (req, res) => {
   const name = String(req.params.name || "").trim();
   await Category.deleteOne({ name });
   const categories = await Category.find({}).sort({ name: 1 });
@@ -354,7 +370,7 @@ app.get("/api/audio", async (req, res) => {
   pipeline(Readable.from(body()), res, () => {});
 });
 
-app.post("/api/songs", requireAuth, async (req, res) => {
+app.post("/api/songs", requireAdmin, async (req, res) => {
   const titleTe = String(req.body.titleTe || "").trim();
   const titleEn = String(req.body.titleEn || "").trim();
   const region = String(req.body.region || "").trim();
@@ -401,7 +417,7 @@ app.post("/api/songs", requireAuth, async (req, res) => {
   res.status(201).json(mapSong(song));
 });
 
-app.put("/api/songs/:id", requireAuth, async (req, res) => {
+app.put("/api/songs/:id", requireAdmin, async (req, res) => {
   const song = await Song.findOne({ slug: req.params.id });
   if (!song) {
     res.status(404).json({ error: "Song not found" });
@@ -438,10 +454,12 @@ app.put("/api/songs/:id", requireAuth, async (req, res) => {
   res.json(mapSong(song));
 });
 
-app.delete("/api/songs/:id", requireAuth, async (req, res) => {
+app.delete("/api/songs/:id", requireAdmin, async (req, res) => {
   await Song.deleteOne({ slug: req.params.id });
   res.json({ ok: true });
 });
+
+registerSubmissionRoutes(app, { jwtSecret: JWT_SECRET, requireAdmin });
 
 app.use(express.static(ROOT));
 
@@ -479,7 +497,12 @@ async function bootstrap() {
   });
 }
 
-bootstrap().catch((error) => {
-  console.error("Failed to start server", error);
-  process.exit(1);
-});
+// `node server.js` starts the site; tests can `require("./server")` to get the app without starting it.
+if (require.main === module) {
+  bootstrap().catch((error) => {
+    console.error("Failed to start server", error);
+    process.exit(1);
+  });
+}
+
+module.exports = { app };

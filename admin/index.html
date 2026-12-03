@@ -30,6 +30,7 @@
           <a href="../songs/telangana.html">Telangana Songs</a>
           <a href="../instruments/index.html">Instruments</a>
           <a href="../artists/index.html">Artists</a>
+          <a href="../contribute/index.html">Contribute</a>
           <a href="../admin/login.html" aria-current="page">Admin</a>
         </nav>
         <button id="theme-toggle" class="btn-icon theme-toggle" type="button" aria-label="Switch between light and dark theme">
@@ -49,7 +50,7 @@
         <div>
           <p class="eyebrow">Admin</p>
           <h1>Dashboard</h1>
-          <p class="page-hero__lead">Add, edit and delete songs and categories. Every public page updates from this data.</p>
+          <p class="page-hero__lead">Review songs sent in by contributors, and add, edit and delete songs and categories. Every public page updates from this data.</p>
         </div>
         <div class="admin-head-actions">
           <button id="admin-logout-btn" class="btn-secondary" type="button">Log out</button>
@@ -58,7 +59,112 @@
     </section>
 
     <div class="container admin-sections">
-        <section class="card">
+            <section class="card review-card" id="review-section" aria-labelledby="review-heading">
+        <div class="section-head">
+          <h2 id="review-heading">Submissions</h2>
+        </div>
+        <p class="muted">Songs sent in by contributors. Nothing here is public until you approve it.</p>
+        <div class="segmented review-tabs" id="review-tabs" role="group" aria-label="Show submissions by status">
+          <button type="button" data-status="pending" aria-pressed="true">Pending <span class="count" data-count="pending"></span></button>
+          <button type="button" data-status="approved" aria-pressed="false">Approved <span class="count" data-count="approved"></span></button>
+          <button type="button" data-status="rejected" aria-pressed="false">Rejected <span class="count" data-count="rejected"></span></button>
+        </div>
+        <div id="review-list" class="submission-list"></div>
+
+        <div id="review-panel" class="review-panel" hidden>
+          <div class="section-head">
+            <div>
+              <h3 id="review-title" lang="te"></h3>
+              <p id="review-meta" class="muted"></p>
+            </div>
+            <button id="review-back" class="btn-secondary" type="button">← Back to list</button>
+          </div>
+          <div id="review-duplicates" class="notice notice--warn" hidden></div>
+          <div id="review-contributor-note" class="review-note" hidden></div>
+          <form id="review-form" class="admin-form-grid" novalidate>
+          <label>
+            <span class="label-row">Telugu title <span class="req">required</span></span>
+            <input id="rev-title-te" type="text" lang="te" maxlength="200" required />
+          </label>
+          <label>
+            <span class="label-row">English title <span class="req">required</span></span>
+            <input id="rev-title-en" type="text" maxlength="200" placeholder="e.g. Bandenaka Bandi" required />
+          </label>
+          <label>
+            <span class="label-row">Region <span class="req">required</span></span>
+            <select id="rev-region" required>
+              <option value="">Choose…</option>
+              <option value="Andhra">Andhra Pradesh</option>
+              <option value="Telangana">Telangana</option>
+            </select>
+          </label>
+          <label>
+            <span class="label-row">Category <span class="req">required</span></span>
+            <input id="rev-category" list="rev-category-options" type="text" maxlength="80" placeholder="e.g. Work Songs" required />
+            <datalist id="rev-category-options"></datalist>
+          </label>
+          <label>
+            Singers (comma separated, optional)
+            <input id="rev-artist" type="text" maxlength="300" placeholder="Leave blank if not known" />
+          </label>
+          <label>
+            Album or collection (optional)
+            <input id="rev-album" type="text" maxlength="200" />
+          </label>
+          <label class="full-row">
+            Audio link
+            <input id="rev-audio-url" type="url" maxlength="500" placeholder="https://drive.google.com/file/d/…" />
+            <span class="hint">Required before approving. A Google Drive file shared with “Anyone with the link”, or another direct audio link.</span>
+          </label>
+          <label>
+            Source link label (optional)
+            <input id="rev-link-label" type="text" maxlength="120" placeholder="YouTube performance" />
+          </label>
+          <label>
+            Source link (optional)
+            <input id="rev-link-url" type="url" maxlength="500" placeholder="https://…" />
+          </label>
+          <label class="full-row">
+            <span class="label-row">Telugu lyrics, one line per line <span class="req">required</span></span>
+            <textarea id="rev-lyrics" rows="8" lang="te" maxlength="20000" required></textarea>
+          </label>
+          <label class="full-row">
+            Transliteration (optional, same lines in the same order)
+            <textarea id="rev-transliteration" rows="6" maxlength="20000"></textarea>
+          </label>
+          <label class="full-row">
+            English translation (optional, same lines in the same order)
+            <textarea id="rev-translation" rows="6" maxlength="20000"></textarea>
+          </label>
+          <label class="full-row">
+            About this song, English (optional)
+            <textarea id="rev-summary-en" rows="4" maxlength="5000"></textarea>
+          </label>
+          <label class="full-row">
+            పాట గురించి, Telugu (optional)
+            <textarea id="rev-summary-te" rows="4" lang="te" maxlength="5000"></textarea>
+          </label>
+            <label class="full-row">
+              <span class="label-row">Note to the contributor <span class="hint-inline">(needed to reject; shown to them)</span></span>
+              <textarea id="rev-review-note" rows="3" maxlength="2000" placeholder="e.g. This song is already on the site, or: please add the Telugu lyrics line by line."></textarea>
+            </label>
+            <div class="admin-actions full-row" id="review-actions">
+              <button class="btn" type="button" id="review-approve">Approve and publish</button>
+              <button class="btn-secondary" type="button" id="review-save">Save changes</button>
+              <button class="btn-secondary btn-danger" type="button" id="review-reject">Reject</button>
+            </div>
+          </form>
+          <p id="review-message" class="form-message" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="card review-card" id="contributors-section">
+        <h2>Contributors</h2>
+        <p class="muted">People who have registered to send songs. Blocking someone stops them signing in or sending songs.</p>
+        <div id="contributor-list" class="contributor-list"></div>
+      </section>
+
+      <section class="card">
         <div class="section-head">
           <h2>Song Editor</h2>
           <button id="song-form-reset" class="btn-secondary" type="button">New Song</button>
@@ -196,6 +302,7 @@
           <li><a href="../songs/index.html">All Songs</a></li>
           <li><a href="../instruments/index.html">Instruments</a></li>
           <li><a href="../artists/index.html">Artists</a></li>
+          <li><a href="../contribute/index.html">Contribute a song</a></li>
         </ul>
       </nav>
       <div class="footer-project">
@@ -213,5 +320,6 @@
   <script src="../assets/js/data.js"></script>
   <script src="../assets/js/common.js"></script>
   <script src="../assets/js/admin.js"></script>
+  <script src="../assets/js/admin-review.js"></script>
 </body>
 </html>

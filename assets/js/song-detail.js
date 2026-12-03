@@ -71,6 +71,11 @@
       .filter(Boolean);
   }
 
+  // Older imports put the album year in source labels, e.g. "… — Album (2002)". Hide it.
+  function stripYear(label) {
+    return String(label || "").replace(/\s*\((?:[^()]*,\s*)?(?:19|20)\d{2}\)\s*$/, "").trim();
+  }
+
   function paragraphs(value) {
     return String(value || "")
       .replace(/\r/g, "")
@@ -375,7 +380,17 @@
       return;
     }
 
-    const song = await getSong(id);
+    let song;
+    try {
+      song = await getSong(id);
+    } catch (error) {
+      // Word links on the home page are built from the song files. A recording in both collections has
+      // "-telangana" added to the second copy's id, so if the id is not found, try the other form once.
+      if (!error || error.status !== 404) {
+        throw error;
+      }
+      song = await getSong(id.endsWith("-telangana") ? id.slice(0, -"-telangana".length) : `${id}-telangana`);
+    }
     const isAdmin = await checkAdminAuth();
     const categories = isAdmin ? await getCategories() : [];
     const related = (await getSongs({ category: song.category, region: song.region, sort: "latest" }))
@@ -398,7 +413,8 @@
       .map((name) => `<a href="../artists/index.html?artist=${encodeURIComponent(name)}">${escapeHtml(name)}</a>`)
       .join(", ");
     const safeLinks = song.links.filter((link) => /^https?:\/\//i.test(link.url));
-    const albumText = song.album ? `${escapeHtml(song.album)}${song.year ? ` (${escapeHtml(song.year)})` : ""}` : "";
+    // Release years are deliberately not shown on the public site.
+    const albumText = song.album ? escapeHtml(song.album) : "";
 
     root.dataset.region = song.region;
     root.innerHTML = `
@@ -445,7 +461,7 @@
           <section class="card">
             <h2 class="card-title">Source</h2>
             <div class="link-list">
-              ${safeLinks.map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(link.label)}</span><span aria-hidden="true">↗</span></a>`).join("")}
+              ${safeLinks.map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(stripYear(link.label))}</span><span aria-hidden="true">↗</span></a>`).join("")}
             </div>
           </section>
           ` : ""}

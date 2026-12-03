@@ -171,7 +171,7 @@ function buildSongs(folder, driveIds, region) {
 
     const links = [];
     if (/^https?:\/\//i.test(row.sourceUrl || "")) {
-      const albumLabel = row.album ? ` — ${row.album}${row.year ? ` (${row.year})` : ""}` : "";
+      const albumLabel = row.album ? ` — ${row.album}` : ""; // years are not shown on the site
       links.push({ label: `${sourceLabel(row.sourceUrl)}${albumLabel}`, url: row.sourceUrl });
     }
 

@@ -1,5 +1,7 @@
 (function () {
   const { el, cardHTML, parseQuery, getSongs, getCategories, escapeHtml, splitArtists, findRegion } = window.FolkCommon;
+  // Falls back to singers only if a cached older common.js is still loaded.
+  const songPeople = window.FolkCommon.songPeople || ((song) => splitArtists(song.artist));
 
   const searchEl = el("#songs-search");
   const categoryEl = el("#filter-category");
@@ -107,7 +109,7 @@
 
     // On a region or collection page, only offer categories and artists that have songs there.
     setSelectOptions(categoryEl, categories || songs.map((song) => song.category));
-    setSelectOptions(artistEl, songs.flatMap((song) => splitArtists(song.artist)));
+    setSelectOptions(artistEl, songs.flatMap(songPeople));
 
     if (query.category) {
       categoryEl.value = query.category;

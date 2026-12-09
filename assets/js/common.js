@@ -350,10 +350,15 @@
   const setContributorBlocked = (id, blocked) => apiFetch(`/api/admin/contributors/${encodeURIComponent(id)}`, { method: "PUT", body: { blocked } });
 
   // Group songs by individual artist name, sorted by name.
+  // Everyone credited on a song: its singers and, when known, its writer.
+  function songPeople(song) {
+    return Array.from(new Set([...splitArtists(song.artist), ...splitArtists(song.writer || "")]));
+  }
+
   function groupSongsByArtist(songs) {
     const byArtist = new Map();
     songs.forEach((song) => {
-      splitArtists(song.artist).forEach((name) => {
+      songPeople(song).forEach((name) => {
         if (!byArtist.has(name)) {
           byArtist.set(name, []);
         }
@@ -408,6 +413,7 @@
     slugify,
     escapeHtml,
     splitArtists,
+    songPeople,
     REGIONS,
     findRegion,
     groupSongsByArtist,

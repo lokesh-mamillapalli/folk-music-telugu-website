@@ -301,6 +301,7 @@
       region: el("#edit-region").value,
       category: el("#edit-category").value.trim(),
       artist: el("#edit-artist").value.trim(),
+      writer: el("#edit-writer").value.trim(),
       album: el("#edit-album").value.trim(),
       year: el("#edit-year").value.trim(),
       lyrics: el("#edit-lyrics").value.trim(),
@@ -326,11 +327,12 @@
 
     // Women's songs may have no lyrics or audio file of their own, only links.
     const isWomen = song.section === "women";
+    const noOwnAudio = isWomen || !song.audioVersions.length;
     if (!payload.titleTe || !payload.titleEn || !payload.region || !payload.category || (!payload.lyrics && !isWomen)) {
       throw new Error("Please fill all required fields.");
     }
 
-    if (!payload.audioUrl && !isWomen) {
+    if (!payload.audioUrl && !noOwnAudio) {
       throw new Error("Please provide a playable audio URL.");
     }
 
@@ -371,6 +373,10 @@
             <input id="edit-artist" type="text" value="${escapeHtml(song.artist)}" placeholder="Leave blank if not known" />
           </label>
           <label>
+            Written by
+            <input id="edit-writer" type="text" value="${escapeHtml(song.writer || "")}" placeholder="Leave blank if not known" />
+          </label>
+          <label>
             Album
             <input id="edit-album" type="text" value="${escapeHtml(song.album)}" />
           </label>
@@ -380,7 +386,7 @@
           </label>
           <label class="full-row">
             Audio URL
-            <input id="edit-audio-url" type="url" value="${escapeHtml(song.audioVersions[0]?.url || "")}" ${song.section === "women" ? "" : "required"} />
+            <input id="edit-audio-url" type="url" value="${escapeHtml(song.audioVersions[0]?.url || "")}" ${song.section === "women" || !song.audioVersions.length ? "" : "required"} />
           </label>
           <label class="full-row">
             Song Link Label (optional)
@@ -521,6 +527,12 @@
     const sourceCardLinks = AUDIO_PLAYBACK ? safeLinks : lyricsLinks;
     // Release years are deliberately not shown on the public site.
     const albumText = song.album ? escapeHtml(song.album) : "";
+    const writerText = splitArtists(song.writer || "")
+      .map((name) => `<a href="../artists/index.html?artist=${encodeURIComponent(name)}">${escapeHtml(name)}</a>`)
+      .join(", ");
+    const heroMeta = [writerText && `Written by ${writerText}`, artistLinks && `Sung by ${artistLinks}`, albumText]
+      .filter(Boolean)
+      .join(" · ");
 
     root.dataset.region = song.region;
     root.innerHTML = `
@@ -532,7 +544,7 @@
         </div>
         <h1 class="song-title-te" lang="te">${escapeHtml(song.titleTe)}</h1>
         <p class="song-title-en">${escapeHtml(song.titleEn)}</p>
-        ${artistLinks || albumText ? `<p class="song-hero__meta">${artistLinks ? `Sung by ${artistLinks}` : ""}${artistLinks && albumText ? " · " : ""}${albumText}</p>` : ""}
+        ${heroMeta ? `<p class="song-hero__meta">${heroMeta}</p>` : ""}
       </header>
 
       <div class="song-layout">
@@ -551,6 +563,7 @@
               ${isWomen ? '<div><strong>Collection</strong><a href="women.html">Women’s Songs</a></div>' : ""}
               <div><strong>Region</strong><a href="${regionPage}">${escapeHtml(regionLabel)}</a></div>
               <div><strong>Category</strong><a href="${listPage}?category=${encodeURIComponent(song.category)}">${escapeHtml(song.category)}</a></div>
+              ${writerText ? `<div><strong>Written by</strong><span>${writerText}</span></div>` : ""}
               ${artistLinks ? `<div><strong>Artists</strong><span>${artistLinks}</span></div>` : ""}
               ${albumText ? `<div><strong>Album</strong><span>${albumText}</span></div>` : ""}
             </div>

@@ -39,6 +39,7 @@ function mapSong(songDoc) {
     category: songDoc.category,
     section: songDoc.section || "",
     artist: songDoc.artist,
+    writer: songDoc.writer || "",
     album: songDoc.album || "",
     year: songDoc.year || "",
     lyrics: songDoc.lyrics || "",
@@ -105,7 +106,7 @@ function normalizeLinkList(list) {
 }
 
 // Optional text fields: on create, missing means empty; on update, missing means "keep current value".
-const OPTIONAL_TEXT_FIELDS = ["album", "year", "lyricsTransliteration", "lyricsTranslation", "summaryEn", "summaryTe"];
+const OPTIONAL_TEXT_FIELDS = ["writer", "album", "year", "lyricsTransliteration", "lyricsTranslation", "summaryEn", "summaryTe"];
 
 function readOptionalText(body, existing = {}) {
   const result = {};
@@ -215,14 +216,16 @@ app.get("/api/songs", async (req, res) => {
     filter.category = category;
   }
   if (artist && artist !== "All") {
-    // A song can list several artists ("A, B, C"); match one whole name in that list.
-    filter.artist = { $regex: `(^|,\\s*)${escapeRegex(artist)}(\\s*,|$)`, $options: "i" };
+    // A song can list several artists ("A, B, C"); match one whole name in that list. The person may
+    // also be the song's writer (e.g. a song by Gaddar sung by someone else).
+    const name = { $regex: `(^|,\\s*)${escapeRegex(artist)}(\\s*,|$)`, $options: "i" };
+    filter.$and = [{ $or: [{ artist: name }, { writer: name }] }];
   }
   if (search) {
     const pattern = escapeRegex(search);
-    filter.$or = ["titleTe", "titleEn", "lyrics", "lyricsTransliteration", "lyricsTranslation", "category", "artist", "album", "region"].map(
+    (filter.$and = filter.$and || []).push({ $or: ["titleTe", "titleEn", "lyrics", "lyricsTransliteration", "lyricsTranslation", "category", "artist", "writer", "album", "region"].map(
       (field) => ({ [field]: { $regex: pattern, $options: "i" } })
-    );
+    ) });
   }
 
   const sortObj = sort === "alphabetical" ? { titleEn: 1 } : { createdAt: -1 };
@@ -449,8 +452,9 @@ app.put("/api/songs/:id", requireAdmin, async (req, res) => {
   const lyrics = String(req.body.lyrics || song.lyrics).trim();
   let audioUrl = normalizeAudioUrl(req.body.audioUrl || song.audioVersions[0]?.url || "");
 
-  // Women's songs link to where recordings are published, so they have no audio file of their own.
-  if (!audioUrl && song.section !== "women") {
+  // Songs imported with only links (women's songs, and songs whose recordings are published
+  // elsewhere) have no audio file of their own.
+  if (!audioUrl && song.section !== "women" && song.audioVersions.length) {
     res.status(400).json({ error: "Provide a playable audio URL (Google Drive link is allowed)" });
     return;
   }

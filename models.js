@@ -8,6 +8,8 @@ const songSchema = new mongoose.Schema(
     region: { type: String, required: true },
     category: { type: String, required: true },
     artist: { type: String, default: "" },
+    // Who wrote the song, when it is a known poet's (e.g. Gaddar); `artist` is who sings it.
+    writer: { type: String, default: "" },
     album: { type: String, default: "" },
     year: { type: String, default: "" },
     // "women" for songs in the Women's Songs collection; empty for the regional collections.

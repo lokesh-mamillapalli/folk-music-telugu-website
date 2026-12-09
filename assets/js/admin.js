@@ -29,6 +29,7 @@
     region: "#song-region",
     category: "#song-category",
     artist: "#song-artist",
+    writer: "#song-writer",
     album: "#song-album",
     year: "#song-year",
     audioUrl: "#song-audio-url",
@@ -42,7 +43,7 @@
   };
 
   // Plain text fields copied as-is between the form and the API.
-  const TEXT_FIELDS = ["album", "year", "lyricsTransliteration", "lyricsTranslation", "summaryEn", "summaryTe"];
+  const TEXT_FIELDS = ["writer", "album", "year", "lyricsTransliteration", "lyricsTranslation", "summaryEn", "summaryTe"];
 
   function field(name) {
     return el(fieldMap[name]);
@@ -51,10 +52,13 @@
   // The song loaded into the form, if any.
   let editing = null;
 
-  // Women's songs may have no lyrics or audio file of their own, only links.
+  // Songs imported with only links (the Women's Songs, and songs whose recordings are published
+  // elsewhere) may have no audio file of their own, and women's songs may have no lyrics yet.
+  const linksOnly = (song) => Boolean(song) && (song.section === "women" || !(song.audioVersions || []).length);
   function setEditing(song) {
     editing = song;
-    field("audioUrl").required = field("lyrics").required = song?.section !== "women";
+    field("audioUrl").required = !linksOnly(song);
+    field("lyrics").required = song?.section !== "women";
   }
 
   function resetForm() {
@@ -74,7 +78,7 @@
     const audioUrl = normalizeAudioUrl(field("audioUrl").value.trim());
 
     const current = editing && editing.id === idInput ? editing : null;
-    if (!audioUrl && current?.section !== "women") {
+    if (!audioUrl && !linksOnly(current)) {
       throw new Error("Please provide a playable audio URL.");
     }
 

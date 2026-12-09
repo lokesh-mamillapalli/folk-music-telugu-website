@@ -12,6 +12,9 @@
  * audio of our own (so no drive-files.csv), content/NNN.json lists the links and an optional
  * lyricsNote, and a song may have an empty lyrics file if we only have links for it.
  *
+ * A regional folder may also work that way (e.g. telangana-artists, songs of known poet-singers whose
+ * recordings are published elsewhere): with no drive-files.csv, every song needs links in content/NNN.json.
+ *
  * Folder layout:
  *   songs.csv                      no,titleTe,titleEn,category,artist,album,year,sourceUrl,...
  *   lyrics/NNN.txt                 Telugu lyrics, one line per line
@@ -149,8 +152,11 @@ function buildSongs(folder, driveIds, region) {
     if (isWomen && !REGIONS.includes(row.region)) {
       problems.push(`${where}: songs.csv column region must be ${REGIONS.join(" or ")}`);
     }
-    if (isWomen && !lyrics.length && !(content.links || []).length) {
+    if (!lyrics.length && !(content.links || []).length) {
       problems.push(`${where}: has neither lyrics nor a link`);
+    }
+    if (!isWomen && !driveIds && !(content.links || []).length) {
+      problems.push(`${where}: no drive-files.csv entry and no links, so it would have no recording`);
     }
     if (translation.length !== lyrics.length) {
       problems.push(`${where}: translation has ${translation.length} lines, lyrics ${lyrics.length}`);
@@ -185,7 +191,7 @@ function buildSongs(folder, driveIds, region) {
     }
     slugs.set(slug, no);
 
-    const links = isWomen ? (content.links || []).filter((link) => /^https?:\/\//i.test(link.url)) : [];
+    const links = (content.links || []).filter((link) => /^https?:\/\//i.test(link.url));
     if (/^https?:\/\//i.test(row.sourceUrl || "")) {
       const albumLabel = row.album ? ` — ${row.album}` : ""; // years are not shown on the site
       links.push({ label: `${sourceLabel(row.sourceUrl)}${albumLabel}`, url: row.sourceUrl });
@@ -202,6 +208,7 @@ function buildSongs(folder, driveIds, region) {
         lyricsNote: String(content.lyricsNote || "").trim(),
         category: row.category,
         artist: row.artist || "",
+        writer: row.writer || "",
         album: row.album || "",
         year: row.year || "",
         lyrics: lyrics.join("\n"),
@@ -275,9 +282,6 @@ async function main() {
   console.log(`songs.csv rows: ${rows.length}, ready: ${songs.length}`);
   console.log(driveIds ? `Drive ids: ${driveIds.size} files listed in ${path.basename(driveFile)}` : `Drive ids: ${driveFile} not found`);
 
-  if (!driveIds && region !== WOMEN) {
-    problems.push("drive-files.csv is missing, so songs would have no audio");
-  }
   if (warnings.length) {
     console.log(`\n${warnings.length} note(s) (not blocking):`);
     warnings.forEach((w) => console.log(`  - ${w}`));

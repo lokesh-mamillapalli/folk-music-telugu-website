@@ -65,7 +65,13 @@
       "value": "Urumulavaru (mainly Mala)"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/urumu.jpg",
+      "shows": "An urumulu troupe with their drums"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

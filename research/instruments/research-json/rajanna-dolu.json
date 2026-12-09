@@ -67,20 +67,10 @@
   ],
   "images": [
     {
-      "filePage": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_(2019).jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_%282019%29.jpg/1280px-Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_%282019%29.jpg",
-      "author": "Department of Language and Culture, Government of Telangana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "shows": "A troupe with paired Rajanna dolu drums draped in brightly patterned, tasselled cloth"
-    },
-    {
-      "filePage": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_Artists_from_Hyderabad_01.jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rajanna_Dolu_Artists_from_Hyderabad_01.jpg/1280px-Rajanna_Dolu_Artists_from_Hyderabad_01.jpg",
-      "author": "Department of Language and Culture, Government of Telangana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "shows": "Close view of players with paired drums and curved sticks"
+      "source": "project",
+      "imageUrl": "../assets/instruments/rajanna-dolu.jpg",
+      "shows": "A pair of Rajanna dolu drums with their patchwork cloth front",
+      "fit": "contain"
     }
   ],
   "videos": [],

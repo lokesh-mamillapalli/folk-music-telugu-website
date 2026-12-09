@@ -50,7 +50,8 @@ def header(prefix, current):
         ("home", f"{prefix}index.html", "Home"),
         ("andhra", f"{prefix}songs/andhra.html", "Andhra Songs"),
         ("telangana", f"{prefix}songs/telangana.html", "Telangana Songs"),
-        ("women", f"{prefix}women/index.html", "Women’s Songs"),
+        ("womensongs", f"{prefix}songs/women.html", "Women’s Songs"),
+        ("women", f"{prefix}women/index.html", "Women’s Songs Research"),
         ("instruments", f"{prefix}instruments/index.html", "Instruments"),
         ("artists", f"{prefix}artists/index.html", "Artists"),
         ("contribute", f"{prefix}contribute/index.html", "Contribute"),
@@ -112,7 +113,8 @@ def footer(prefix, current=""):
           <li><a href="{prefix}songs/andhra.html">Andhra Pradesh Songs</a></li>
           <li><a href="{prefix}songs/telangana.html">Telangana Songs</a></li>
           <li><a href="{prefix}songs/index.html">All Songs</a></li>
-          <li><a href="{prefix}women/index.html">Women’s Songs</a></li>
+          <li><a href="{prefix}songs/women.html">Women’s Songs</a></li>
+          <li><a href="{prefix}women/index.html">Women’s Songs Research</a></li>
           <li><a href="{prefix}instruments/index.html">Instruments</a></li>
           <li><a href="{prefix}artists/index.html">Artists</a></li>{contribute}
         </ul>
@@ -172,8 +174,10 @@ FILTERS = """
       </section>"""
 
 
-def song_list_main(region, eyebrow, h1, te, lead, links, heading):
+def song_list_main(region, eyebrow, h1, te, lead, links, heading, section=""):
     region_attr = f' data-region="{region}"' if region else ""
+    if section:
+        region_attr = f' data-section="{section}"' 
     eyebrow_html = f'        <p class="eyebrow">{eyebrow}</p>' if eyebrow else ""
     lead_html = f'\n        <p class="page-hero__lead">{lead}</p>' if lead else ""
     return f"""
@@ -211,7 +215,7 @@ page(
     song_list_main(
         "Andhra", "", "Andhra Pradesh Folk Songs", "ఆంధ్రప్రదేశ్ జానపద గీతాలు",
         "",
-        '<a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../artists/index.html?region=Andhra">Andhra Pradesh artists →</a><a class="text-link" href="../women/index.html">Women’s songs →</a>',
+        '<a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../artists/index.html?region=Andhra">Andhra Pradesh artists →</a><a class="text-link" href="women.html">Women’s songs →</a>',
         "Songs",
     ),
     ["songs.js"],
@@ -225,8 +229,22 @@ page(
     song_list_main(
         "Telangana", "", "Telangana Folk Songs", "తెలంగాణ జానపద గీతాలు",
         "",
-        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="../artists/index.html?region=Telangana">Telangana artists →</a><a class="text-link" href="../women/index.html">Women’s songs →</a>',
+        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="../artists/index.html?region=Telangana">Telangana artists →</a><a class="text-link" href="women.html">Women’s songs →</a>',
         "Songs",
+    ),
+    ["songs.js"],
+)
+
+page(
+    "songs/women.html",
+    "Women’s Folk Songs Collection | Telugu Folk Songs",
+    "Telugu women’s folk songs with lyrics, transliteration, English translation, recordings and notes on each song.",
+    "../", "womensongs",
+    song_list_main(
+        "", "", "Women’s Folk Songs", "స్త్రీల జానపద గీతాలు",
+        "",
+        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../women/index.html">Women’s songs research →</a>',
+        "Songs", section="women",
     ),
     ["songs.js"],
 )
@@ -239,7 +257,7 @@ page(
     song_list_main(
         "", "The complete collection", "All Songs", "అన్ని జానపద గీతాలు",
         "Every song in the archive from both regions, with Telugu lyrics, transliteration, English translation and notes.",
-        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="../women/index.html">Women’s songs →</a>',
+        '<a class="text-link" href="andhra.html">Andhra Pradesh songs →</a><a class="text-link" href="telangana.html">Telangana songs →</a><a class="text-link" href="women.html">Women’s songs →</a>',
         "Songs",
     ),
     ["songs.js"],
@@ -720,7 +738,8 @@ def hero_media_html(inst):
     parts = ['<section class="card inst-media-card">']
     for image in images:
         parts.append('<img class="inst-hero__img" src="{}" alt="{}" loading="lazy"{} />'.format(esc(image["imageUrl"]), esc(image["shows"]), fit_style(image)))
-        parts.append(media_credit("Photo: " + image["shows"], image.get("filePage"), image.get("author"),
+        kind = "Drawing: " if image.get("drawing") else "Photo: "
+        parts.append(media_credit(kind + image["shows"], image.get("filePage"), image.get("author"),
                                   image.get("license"), image.get("note")))
     for video in videos:
         vid = youtube_id(video["url"])

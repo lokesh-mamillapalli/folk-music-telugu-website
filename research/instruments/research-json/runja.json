@@ -75,7 +75,14 @@
       "value": "Rare and declining"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/runja.jpg",
+      "shows": "A runja, a tall drum with a metal face fixed to its side",
+      "fit": "contain"
+    }
+  ],
   "videos": [
     {
       "url": "https://www.youtube.com/watch?v=Mq8LnO-RRaE",

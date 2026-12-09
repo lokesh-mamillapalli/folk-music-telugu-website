@@ -1,5 +1,15 @@
 # Instruments research: status
 
+## 10 December 2026: 44 instruments on the site
+
+- **Unpublished at the project's request:** balla-chekka, banjara-rabab, gogod-rajan, gujjidi, pepre, shankham,
+  vette. Their research files are kept; they are listed in `EXCLUDE` in `scripts/site/curate_instruments.py`.
+- **Project photos added** (stored in `assets/instruments/`): aujam, damarukam, gajjelu, gilla-kayalu,
+  kaddi-tantri, kiridi, mori (a drawing), nangara, ronja-gontam, runja, titti, urumu. For dubbu and rajanna-dolu
+  they replaced the Wikimedia photos. Their origin is not recorded, so they carry no author or licence.
+- **Not used:** `jeganta.jpg` shows a pair of hand cymbals, not a gong or bell, so the jeganta page keeps its
+  earlier photos.
+
 ## December 2026 round (51 instruments on the site)
 
 26 instruments were added to the earlier 25. Where this section differs from the notes below (written at the

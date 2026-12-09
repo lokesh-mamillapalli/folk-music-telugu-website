@@ -64,7 +64,14 @@
       "value": "Telangana, including old Adilabad and Karimnagar districts"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/nangara.jpg",
+      "shows": "A nagara kettle drum with its two sticks",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

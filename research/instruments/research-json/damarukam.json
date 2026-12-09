@@ -61,7 +61,14 @@
       "value": "Goravayyalu of the Kuruva community"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/damarukam.jpg",
+      "shows": "A damarukam, a small hourglass drum laced with cord",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

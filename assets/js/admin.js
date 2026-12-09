@@ -48,7 +48,17 @@
     return el(fieldMap[name]);
   }
 
+  // The song loaded into the form, if any.
+  let editing = null;
+
+  // Women's songs may have no lyrics or audio file of their own, only links.
+  function setEditing(song) {
+    editing = song;
+    field("audioUrl").required = field("lyrics").required = song?.section !== "women";
+  }
+
   function resetForm() {
+    setEditing(null);
     songForm.reset();
     field("id").value = "";
     formMessage.textContent = "";
@@ -63,7 +73,8 @@
     const category = field("category").value.trim();
     const audioUrl = normalizeAudioUrl(field("audioUrl").value.trim());
 
-    if (!audioUrl) {
+    const current = editing && editing.id === idInput ? editing : null;
+    if (!audioUrl && current?.section !== "women") {
       throw new Error("Please provide a playable audio URL.");
     }
 
@@ -94,7 +105,8 @@
         ]
       : [];
 
-    payload.links = links;
+    // The form edits the first link only; keep any others the song has.
+    payload.links = [...links, ...(current ? current.links.slice(1) : [])];
     return payload;
   }
 
@@ -147,6 +159,7 @@
       return;
     }
 
+    setEditing(song);
     field("id").value = song.id;
     field("titleTe").value = song.titleTe;
     field("titleEn").value = song.titleEn;

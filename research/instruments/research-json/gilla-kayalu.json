@@ -71,7 +71,15 @@
       "value": "Konda Reddi"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/gilla-kayalu.jpg",
+      "shows": "A hand-held rattle made of dried seed shells",
+      "note": "This rattle has a turned wooden handle and beads. The Konda Reddi rattle described on this page is a plaited bunch of seeds.",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

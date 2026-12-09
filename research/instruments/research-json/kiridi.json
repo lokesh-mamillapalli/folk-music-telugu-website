@@ -58,7 +58,14 @@
       "value": "Araku valley and Visakhapatnam agency, Andhra Pradesh"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/kiridi.jpg",
+      "shows": "The skin head of a kiridi drum",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

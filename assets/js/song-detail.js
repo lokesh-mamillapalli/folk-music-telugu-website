@@ -52,7 +52,7 @@
     slot.innerHTML = `
       <section class="card song-women">
         <h2 class="card-title">Women’s songs</h2>
-        <p>Listed on the Women’s Songs page under:</p>
+        <p>Listed on the Women’s Songs Research page under:</p>
         <ul>
           ${kinds.map((kind) => `<li><a href="../${escapeHtml(data.page)}#cat-${encodeURIComponent(kind.id)}"><span>${escapeHtml(kind.en)}</span><span lang="te">${escapeHtml(kind.te)}</span></a></li>`).join("")}
         </ul>
@@ -165,6 +165,17 @@
     const en = splitLines(song.lyricsTranslation);
     const hasTr = tr.length > 0;
     const hasEn = en.length > 0;
+    const note = song.lyricsNote ? `<p class="audio-note lyrics-note">${escapeHtml(song.lyricsNote)}</p>` : "";
+    const heading = '<h2 class="card-title" id="lyrics-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg> Lyrics</h2>';
+
+    if (!te.length) {
+      return `
+      <section class="card lyrics-panel" aria-labelledby="lyrics-title">
+        <div class="lyrics-head">${heading}</div>
+        ${note || '<p class="audio-note lyrics-note">The lyrics are not on this site yet.</p>'}
+      </section>
+    `;
+    }
 
     const toggles = hasTr || hasEn
       ? `
@@ -202,9 +213,10 @@
     return `
       <section class="card lyrics-panel" aria-labelledby="lyrics-title">
         <div class="lyrics-head">
-          <h2 class="card-title" id="lyrics-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg> Lyrics</h2>
+          ${heading}
           ${toggles}
         </div>
+        ${note}
         <div id="lyrics-lines" class="lyrics-lines">${body}</div>
       </section>
     `;
@@ -282,7 +294,7 @@
     show(readPref(SUMMARY_LANG_KEY, "en") === "te" ? "te" : "en");
   }
 
-  function collectAdminEditPayload() {
+  function collectAdminEditPayload(song) {
     const payload = {
       titleTe: el("#edit-title-te").value.trim(),
       titleEn: el("#edit-title-en").value.trim(),
@@ -301,7 +313,7 @@
 
     const linkLabel = el("#edit-link-label").value.trim();
     const linkUrl = el("#edit-link-url").value.trim();
-    payload.links = linkUrl
+    const firstLink = linkUrl
       ? [
           {
             label: linkLabel || "External Link",
@@ -309,12 +321,16 @@
           }
         ]
       : [];
+    // The form edits the first link only; keep any others the song has.
+    payload.links = [...firstLink, ...song.links.slice(1)];
 
-    if (!payload.titleTe || !payload.titleEn || !payload.region || !payload.category || !payload.lyrics) {
+    // Women's songs may have no lyrics or audio file of their own, only links.
+    const isWomen = song.section === "women";
+    if (!payload.titleTe || !payload.titleEn || !payload.region || !payload.category || (!payload.lyrics && !isWomen)) {
       throw new Error("Please fill all required fields.");
     }
 
-    if (!payload.audioUrl) {
+    if (!payload.audioUrl && !isWomen) {
       throw new Error("Please provide a playable audio URL.");
     }
 
@@ -364,7 +380,7 @@
           </label>
           <label class="full-row">
             Audio URL
-            <input id="edit-audio-url" type="url" value="${escapeHtml(song.audioVersions[0]?.url || "")}" required />
+            <input id="edit-audio-url" type="url" value="${escapeHtml(song.audioVersions[0]?.url || "")}" ${song.section === "women" ? "" : "required"} />
           </label>
           <label class="full-row">
             Song Link Label (optional)
@@ -376,7 +392,7 @@
           </label>
           <label class="full-row">
             Telugu Lyrics (one line per line)
-            <textarea id="edit-lyrics" rows="8" required>${escapeHtml(song.lyrics)}</textarea>
+            <textarea id="edit-lyrics" rows="8" ${song.section === "women" ? "" : "required"}>${escapeHtml(song.lyrics)}</textarea>
           </label>
           <label class="full-row">
             Transliteration (same lines, same order)
@@ -476,18 +492,21 @@
     }
     const isAdmin = await checkAdminAuth();
     const categories = isAdmin ? await getCategories() : [];
-    const related = (await getSongs({ category: song.category, region: song.region, sort: "latest" }))
-      .filter((item) => item.id !== song.id)
+    const isWomen = song.section === "women";
+    const related = (await getSongs({ category: song.category, ...(isWomen ? { section: "women" } : { region: song.region }), sort: "latest" }))
+      .filter((item) => item.id !== song.id && (item.section === "women") === isWomen)
       .slice(0, 3);
 
     document.title = `${song.titleTe} (${song.titleEn}) | Telugu Folk Songs`;
 
-    // Link back to the song's region page and highlight it in the top navigation.
+    // Link back to the list the song is on and highlight it in the top navigation.
     const region = findRegion(song.region);
     const regionPage = region ? region.page : "index.html";
     const regionLabel = region ? region.label : song.region;
+    const listPage = isWomen ? "women.html" : regionPage;
+    const listLabel = isWomen ? "Women’s" : regionLabel;
     document.querySelectorAll(".nav-links a").forEach((link) => {
-      if (region && link.getAttribute("href").endsWith(`songs/${region.page}`)) {
+      if (link.getAttribute("href").endsWith(`songs/${listPage}`)) {
         link.setAttribute("aria-current", "page");
       }
     });
@@ -496,16 +515,20 @@
       .map((name) => `<a href="../artists/index.html?artist=${encodeURIComponent(name)}">${escapeHtml(name)}</a>`)
       .join(", ");
     const safeLinks = song.links.filter((link) => /^https?:\/\//i.test(link.url));
+    // Links labelled "Lyrics: …" are where the words can be read; the rest are recordings.
+    const lyricsLinks = safeLinks.filter((link) => link.label.startsWith("Lyrics:"));
+    const recordingLinks = safeLinks.filter((link) => !link.label.startsWith("Lyrics:"));
+    const sourceCardLinks = AUDIO_PLAYBACK ? safeLinks : lyricsLinks;
     // Release years are deliberately not shown on the public site.
     const albumText = song.album ? escapeHtml(song.album) : "";
 
     root.dataset.region = song.region;
     root.innerHTML = `
       <header class="song-hero">
-        <a class="breadcrumb" href="${regionPage}">← ${escapeHtml(regionLabel)} Songs</a>
+        <a class="breadcrumb" href="${listPage}">← ${escapeHtml(listLabel)} Songs</a>
         <div class="song-hero__tags">
           ${regionTagHTML(song.region)}
-          <a class="cat-tag" href="${regionPage}?category=${encodeURIComponent(song.category)}">${escapeHtml(song.category)}</a>
+          <a class="cat-tag" href="${listPage}?category=${encodeURIComponent(song.category)}">${escapeHtml(song.category)}</a>
         </div>
         <h1 class="song-title-te" lang="te">${escapeHtml(song.titleTe)}</h1>
         <p class="song-title-en">${escapeHtml(song.titleEn)}</p>
@@ -514,7 +537,7 @@
 
       <div class="song-layout">
         <div class="song-main">
-          ${listenCardHTML(safeLinks)}
+          ${listenCardHTML(recordingLinks)}
 
           ${lyricsHTML(song)}
           ${summaryHTML(song)}
@@ -525,8 +548,9 @@
           <section class="card">
             <h2 class="card-title">Details</h2>
             <div class="details-list">
+              ${isWomen ? '<div><strong>Collection</strong><a href="women.html">Women’s Songs</a></div>' : ""}
               <div><strong>Region</strong><a href="${regionPage}">${escapeHtml(regionLabel)}</a></div>
-              <div><strong>Category</strong><a href="${regionPage}?category=${encodeURIComponent(song.category)}">${escapeHtml(song.category)}</a></div>
+              <div><strong>Category</strong><a href="${listPage}?category=${encodeURIComponent(song.category)}">${escapeHtml(song.category)}</a></div>
               ${artistLinks ? `<div><strong>Artists</strong><span>${artistLinks}</span></div>` : ""}
               ${albumText ? `<div><strong>Album</strong><span>${albumText}</span></div>` : ""}
             </div>
@@ -538,11 +562,11 @@
 
           <div id="women-note"></div>
 
-          ${AUDIO_PLAYBACK && safeLinks.length ? `
+          ${sourceCardLinks.length ? `
           <section class="card">
             <h2 class="card-title">Source</h2>
             <div class="link-list">
-              ${safeLinks.map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(stripYear(link.label))}</span><span aria-hidden="true">↗</span></a>`).join("")}
+              ${sourceCardLinks.map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(stripYear(link.label))}</span><span aria-hidden="true">↗</span></a>`).join("")}
             </div>
           </section>
           ` : ""}
@@ -605,7 +629,7 @@
         let payload;
 
         try {
-          payload = collectAdminEditPayload();
+          payload = collectAdminEditPayload(song);
         } catch (error) {
           messageEl.textContent = error.message;
           messageEl.style.color = "#b91c1c";

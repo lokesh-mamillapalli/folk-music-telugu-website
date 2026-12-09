@@ -120,7 +120,7 @@
     const groups = REGIONS.map((region) => {
       const counts = new Map();
       songs
-        .filter((song) => song.region === region.key)
+        .filter((song) => song.region === region.key && song.section !== "women")
         .forEach((song) => counts.set(song.category, (counts.get(song.category) || 0) + 1));
       if (!counts.size) {
         return "";

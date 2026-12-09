@@ -70,7 +70,14 @@
       "value": "Konda Reddi"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/aujam.jpg",
+      "shows": "An aujam, a long wooden hourglass drum laced with cords",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

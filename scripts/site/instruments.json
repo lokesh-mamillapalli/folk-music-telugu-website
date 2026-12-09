@@ -280,186 +280,14 @@
       "Haimendorf's measurements and chicken-blood ritual date from the 1940s; whether the ritual is still practised was not confirmed.",
       "The scanned text gives an implausibly small waist circumference, probably an OCR error, so it is not quoted.",
       "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
-    ]
-  },
-  {
-    "id": "balla-chekka",
-    "nameEn": "Balla Chekka",
-    "nameTe": "బల్లచెక్క",
-    "otherNames": [
+    ],
+    "images": [
       {
-        "en": "Balla chekkalu (plural)",
-        "te": "బల్లచెక్కలు"
+        "source": "project",
+        "imageUrl": "../assets/instruments/aujam.jpg",
+        "shows": "An aujam, a long wooden hourglass drum laced with cords",
+        "fit": "contain"
       }
-    ],
-    "category": "idiophone",
-    "classification": "Foot-sounded wooden idiophone: a board or plank trodden to make sharp clacks",
-    "regions": [
-      "Andhra",
-      "Telangana"
-    ],
-    "communities": [
-      "Tholu Bommalata shadow puppeteer troupes"
-    ],
-    "summary": "Balla chekka are wooden boards placed under the performers' feet in Tholu Bommalata, the Telugu leather shadow puppet theatre. Treading on them gives sharp clacks for galloping horses, chariots, blows and battles.",
-    "sections": {
-      "about": [
-        "In Tholu Bommalata, the shadow puppet theatre of Andhra Pradesh and Telangana [2], part of the sound comes from wood under the performers' feet. Mikkilineni Radhakrishna Murthy calls these balla chekkalu and says the troupe treads on them as each episode requires [1]. Telugu Wikipedia also lists a tokkudu billa (treading block) among the instruments of the shadow play, without saying whether it is the same thing [3]."
-      ],
-      "construction": [
-        "The sources describe them simply as wooden boards or planks [1][2]. One account speaks of wooden boards that make up the base platform on which the puppeteer steps [2]."
-      ],
-      "playing": [
-        "The performers sit and work behind the screen. According to Mikkilineni, the singers who play the harmonium, cymbals and maddela drum also have the boards under their feet and tread on them to suit the scene, rapidly and to great effect when chariots and horses race and in battle episodes [1].",
-        "The puppeteer uses them too. When two puppets fight, he strikes one against the other with his hands and at the same instant stamps the board below, so that the blows sound real, while the other performers add shouts and commotion [1].",
-        "Sahapedia's account says making the sound effects is the puppeteer's responsibility, produced largely by the strings of bells worn as anklets and by stepping rhythmically on the wooden boards [2]."
-      ],
-      "cultural": [
-        "The boards are one part of a family troupe's art. Tholu Bommalata troupes are family based, with the profession passing from father to son, and the musicians belong to the same family and sit behind the puppeteers [2]."
-      ],
-      "usage": [
-        "Balla chekka are used in Tholu Bommalata performances, alongside the harmonium drone, cymbals and maddela, and with other noise makers such as empty tins struck for thunder and the sound of the nagara drum [1]. Sahapedia notes that troupes can differ in their combinations of instruments, and that Indian shadow puppetry is endangered although some families still perform [2]."
-      ]
-    },
-    "traditions": [
-      "Tholu Bommalata (leather shadow puppetry)"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Wooden board trodden underfoot"
-      },
-      {
-        "label": "Material",
-        "value": "Wood"
-      },
-      {
-        "label": "Played with",
-        "value": "The feet"
-      },
-      {
-        "label": "Used for",
-        "value": "Fights, battles, running horses and chariots"
-      },
-      {
-        "label": "Heard in",
-        "value": "Tholu Bommalata"
-      }
-    ],
-    "sources": [
-      {
-        "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'బొమ్మలూ, తోలుబొమ్మలూ' (dolls and leather puppets)",
-        "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%B2%E0%B1%82%2C_%E0%B0%A4%E0%B1%8B%E0%B0%B2%E0%B1%81%E0%B0%AC%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%B2%E0%B1%82"
-      },
-      {
-        "title": "Tholu Bommalata: Telugu Shadow Puppet Theatre, by Serena Autiero",
-        "publisher": "Sahapedia",
-        "url": "https://www.sahapedia.org/tholu-bommalata-telugu-shadow-puppet-theatre"
-      },
-      {
-        "title": "తోలుబొమ్మలాట (Tholu Bommalata)",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%8B%E0%B0%B2%E0%B1%81%E0%B0%AC%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%B2%E0%B0%BE%E0%B0%9F"
-      }
-    ],
-    "uncertain": [
-      "That tokkudu billa and balla chekka are the same object is an inference: Telugu Wikipedia names 'tokkudu billa' in its instrument list and describes balla chekkalu elsewhere in the same article, without equating them.",
-      "The 'Bandla chekka' spelling in the assignment was not found in any source; 'balla chekka' is the attested form.",
-      "Telugu Wikipedia's description of the boards repeats Mikkilineni's text almost word for word, so it is not independent confirmation.",
-      "English Wikipedia's Tholu bommalata article instead describes a wooden stilted shoe struck against school seating planks for fight scenes; not used.",
-      "The UNIMA encyclopedia describes a plank tied to the puppeteer's foot, but for Tamil Nadu's tolu bommalatam, so it was not used.",
-      "Whether the boards are loose planks, a platform, or both seems to vary or is unclear.",
-      "Telangana use rests on Sahapedia's general statement that the tradition covers both states."
-    ]
-  },
-  {
-    "id": "banjara-rabab",
-    "nameEn": "Rabab (Banjara Bhat rabab)",
-    "nameTe": "రబాబ్",
-    "category": "string",
-    "classification": "String instrument with a skin-covered resonator (chordophone)",
-    "regions": [
-      "Telangana"
-    ],
-    "communities": [
-      "Banjara (Lambada) Bhats"
-    ],
-    "summary": "The string instrument of the Bhats, the bards and genealogists of the Lambada (Banjara) people, who play it while singing the history of families and ancestors.",
-    "sections": {
-      "about": [
-        "The rabab (రబాబ్) is the instrument of the Bhats, a bardic group among the Banjaras (Lambadas). Bhats narrate the genealogies and historical stories of the community in alternating speech and song. [3][2]"
-      ],
-      "construction": [
-        "K. Kusuma Reddy describes it as broad at the head and narrow at the other end. Treated goat or sheep skin is fixed over the resonator, and four pegs at the end are used to tune it, tightening or slackening the strings. [1]",
-        "The strings are traditionally of cleaned and dried goat or sheep gut rather than iron. A 2024 article says some players now use plastic strings instead. [1][3]"
-      ],
-      "playing": [
-        "According to Kusuma Reddy the strings are played with a small bow-shaped stick called sabas, made from the wood of the jilledu (giant milkweed) plant. [1]",
-        "A study of Lambada Bhat narratives notes that the Bhats generally play the rabab while narrating, but sometimes leave it silent so that listeners follow the words correctly. [2]"
-      ],
-      "cultural": [
-        "Banjaras treat the rabab (and the sarangi of the Dhadi musicians) as especially sacred, as forms of the goddess Saraswati. Players have the names of their ancestors and of donors written on copper plates and fixed to the instruments. Oral stories are told about how the Banjaras came by them. [3]"
-      ],
-      "usage": [
-        "The Bhats use it to sing the community's stories. Their performances carry the memory of clan names and genealogies, in the Lambada language. [3][2]",
-        "Kusuma Reddy reports it being played in Nalgonda, Warangal, Khammam and Nizamabad districts of Telangana. [1]",
-        "A 2024 article counts the rabab among the instruments that are close to disappearing. [3]"
-      ]
-    },
-    "traditions": [
-      "Lambada Bhat genealogy narration",
-      "Banjara katha-ganam (story singing)"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "String instrument with skin-covered resonator"
-      },
-      {
-        "label": "Strings",
-        "value": "Goat or sheep gut; sometimes plastic now"
-      },
-      {
-        "label": "Pegs",
-        "value": "Four"
-      },
-      {
-        "label": "Played with",
-        "value": "Small bow-like stick ('sabas')"
-      },
-      {
-        "label": "Players",
-        "value": "Banjara Bhats"
-      },
-      {
-        "label": "Districts named",
-        "value": "Nalgonda, Warangal, Khammam, Nizamabad"
-      }
-    ],
-    "sources": [
-      {
-        "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
-        "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "A Foucauldian Genealogy of Singing Resistance in India, V. Rajunayak, Research Journal of English vol. 4 issue 2 (2019)",
-        "publisher": "Research Journal of English (RJOE)",
-        "url": "https://www.rjoe.org.in/Files/vol4issue2/new/RJOE-Dr%20Rajunayk%20250-265).pdf"
-      },
-      {
-        "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
-        "publisher": "Deccanland magazine",
-        "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
-      }
-    ],
-    "uncertain": [
-      "The size printed in the 2023 book ('four inches long and ten inches wide') is implausible, probably a misprint, and has been left out. [1]",
-      "The rabab is usually a plucked instrument elsewhere; the 2023 book's description of a bow-shaped 'sabas' was not confirmed by a second source, and it may be a bow or a curved plectrum.",
-      "The number of strings is not clearly stated (four pegs, with one string to each).",
-      "Rababs of Kashmir, Afghanistan and elsewhere are different regional instruments; nothing about their construction has been used here.",
-      "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
     ]
   },
   {
@@ -1159,6 +987,14 @@
       "The budabukka is also described as a small damarukam; it has its own page.",
       "A YouTube video \"Goravayyalu - Gorava Natyam Dedicated to Lord Shiva\" (V6 News Telugu, https://www.youtube.com/watch?v=cc9FcrIRufI) was not listed because the title does not mention the drum and it was not watched.",
       "No free-licensed image of an Andhra or Telangana Goravayya damarukam was found (the Commons Gorava photo is from Karnataka)."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/damarukam.jpg",
+        "shows": "A damarukam, a small hourglass drum laced with cord",
+        "fit": "contain"
+      }
     ]
   },
   {
@@ -1625,20 +1461,10 @@
     ],
     "images": [
       {
-        "filePage": "https://commons.wikimedia.org/wiki/File:Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_(17_September_2022).jpg",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_%2817_September_2022%29.jpg/1280px-Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_%2817_September_2022%29.jpg",
-        "author": "Department of Language and Culture, Government of Telangana",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "shows": "Dubbula Koluvu artists with their small drums in a procession in Hyderabad"
-      },
-      {
-        "filePage": "https://commons.wikimedia.org/wiki/File:Dubbula_Koluvu_performance_in_Janapada_Jathara_(2019)_10.jpg",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Dubbula_Koluvu_performance_in_Janapada_Jathara_%282019%29_10.jpg/1280px-Dubbula_Koluvu_performance_in_Janapada_Jathara_%282019%29_10.jpg",
-        "author": "Department of Language and Culture, Government of Telangana",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "shows": "Dubbula Koluvu performers on stage with dubbu drums; some also hold curved animal horns"
+        "source": "project",
+        "imageUrl": "../assets/instruments/dubbu.jpg",
+        "shows": "A dubbu hung with small bells, in a player's hands",
+        "fit": "contain"
       }
     ]
   },
@@ -1816,6 +1642,13 @@
       "Gusadi dancers are described by Mikkilineni as wearing small gajjelu at the waist and wrists; not included in the page text.",
       "The Kotakonda custom is reported as hearsay ('it is said') in the source, and the Kotakonda tradition has Kuchipudi-style links, so it is not purely a folk example.",
       "No free photo clearly showing Telugu performers' gajjelu was found on Wikimedia Commons ('File:Sankela (gajjelu).jpg' shows a different, museum-display anklet)."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/gajjelu.jpg",
+        "shows": "Gajjelu: rows of small brass bells stitched to red ankle pads"
+      }
     ]
   },
   {
@@ -1922,167 +1755,15 @@
       "Mikkilineni does not name the dry fruits his dancers hold, and his account closely resembles Haimendorf's, so it may not be an independent observation.",
       "Haimendorf says women use the rattle; the 2023 account does not specify who plays it.",
       "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
-    ]
-  },
-  {
-    "id": "gogod-rajan",
-    "nameEn": "Gogod-rajan",
-    "nameTe": "గోగోడ్-రాజన్",
-    "category": "string",
-    "classification": "Two-stringed bowed fiddle with a coconut-shell resonator (chordophone)",
-    "regions": [
-      "Andhra"
     ],
-    "communities": [
-      "Savara"
-    ],
-    "summary": "A small two-stringed fiddle of the Savara people of Srikakulam district, with a coconut-shell body covered in lizard skin, a bamboo neck and a bow.",
-    "sections": {
-      "about": [
-        "The gogod-rajan (గోగోడ్-రాజన్) is a bowed string instrument used by the Savaras of Srikakulam district in north coastal Andhra Pradesh. The description comes from M. A. Rauf, writing on tribal musical instruments, as reproduced by Mikkilineni Radhakrishna Murthy. [1]",
-        "A 1968 Sangeet Natak Akademi publication also records the name \"Gog-od-rajan\" under Andhra, in a list that its compilers warned was not fully verified. [2]",
-        "The Savaras (Saoras) also live across the state border in Odisha, where a case study of a tribal development agency, published by Odisha State Open University, names \"Gogerajan\" as one of the string instruments of the Lanjia Saoras. That is a record from Odisha. [3]"
-      ],
-      "construction": [
-        "An ordinary coconut shell serves as the sound box, with lizard skin stretched tight over it. One end of a bamboo stick 12 to 16 inches long is fixed to the shell with a nail, and the other end carries two pegs that can be turned. [1]",
-        "A thin piece of wood is placed on the sound box as a bridge, and two strings run over it to the pegs. Turning the pegs tightens the strings. [1]"
-      ],
-      "playing": [
-        "The fiddle is played with a bow made in the shape of an archery bow. [1]"
-      ],
-      "usage": [
-        "It is described as a musical instrument of the Savaras of Srikakulam district. [1]"
-      ]
-    },
-    "traditions": [
-      "Savara music"
-    ],
-    "facts": [
+    "images": [
       {
-        "label": "Type",
-        "value": "Bowed fiddle"
-      },
-      {
-        "label": "Strings",
-        "value": "Two"
-      },
-      {
-        "label": "Resonator",
-        "value": "Coconut shell covered with lizard skin"
-      },
-      {
-        "label": "Neck",
-        "value": "Bamboo, 12 to 16 inches"
-      },
-      {
-        "label": "Community",
-        "value": "Savara, Srikakulam district"
+        "source": "project",
+        "imageUrl": "../assets/instruments/gilla-kayalu.jpg",
+        "shows": "A hand-held rattle made of dried seed shells",
+        "note": "This rattle has a turned wooden handle and beads. The Konda Reddi rattle described on this page is a plaited bunch of seeds.",
+        "fit": "contain"
       }
-    ],
-    "sources": [
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Girijanula sangeeta vayidyalu' (గిరిజనుల సంగీత వాయిద్యాలు)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Indian Folk Musical Instruments, K. S. Kothari (1968), list of folk musical instruments",
-        "publisher": "Sangeet Natak Akademi, New Delhi (scan on Internet Archive)",
-        "url": "https://archive.org/details/dli.ministry.25964"
-      },
-      {
-        "title": "Case study: Schemes of ITDA Parlakhemundi (section on Saora culture; Odisha)",
-        "publisher": "Odisha State Open University (e-resources)",
-        "url": "http://osou.ac.in/eresources/Case-study-Schemes-of-ITDA-Parlakhemundi.pdf"
-      }
-    ],
-    "uncertain": [
-      "Everything about construction and playing comes from a single account (Rauf, quoted by Mikkilineni, 1992).",
-      "The 1968 Sangeet Natak Akademi list marks the instrument with the code for membranophone, which does not fit a two-stringed fiddle; the list itself warns that classifications may be wrong. [2]",
-      "Spellings vary: గోగోడ్ - రాజన్, Gog-od-rajan, Gogerajan. Whether the Odisha Gogerajan is exactly the same instrument was not established.",
-      "Srikakulam district has since been reorganised; the Savara hill areas the source refers to may now fall partly in Parvathipuram Manyam district. No source read confirms current use.",
-      "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
-    ]
-  },
-  {
-    "id": "gujjidi",
-    "nameEn": "Gujjidi (Gujjadi Mogga)",
-    "nameTe": "గుజ్జిడి",
-    "otherNames": [
-      {
-        "en": "Gujjadi mogga",
-        "te": "గుజ్జడి మొగ్గ"
-      }
-    ],
-    "category": "idiophone",
-    "classification": "Stamped iron rattle-staff (idiophone)",
-    "regions": [
-      "Telangana"
-    ],
-    "communities": [
-      "Gutti Koya"
-    ],
-    "summary": "A tall iron rod fitted with hollow iron \"buds\" holding pellets, which Gutti Koya women strike on the ground in time while they dance with the men's drums.",
-    "sections": {
-      "about": [
-        "The gujjidi (గుజ్జిడి), also called gujjadi mogga, is a metal rattle-staff of the Gutti Koyas, a branch of the Koya people. A 2024 article describes the Gutti Koyas as having migrated from Chhattisgarh and settled around Eturnagaram in Telangana, and names the gujjidi as one of their distinctive instruments. [2][1]"
-      ],
-      "construction": [
-        "It is an iron rod about as tall as the woman who holds it. The top of the rod is formed into a knob with three small iron spokes, on which hang cast-iron \"buds\" (mogga) with iron balls inside them; eight buds are fitted. [1]"
-      ],
-      "playing": [
-        "The women hold the rod and strike it on the ground at intervals, in rhythm, so that the buds sound. [1]"
-      ],
-      "usage": [
-        "It is used in a dance performed by men and women together. The men circle while playing the dolu koyya, a wooden drum slung from the neck, and the women keep time to it with the gujjidi. [1]"
-      ]
-    },
-    "traditions": [
-      "Gutti Koya dance"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Iron rattle-staff"
-      },
-      {
-        "label": "Materials",
-        "value": "Iron rod, cast-iron buds with iron pellets"
-      },
-      {
-        "label": "Played by",
-        "value": "Women"
-      },
-      {
-        "label": "Played with",
-        "value": "Struck on the ground"
-      },
-      {
-        "label": "Goes with",
-        "value": "Dolu koyya drum"
-      },
-      {
-        "label": "Community",
-        "value": "Gutti Koya"
-      }
-    ],
-    "sources": [
-      {
-        "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
-        "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
-        "publisher": "Deccanland magazine",
-        "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
-      }
-    ],
-    "uncertain": [
-      "The detailed description comes from one source (Kusuma Reddy, 2023); the 2024 article confirms only the name and the community. [1][2]",
-      "Spellings vary even within the sources: గుజ్జిడి, గుజ్జడి మొగ్గ, గుజ్జుడి మొగ్గ.",
-      "The instrument comes with a community that migrated from Chhattisgarh; it may be better known there. No Chhattisgarh information has been used.",
-      "Whether Gutti Koya settlements in Andhra Pradesh use it was not checked. No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
     ]
   },
   {
@@ -2939,6 +2620,14 @@
       "The 2019 Adilabad anecdote is taken from a blog reprint of a newspaper article; the original Deccan Chronicle page was not located. It also does not describe the instrument, so it is assumed to be the same one from its name.",
       "The video was verified by oEmbed and its title; only the thumbnail was viewed, not the full video."
     ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/kaddi-tantri.jpg",
+        "shows": "A kaddi tantri, with its gourd resonator and long neck",
+        "fit": "contain"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=kuzoJ_R_GzA",
@@ -3542,6 +3231,14 @@
       "A popular blog describes the Dhimsa ensemble as including 'a small clay kettledrum beaten with two cane sticks' without giving its name; it was not used here because it does not say that this is the kiridi.",
       "Dhimsa is shared with the Koraput region of Odisha. Nothing on this page is taken from Odisha descriptions.",
       "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/kiridi.jpg",
+        "shows": "The skin head of a kiridi drum",
+        "fit": "contain"
+      }
     ]
   },
   {
@@ -4308,6 +4005,15 @@
       "No source describes the mori's reed, material, size or maker, so the construction section is empty. Oboes with similar names in neighbouring Odisha were deliberately not used to fill the gap.",
       "The 1963 item is a catalogued image with a short description; the related audio was not heard. [3]",
       "Several Telugu web accounts of the Dhimsa instruments repeat Mikkilineni's wording and are not fully independent. [1][6]"
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/mori.jpg",
+        "shows": "A mohori, a double-reed pipe",
+        "drawing": true,
+        "fit": "contain"
+      }
     ]
   },
   {
@@ -4527,6 +4233,14 @@
       "The phrase about the kachodo being included in the nangara is brief and its exact meaning is unclear. [2]",
       "An earlier round of this research dropped a general entry for nagara for lack of evidence; this page is only about the Banjara drum. Use by Lambadas (Sugalis) of Andhra Pradesh was not confirmed.",
       "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/nangara.jpg",
+        "shows": "A nagara kettle drum with its two sticks",
+        "fit": "contain"
+      }
     ]
   },
   {
@@ -4959,144 +4673,6 @@
     ]
   },
   {
-    "id": "pepre",
-    "nameEn": "Pepre",
-    "nameTe": "పెప్రే",
-    "otherNames": [
-      {
-        "en": "Pepri",
-        "te": "పెప్రె"
-      },
-      {
-        "en": "Pipri",
-        "te": "పిప్రి"
-      },
-      {
-        "en": "Pipre",
-        "te": "పిప్రే"
-      },
-      {
-        "en": "Pepera",
-        "te": ""
-      },
-      {
-        "en": "Sanayi (in a Gond instrument list)",
-        "te": "సన్నాయి"
-      }
-    ],
-    "category": "wind",
-    "classification": "Reed wind instrument of the sannayi (shawm) type (aerophone)",
-    "regions": [
-      "Telangana"
-    ],
-    "communities": [
-      "Pardhan (bards of the Gonds)",
-      "Raj Gond"
-    ],
-    "summary": "A shawm of the sannayi type played by the Pardhan musicians of the Raj Gonds in Adilabad. Played in pairs with the kikri fiddle and drums, it sounds at Gond clan-god rites, in the Dandari–Gussadi festival and at the Nagoba Jatara.",
-    "sections": {
-      "about": [
-        "The pepre (also written pepri, pipri, pipre or pepera) is a wind instrument used in the ritual and festive music of the Raj Gonds of the Adilabad region of northern Telangana [3][4][5]. A Telugu account based on the book Mooladhwani describes the pepre as sannayi (shawm) instruments, two of which are played together with the kikri fiddle and a skin drum called dakki [2].",
-        "In his 1948 study of the Adilabad Gonds, Haimendorf illustrated the pepre and the bonga as 'Pardhan trumpets', noting that the two are usually played together, and he photographed Kanaka Ramu, a Pardhan of Pulera village, playing the pepre [1]."
-      ],
-      "construction": [
-        "Telugu sources place the pepre in the sannayi family [2], and the English Wikipedia describes it simply as a wind instrument that sounds like a flute or trumpet [4]. No detailed published account of its materials, making or makers was found during this research [2][4]."
-      ],
-      "playing": [
-        "The pepre is played in pairs. The Telugu account speaks of two pepre played together with the kikri and the dakki drum, and in Gond epic songs recorded by Haimendorf the phrase 'jora peprena' (a pair of pepre) is used when trumpets sound at a wedding [1][2].",
-        "Haimendorf wrote that at festivals the most prominent Pardhan usually plays the kingri fiddle while younger men blow trumpets and beat drums [1]. A 2013 list of eighteen Gond instruments from Adilabad district notes that the sanai, kikiri and kalikom are the instruments of the Pardhans [7]."
-      ],
-      "cultural": [
-        "A Gond origin myth recorded by Haimendorf explains why the Pardhans play wind instruments. When the culture hero Pahandi Kupar Lingal first organised the worship of the Gond gods, he asked the Gonds to play the fiddle, the trumpet and the drums. They refused to play fiddle and trumpet, saying that they would then be made to sit apart at feasts, so Lingal made a fiddle and a trumpet himself and the gods appointed Hirasuka as the first Pardhan to serve in the cult; then 'the Pardhan played fiddle and trumpet, and the Gonds beat the drums' [1].",
-        "Haimendorf also recorded another version, in which Hirasuka played only the fiddle and the Pardhans learnt to blow trumpets much later from musicians of the Mang caste [1].",
-        "Mikkilineni Radhakrishna Murthy wrote that instruments such as the dappu, tudumu and pipre give energy to the Gusadi dance troupe, and that the Gonds regard the musical instruments and Gusadi dance equipment as highly sacred and worship them before the dance begins [8]."
-      ],
-      "usage": [
-        "Pardhan trumpets are heard at important moments of Gond religious rites. Haimendorf described 'the wail of Pardhan trumpets' breaking the stillness at first cock-crow on the day of a clan-god (Persa Pen) feast, trumpets and drums sounding as sacrifices were made, and Pardhans blowing trumpets beside the drummers at other village rites, where their role was purely that of musicians [1].",
-        "The pepre is among the instruments of the Dandari–Gussadi festival held around Diwali. It is listed with the dappu, tudumu and kalikom in Telugu and English accounts of the festival, and Village Square names the pepera among the instruments used in Gussadi celebrations [3][4][6][8].",
-        "At the Nagoba Jatara of the Mesram clan of Gonds at Keslapur, Indervelli mandal, the Deccan Chronicle reported in 2025 that the Adivasi instruments kalikom, dhol, thudum and pepri are played differently to suit each ritual or occasion [5]."
-      ]
-    },
-    "traditions": [
-      "Persa Pen clan-god rites",
-      "Dandari–Gussadi festival",
-      "Nagoba Jatara (Keslapur)",
-      "Gond weddings (as described in Pardhan epics)"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Reed wind instrument of the sannayi (shawm) type"
-      },
-      {
-        "label": "Played by",
-        "value": "Pardhan musicians of the Gonds"
-      },
-      {
-        "label": "Played in",
-        "value": "Pairs"
-      },
-      {
-        "label": "Played with",
-        "value": "Kikri fiddle, dakki and other drums, kalikom horn"
-      },
-      {
-        "label": "Region",
-        "value": "Adilabad region, northern Telangana"
-      }
-    ],
-    "sources": [
-      {
-        "title": "The Raj Gonds of Adilabad: A Peasant Culture of the Deccan, Book I: Myth and Ritual (1948), full text",
-        "publisher": "Christoph von Fürer-Haimendorf with Elizabeth von Fürer-Haimendorf; Macmillan, London (Internet Archive)",
-        "url": "https://archive.org/details/in.ernet.dli.2015.123358"
-      },
-      {
-        "title": "కిక్రి (వాయిద్యం) [Kikri (instrument)], citing Jayadheer Tirumala Rao and Guduri Manoja, Mooladhwani (2019)",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%BF%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B0%BF_(%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%82)"
-      },
-      {
-        "title": "గుస్సాడీ నృత్యం [Gussadi dance]",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B8%E0%B1%8D%E0%B0%B8%E0%B0%BE%E0%B0%A1%E0%B1%80_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82"
-      },
-      {
-        "title": "Gussadi dance",
-        "publisher": "English Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gussadi_dance"
-      },
-      {
-        "title": "Popular Adivasi fete Nagoba Jatara turns popular among non-Adivasis",
-        "publisher": "Pillalamarri Srinivas, Deccan Chronicle, 31 January 2025",
-        "url": "https://www.deccanchronicle.com/southern-states/telangana/popular-adivasi-fete-nagoba-jatara-turns-popular-among-non-adivasis-1858015"
-      },
-      {
-        "title": "Have you heard these rural Indian musical instruments yet?",
-        "publisher": "Village Square, April 2024",
-        "url": "https://villagesquare.in/have-you-heard-these-rural-indian-musical-instruments-yet/"
-      },
-      {
-        "title": "GhotulPito: Gondi culture and dance forms among Raj Gonds",
-        "publisher": "Sphoorthi Theatre (blog), December 2013",
-        "url": "https://sphoorthi-theatre.blogspot.com/2013/12/gotulpito-gondi-culture-and-dance-forms.html"
-      },
-      {
-        "title": "తెలుగువారి జానపద కళారూపాలు: ఆదిమ వాసులకు అద్దం పట్టే గిరిజన కళారూపాలు [Telugu folk art forms: tribal art forms] (1992)",
-        "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE_%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81_%E0%B0%85%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%82_%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%87_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81"
-      }
-    ],
-    "uncertain": [
-      "Spelling varies widely: pepre, pepri, pipri, pipre, pepera; Telugu sources use పెప్రే, పెప్రె, పిప్రి and పిప్రే.",
-      "Haimendorf (1948) calls the pepre and the bonga 'trumpets', while recent Telugu sources call the pepre a sannayi (shawm). Haimendorf's English often uses 'trumpet' loosely for Pardhan wind instruments, so the difference may be one of wording, but this was not confirmed.",
-      "Whether Haimendorf's 'bonga' is the same instrument as the kalikom horn was not confirmed.",
-      "The 2013 Sphoorthi Theatre list names 'Sanayi' rather than pepre among Gond instruments; it is assumed, not confirmed, that this refers to the pepre.",
-      "The pepre is closely related to (and may simply be the Gond name for) the sannayi covered on a separate page; merge or cross-link if appropriate.",
-      "No written description of its size, materials, reed or number of finger holes was found; the English Wikipedia description ('sounds like a flute or trumpet') is uncited."
-    ]
-  },
-  {
     "id": "pillana-grovi",
     "nameEn": "Pillana Grovi",
     "nameTe": "పిల్లనగ్రోవి",
@@ -5468,20 +5044,10 @@
     ],
     "images": [
       {
-        "filePage": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_(2019).jpg",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_%282019%29.jpg/1280px-Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_%282019%29.jpg",
-        "author": "Department of Language and Culture, Government of Telangana",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "shows": "A troupe with paired Rajanna dolu drums draped in brightly patterned, tasselled cloth"
-      },
-      {
-        "filePage": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_Artists_from_Hyderabad_01.jpg",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rajanna_Dolu_Artists_from_Hyderabad_01.jpg/1280px-Rajanna_Dolu_Artists_from_Hyderabad_01.jpg",
-        "author": "Department of Language and Culture, Government of Telangana",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "shows": "Close view of players with paired drums and curved sticks"
+        "source": "project",
+        "imageUrl": "../assets/instruments/rajanna-dolu.jpg",
+        "shows": "A pair of Rajanna dolu drums with their patchwork cloth front",
+        "fit": "contain"
       }
     ]
   },
@@ -5556,6 +5122,14 @@
       "The equivalence of the two descriptions is inferred from the same community and the same construction idea; no source links them by name.",
       "The accounts differ on how it is played (plectrum or finger) and on whether the tube has a hole.",
       "Current use was not confirmed. No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/ronja-gontam.jpg",
+        "shows": "A ronja gontam, a bamboo tube zither with strings cut from its own bark",
+        "fit": "contain"
+      }
     ]
   },
   {
@@ -5691,6 +5265,14 @@
       "The 2026 IJCRT paper is in a minor journal and draws partly on a newspaper feature.",
       "The number and arrangement of the drumheads is not clearly stated in any source read.",
       "No free-licensed photograph was found."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/runja.jpg",
+        "shows": "A runja, a tall drum with a metal face fixed to its side",
+        "fit": "contain"
+      }
     ],
     "videos": [
       {
@@ -5939,164 +5521,6 @@
         "driveFile": "sannayi.jpg",
         "shows": "A sannayi (nadaswaram), the double-reed pipe",
         "source": "project"
-      }
-    ]
-  },
-  {
-    "id": "shankham",
-    "nameEn": "Shankham (Conch)",
-    "nameTe": "శంఖం",
-    "otherNames": [
-      {
-        "en": "Shankhamu",
-        "te": "శంఖము"
-      },
-      {
-        "en": "Sankhu / chank",
-        "te": "శంఖు"
-      }
-    ],
-    "category": "wind",
-    "classification": "Shell trumpet (lip-blown aerophone)",
-    "regions": [
-      "Andhra",
-      "Telangana"
-    ],
-    "communities": [
-      "Dasari (including the Sankhu Dasaris)",
-      "Ganta Jangam",
-      "Budige (Beda, Budga) Jangam",
-      "Viramushti",
-      "Golla",
-      "Tolu bommalata puppeteer families"
-    ],
-    "summary": "A sea shell blown as a trumpet. In Telugu folk life it is the sign of wandering Vaishnava and Shaiva performers, who sound it from door to door, and it leads some funeral processions.",
-    "sections": {
-      "about": [
-        "The shankham is a conch shell used as a horn. [1] The sacred chank of southern India is the shell of a marine snail, which Thurston and Rangachari identify as Turbinella rapa; in their time it was gathered by divers near the pearl banks off Tuticorin. [2]",
-        "The shell is also a major temple object. C. R. Day, writing in 1891, even described it as not in secular use as a musical instrument, sounded in temples, processions and before shrines. [12] Accounts from the Telugu country show that wandering religious performers also carry it into streets and homes. [3][5]"
-      ],
-      "construction": [
-        "The instrument is a natural shell, so it plays no tune in the ordinary sense; Day notes that the player can still shape its clear, mellow tone considerably with the lips. [12]"
-      ],
-      "playing": [
-        "The player blows the shell through the lips. [12] Ganta Jangams pair it with a bell: they sound the conch, ring a bell topped with a figure of Nandi and quote the sayings of Basaveshwara. [5]"
-      ],
-      "cultural": [
-        "The conch is one of the five insignia of a Dasari, a Vaishnava mendicant. As recorded for Anantapur district, these are the conch, blown to announce his arrival; a gong; a tall iron lamp; a brass or copper alms vessel; and a small image of Hanuman worn round the neck. [3][4] Mikkilineni notes that some of these singers are known as Sanku Dasaris. [4]",
-        "In Visakhapatnam district the whole caste called itself Sankhu (conch-blowing) Dasaris. C. Hayavadana Rao, quoted by Thurston and Rangachari, found them popular ballad singers but said that a Dasari carrying the full set of insignia was by then scarcely met with there. [3]",
-        "Households receive the Ganta Jangam, who comes ringing his bell and blowing his conch, as if he were Basaveshwara himself, and give him alms; he returns sacred ash (vibhuti). [5]"
-      ],
-      "usage": [
-        "Budige (Beda) Jangams conduct funeral rites in Dalit, tribal and other households, walking ahead of the body to the cremation ground while blowing the conch and ringing a bell. [6]",
-        "Jangam story-singers used to go from house to house by day with conch and bell, announcing the story they would perform that night. [7]",
-        "Viramushti mendicants beg to the sound of the deep jeganta gong, the conch and a tappeta drum. [8] In Golla suddulu performances, which use horns and veeranam drums, some performers also blow conches. [9]",
-        "The conch is among the instruments of Tolu bommalata, the Telugu leather shadow-puppet theatre. [10] Modali Nagabhushana Sarma notes that puppeteers sound a hollow bone (pavada) or a conch only in fight scenes, to signal the start of battle. [11]"
-      ]
-    },
-    "traditions": [
-      "Dasari singing",
-      "Ganta Jangam rounds",
-      "Jangam katha",
-      "Funeral processions",
-      "Golla suddulu",
-      "Tolu bommalata"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Shell trumpet"
-      },
-      {
-        "label": "Material",
-        "value": "Natural conch (chank) shell"
-      },
-      {
-        "label": "Often paired with",
-        "value": "Bell or gong"
-      },
-      {
-        "label": "Main uses",
-        "value": "Mendicant singers, funerals, shadow-puppet battle scenes, temple ritual"
-      }
-    ],
-    "sources": [
-      {
-        "title": "A Telugu-English Dictionary (C. P. Brown, 1903), entry 'శంఖము'",
-        "publisher": "Digital Dictionaries of South Asia, University of Chicago",
-        "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%B6%E0%B0%82%E0%B0%96%E0%B0%AE%E0%B1%81&searchhws=yes&matchtype=exact"
-      },
-      {
-        "title": "Castes and Tribes of Southern India, vol. 1 (Edgar Thurston and K. Rangachari, 1909)",
-        "publisher": "Government Press, Madras (Project Gutenberg text)",
-        "url": "https://www.gutenberg.org/ebooks/42991"
-      },
-      {
-        "title": "Castes and Tribes of Southern India, vol. 2 (Edgar Thurston and K. Rangachari, 1909)",
-        "publisher": "Government Press, Madras (Project Gutenberg text)",
-        "url": "https://www.gutenberg.org/ebooks/42992"
-      },
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Garuda stambham Dasari' (గరుడ స్తంభం దాసరి)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%B0%E0%B1%81%E0%B0%A1_%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B0%82%E0%B0%AD%E0%B0%82_%E0%B0%A6%E0%B0%BE%E0%B0%B8%E0%B0%B0%E0%B0%BF"
-      },
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Ganta jangalu' (గంట జంగాలు)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%82%E0%B0%9F_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Budige vayidyakarule Budige Jangalu' (బుడిగె వాయిద్యకారులే బుడిగె జంగాలు)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Prajala nurrutaluginchina Jangam kathalu, Burrakathalu' (ప్రజల నుర్రూతలూగించిన జంగం కథలు, బుర్ర కథలు)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9C%E0%B0%B2_%E0%B0%A8%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B1%82%E0%B0%A4%E0%B0%B2%E0%B1%82%E0%B0%97%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B0%BF%E0%B0%A8_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%82_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81,_%E0%B0%AC%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Virashaivapu Viramushti varu' (వీరశైవపు వీరముష్ఠి వారు)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%B6%E0%B1%88%E0%B0%B5%E0%B0%AA%E0%B1%81_%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%AE%E0%B1%81%E0%B0%B7%E0%B1%8D%E0%B0%A0%E0%B0%BF_%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
-      },
-      {
-        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Suddulu cheppe Golla suddulu' (సుద్దులు చెప్పే గొల్లసుద్దులు)",
-        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B8%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%97%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%B8%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Tholu Bommalata: Telugu Shadow Puppet Theatre (Serena Autiero)",
-        "publisher": "Sahapedia",
-        "url": "https://www.sahapedia.org/tholu-bommalata-telugu-shadow-puppet-theatre"
-      },
-      {
-        "title": "Folk theatre of Andhra Pradesh (PDF)",
-        "publisher": "Modali Nagabhushana Sarma (mnsarma.in)",
-        "url": "https://mnsarma.in/wp-content/uploads/2024/04/Folk-Theatre.pdf"
-      },
-      {
-        "title": "The Music and Musical Instruments of Southern India and the Deccan (C. R. Day, 1891)",
-        "publisher": "Novello, Ewer and Co. (scan on Internet Archive)",
-        "url": "https://archive.org/details/musicmusicalinst00dayc"
-      }
-    ],
-    "uncertain": [
-      "Most detailed accounts of conch-using performers are old (1909) or from a 1992 survey, and say little about current practice. [3][5]",
-      "Much of the evidence concerns Andhra districts or does not name a district; the Telangana link here is weak, resting on general statements about Telugu traditions such as shadow puppetry. [10]",
-      "Day's remark that the conch is not in secular use is a general statement about India, not about Telugu areas; the mendicant, funeral and puppet uses here are religious or ritual but outside the temple. [12]",
-      "The species name follows the 1909 source; current scientific naming differs and was not checked. [2]",
-      "No account of how mouthpieces are cut or fitted was found."
-    ],
-    "images": [
-      {
-        "filePage": "https://commons.wikimedia.org/wiki/File:Hindu_priest_blowing_conch_during_punja.jpg",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Hindu_priest_blowing_conch_during_punja.jpg",
-        "author": "Claude Renault (cropped by uploader)",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "shows": "A man blowing a conch fitted with a metal mouthpiece during a puja in Tirupati (a ritual setting, not one of the folk performers described here)"
       }
     ]
   },
@@ -6805,6 +6229,14 @@
       "Present-day use is not established. Mikkilineni's book dates from 1992 and the Palnadu recordings from 1974. [2][3]",
       "The compound name 'sruti titti' was not found in the sources consulted; they say titti, or a titti for sruti.",
       "Neither picture shows a Telugu performer or a documented Telugu titti. No suitable video was verified."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/titti.jpg",
+        "shows": "A titti, a skin-bag bagpipe with wooden pipes",
+        "fit": "contain"
+      }
     ]
   },
   {
@@ -7052,6 +6484,13 @@
       "Family count: about 70 (Mikkilineni, 1992) versus about 200 (Telugu Wikipedia; Latha 2014).",
       "Much of the Telugu Wikipedia article repeats Mikkilineni; its construction details appear to follow Chigicherla Krishna Reddy, whose book was not read.",
       "No free-licensed image or suitable video was found."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/urumu.jpg",
+        "shows": "An urumulu troupe with their drums"
+      }
     ]
   },
   {
@@ -7176,130 +6615,6 @@
       "The Katamaraju veeranams are said to resemble, but not be identical to, the pamba pair (published page).",
       "The preface text is an OCR transcription on Wikisource; the dimension sentence should be checked against the printed book. Mikkilineni's account appears to derive from it, so the two are not independent.",
       "No free-licensed image or suitable video was found."
-    ]
-  },
-  {
-    "id": "vette",
-    "nameEn": "Vette (Turbuli)",
-    "nameTe": "వెట్టె",
-    "otherNames": [
-      {
-        "en": "Turbuli / Turubuli",
-        "te": "తురుబులి"
-      },
-      {
-        "en": "Wete",
-        "te": ""
-      },
-      {
-        "en": "Vetti",
-        "te": ""
-      }
-    ],
-    "category": "drum",
-    "classification": "Small saucer-shaped single-headed drum (membranophone), played with two sticks",
-    "regions": [
-      "Telangana"
-    ],
-    "communities": [
-      "Raj Gond"
-    ],
-    "summary": "A small, shallow drum of the Raj Gonds of Adilabad, made from a clay, iron or wooden bowl covered with skin and struck with two thin bamboo sticks. One of the Dandari festival drums, it gives a sharp, clicking rhythm; according to a Gond legend and a custom recorded in the 1940s, a new vette is touched by a menstruating woman so that it sounds right.",
-    "sections": {
-      "about": [
-        "The vette (also written wete or vetti) or turbuli is a small single-headed drum with a shallow, saucer-shaped shell. It is used by the Raj Gonds of the Adilabad region of northern Telangana during the Dandari festival season before Diwali [1][2][3].",
-        "It belongs to the group of Dandari dance drums together with the parra and the gumela: Haimendorf noted that each para, and each pair of gumela, is accompanied by one or two vette drums [1]. At the start of the festival the vette is worshipped along with the gummela, parra and kodal dance sticks [4][6]."
-      ],
-      "construction": [
-        "Haimendorf described turbuli, also known as wete, as saucer-shaped single-membrane drums made of wood, burnt clay or iron, usually not more than ten inches in diameter [1]. Mikkilineni Radhakrishna Murthy's Telugu account says the Gonds of Adilabad make its plate-like shell from potter's clay, iron or wood and stretch skin over it, but gives the diameter of the skin as usually more than ten inches [2].",
-        "Although the legend speaks of wooden turbuli, Haimendorf found that Gonds in the 1940s used earthen ones, buying the clay bowl called werni from local potters, or similar iron shells made by a blacksmith [1]. When buying a wete from a potter the buyer gave a chicken, some grain and often cash, and the goat-skin membrane was attached with iron hoops and leather thongs [1]."
-      ],
-      "playing": [
-        "The vette is beaten with two slender splinters of bamboo [1]. Mikkilineni likewise says it is played with two thin sticks [2].",
-        "Its sound is sharp and quick. Haimendorf described how 'the sharp rapid clicking of the turbuli and the deep tone of a para' gave a lively rhythm for a Dandari dance of young men performed without songs, and he saw a visiting Dandari troupe arrive with earthen turbuli hung on their shoulders [1]."
-      ],
-      "cultural": [
-        "A Dandari legend recited by the Pardhan bards explains a striking custom. The Raur ancestors made para drums, and also turbuli from kursi wood, but the turbuli would not sound true. They asked the wise Pardhan Hirasuka, who said that the Gond gods were unruly and could not be controlled, and advised that the drums be touched by a menstruating woman, and that new shells be bought from the potter and covered with hide. When a menstruating woman touched them, the drums sounded well [1].",
-        "Haimendorf found the custom still followed in the 1940s: every new wete drum was touched by a menstruating woman, following the advice attributed to Hirasuka. He pointed out that this is remarkable because menstruating women were otherwise thought to defile ritual objects and were kept away from ceremonies, and suggested that the idea may be to neutralise one evil with another [1].",
-        "As with the other Dandari drums, the first playing of a new wete must be preceded by a chicken sacrifice in honour of Dundria Raur, the patron of dance and song, at which the drums are sprinkled with water, vermilion, turmeric and the sacrificial blood [1].",
-        "Today, on Bhogi, the first day of Dandari, the vette is worshipped together with the gummela, parra and kodal before the Gussadi costumes are put on, and at the end of the festival drums such as the gumela, parra and vette are put away until the next Akadi festival [4][5]."
-      ],
-      "usage": [
-        "The vette is played during the Dandari–Gussadi festival in the Gond villages of Adilabad, Kumuram Bheem Asifabad and parts of Mancherial and Nirmal districts. The Hans India lists the vetti among the Dandari instruments, alongside the dappu, ghumela, dhol, karra and tudum [3].",
-        "In Haimendorf's account the para and turbuli accompanied the dances of the Dandari troupe, while the dance of the masked Gussadi performers was accompanied instead by the large dapna drums and kettle-drums [1].",
-        "In 2021 The Hans India reported that these Dandari instruments were almost extinct from the markets [3]."
-      ]
-    },
-    "traditions": [
-      "Dandari–Gussadi festival",
-      "Para dance (Dandari)",
-      "Bhogi worship of Dandari instruments",
-      "Akadi festival"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Small saucer-shaped single-headed drum"
-      },
-      {
-        "label": "Materials",
-        "value": "Shallow bowl of fired clay (werni), iron or wood; goat-skin membrane held with iron hoops and leather thongs"
-      },
-      {
-        "label": "Size",
-        "value": "About ten inches across (Haimendorf: usually not more; Mikkilineni: usually more)"
-      },
-      {
-        "label": "Played with",
-        "value": "Two slender bamboo sticks"
-      },
-      {
-        "label": "Shell made by",
-        "value": "Local potters (clay) or blacksmiths (iron)"
-      },
-      {
-        "label": "Custom",
-        "value": "Every new drum is touched by a menstruating woman so that it sounds right"
-      }
-    ],
-    "sources": [
-      {
-        "title": "The Raj Gonds of Adilabad: A Peasant Culture of the Deccan, Book I: Myth and Ritual (1948), full text",
-        "publisher": "Christoph von Fürer-Haimendorf with Elizabeth von Fürer-Haimendorf; Macmillan, London (Internet Archive)",
-        "url": "https://archive.org/details/in.ernet.dli.2015.123358"
-      },
-      {
-        "title": "తెలుగువారి జానపద కళారూపాలు: గిరిజనుల సంగీత వాయిద్యాలు [Telugu folk art forms: musical instruments of the tribes] (1992)",
-        "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Adilabad: Gonds get ready for Dandari-Gussadi fete",
-        "publisher": "Akula Srinivas Prasad, The Hans India, 19 October 2021",
-        "url": "https://www.thehansindia.com/telangana/adilabad-gonds-get-ready-for-dandari-gussadi-fete-711606"
-      },
-      {
-        "title": "గుస్సాడీ నృత్యం [Gussadi dance]",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B8%E0%B1%8D%E0%B0%B8%E0%B0%BE%E0%B0%A1%E0%B1%80_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82"
-      },
-      {
-        "title": "దండారి పండుగ [Dandari festival]",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B0%82%E0%B0%A1%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97"
-      },
-      {
-        "title": "Gussadi dance",
-        "publisher": "English Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gussadi_dance"
-      }
-    ],
-    "uncertain": [
-      "Names: vette (Telugu Wikipedia, Mikkilineni), wete and turbuli (Haimendorf), vetti (The Hans India), turubuli (తురుబులి, Mikkilineni). All appear to refer to the same drum; Haimendorf explicitly says turbuli are also known as wete.",
-      "Diameter: Haimendorf says usually not more than ten inches, Mikkilineni says usually more than ten inches.",
-      "In the English translation of the Dandari legend in Haimendorf's book, the Gondi word turburi is rendered 'kettle-drums', although elsewhere he treats turbuli and the iron kettle-drum as different drums.",
-      "The menstruation custom and the purchase details come from fieldwork in the 1940s; no recent source confirming whether the custom continues was found.",
-      "'Karra' in The Hans India list is probably the dance sticks rather than a drum; not confirmed."
     ]
   }
 ]

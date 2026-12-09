@@ -54,7 +54,14 @@
       "value": "Konda Reddi"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/ronja-gontam.jpg",
+      "shows": "A ronja gontam, a bamboo tube zither with strings cut from its own bark",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

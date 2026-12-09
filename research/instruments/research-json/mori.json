@@ -62,7 +62,15 @@
       "value": "Dhimsa dance"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/mori.jpg",
+      "shows": "A mohori, a double-reed pipe",
+      "drawing": true,
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

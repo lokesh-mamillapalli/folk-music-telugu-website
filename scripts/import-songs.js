@@ -6,6 +6,11 @@
  *   node scripts/import-songs.js andhra-songs --apply    # create/update the songs in the database
  *   node scripts/import-songs.js telangana-songs --apply # region is taken from the folder name,
  *                                                        # or pass --region=Andhra|Telangana
+ *   node scripts/import-songs.js women-songs --apply     # the Women's Songs collection
+ *
+ * The women-songs folder differs in a few ways: each row of songs.csv has its own region, there is no
+ * audio of our own (so no drive-files.csv), content/NNN.json lists the links and an optional
+ * lyricsNote, and a song may have an empty lyrics file if we only have links for it.
  *
  * Folder layout:
  *   songs.csv                      no,titleTe,titleEn,category,artist,album,year,sourceUrl,...
@@ -27,6 +32,10 @@ const mongoose = require("mongoose");
 const { Song, Category, slugify, normalizeAudioUrl } = require("../models");
 
 const REGIONS = ["Andhra", "Telangana"];
+const WOMEN = "women";
+
+// Which list a song belongs to: the Women's Songs collection, or else its region.
+const listOf = (song) => (song.section === WOMEN ? WOMEN : song.region);
 
 function sourceLabel(url) {
   const host = (() => {
@@ -95,6 +104,7 @@ function readLines(file) {
 }
 
 function buildSongs(folder, driveIds, region) {
+  const isWomen = region === WOMEN;
   const skip = readSkipList(path.join(folder, "skip.txt"));
   const rows = parseCsv(fs.readFileSync(path.join(folder, "songs.csv"), "utf8")).filter((row) => !skip.has(row.no));
   const problems = [];
@@ -136,6 +146,12 @@ function buildSongs(folder, driveIds, region) {
       // The song page shows the layers as separate blocks when counts differ, so this is not fatal.
       warnings.push(`${where}: transliteration has ${translit.length} lines, lyrics ${lyrics.length}`);
     }
+    if (isWomen && !REGIONS.includes(row.region)) {
+      problems.push(`${where}: songs.csv column region must be ${REGIONS.join(" or ")}`);
+    }
+    if (isWomen && !lyrics.length && !(content.links || []).length) {
+      problems.push(`${where}: has neither lyrics nor a link`);
+    }
     if (translation.length !== lyrics.length) {
       problems.push(`${where}: translation has ${translation.length} lines, lyrics ${lyrics.length}`);
     }
@@ -169,7 +185,7 @@ function buildSongs(folder, driveIds, region) {
     }
     slugs.set(slug, no);
 
-    const links = [];
+    const links = isWomen ? (content.links || []).filter((link) => /^https?:\/\//i.test(link.url)) : [];
     if (/^https?:\/\//i.test(row.sourceUrl || "")) {
       const albumLabel = row.album ? ` — ${row.album}` : ""; // years are not shown on the site
       links.push({ label: `${sourceLabel(row.sourceUrl)}${albumLabel}`, url: row.sourceUrl });
@@ -181,7 +197,9 @@ function buildSongs(folder, driveIds, region) {
         slug,
         titleTe,
         titleEn: row.titleEn,
-        region,
+        region: isWomen ? row.region : region,
+        section: isWomen ? WOMEN : "",
+        lyricsNote: String(content.lyricsNote || "").trim(),
         category: row.category,
         artist: row.artist || "",
         album: row.album || "",
@@ -236,10 +254,11 @@ async function main() {
   const driveFile = driveArg ? path.resolve(driveArg.slice(8)) : path.join(folder, "drive-files.csv");
 
   const regionArg = args.find((arg) => arg.startsWith("--region="));
+  const name = path.basename(folder).toLowerCase();
   const region = regionArg
     ? regionArg.slice(9)
-    : REGIONS.find((r) => path.basename(folder).toLowerCase().includes(r.toLowerCase())) || "";
-  if (!REGIONS.includes(region)) {
+    : name.startsWith(WOMEN) ? WOMEN : REGIONS.find((r) => name.includes(r.toLowerCase())) || "";
+  if (!REGIONS.includes(region) && region !== WOMEN) {
     console.error(`Could not tell the region from the folder name. Pass --region=${REGIONS.join("|")}`);
     process.exit(1);
   }
@@ -256,7 +275,7 @@ async function main() {
   console.log(`songs.csv rows: ${rows.length}, ready: ${songs.length}`);
   console.log(driveIds ? `Drive ids: ${driveIds.size} files listed in ${path.basename(driveFile)}` : `Drive ids: ${driveFile} not found`);
 
-  if (!driveIds) {
+  if (!driveIds && region !== WOMEN) {
     problems.push("drive-files.csv is missing, so songs would have no audio");
   }
   if (warnings.length) {
@@ -274,21 +293,21 @@ async function main() {
   }
   await mongoose.connect(process.env.MONGODB_URI, { serverSelectionTimeoutMS: 20000 });
 
-  // Keep the two regions' copies of the same recording apart: if the slug is taken by a song in the
-  // other region, this region's copy uses "<slug>-<region>" instead.
+  // Keep two lists' copies of the same song apart: if the slug is taken by a song in another list,
+  // this list's copy uses "<slug>-<list>" instead.
   const suffix = `-${region.toLowerCase()}`;
   const candidates = songs.flatMap((s) => [s.doc.slug, s.doc.slug + suffix]);
-  const found = new Map((await Song.find({ slug: { $in: candidates } }, { slug: 1, region: 1 })).map((s) => [s.slug, s.region]));
+  const found = new Map((await Song.find({ slug: { $in: candidates } }, { slug: 1, region: 1, section: 1 })).map((s) => [s.slug, listOf(s)]));
   const renamed = [];
   songs.forEach((s) => {
-    const baseRegion = found.get(s.doc.slug);
-    if (baseRegion && baseRegion !== region) {
+    const baseList = found.get(s.doc.slug);
+    if (baseList && baseList !== region) {
       s.doc.slug += suffix;
       renamed.push(s.doc.slug);
     }
   });
   if (renamed.length) {
-    console.log(`\n${renamed.length} song(s) also exist in the other region; this region's copy uses its own slug: ${renamed.join(", ")}`);
+    console.log(`\n${renamed.length} song(s) also exist in another list; this copy uses its own slug: ${renamed.join(", ")}`);
   }
   const existing = new Set(Array.from(found.entries()).filter(([, r]) => r === region).map(([slug]) => slug));
   const toUpdate = songs.filter((s) => existing.has(s.doc.slug));

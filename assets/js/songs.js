@@ -16,9 +16,15 @@
   // Region pages (songs/andhra.html, songs/telangana.html) set data-region on <main>;
   // songs/index.html has none and lists every song.
   const fixedRegion = songsGrid.closest("[data-region]")?.dataset.region || "";
+  // songs/women.html sets data-section instead: it lists the Women's Songs collection.
+  const fixedSection = songsGrid.closest("[data-section]")?.dataset.section || "";
+
+  // The Women's Songs collection has its own page, so the regional pages leave it out.
+  const inThisList = (song) =>
+    fixedSection ? song.section === fixedSection : !fixedRegion || song.section !== "women";
 
   // Old links like songs/index.html?region=Andhra now belong on the region page.
-  if (!fixedRegion && findRegion(query.region)) {
+  if (!fixedRegion && !fixedSection && findRegion(query.region)) {
     const params = new URLSearchParams(window.location.search);
     params.delete("region");
     const suffix = params.toString() ? `?${params.toString()}` : "";
@@ -64,13 +70,14 @@
 
     showSkeletons();
 
-    const songs = await getSongs({
+    const songs = (await getSongs({
       search: search || "",
       region: fixedRegion,
+      section: fixedSection,
       category: category === "All" ? "" : category,
       artist: artist === "All" ? "" : artist,
       sort
-    });
+    })).filter(inThisList);
 
     // Ignore responses that arrive after a newer search has started.
     if (requestId !== latestRequest) {
@@ -78,10 +85,10 @@
     }
 
     if (!songs.length) {
-      const label = escapeHtml(findRegion(fixedRegion)?.label || fixedRegion);
+      const label = fixedSection ? "Women’s" : escapeHtml(findRegion(fixedRegion)?.label || fixedRegion);
       songsGrid.innerHTML = regionHasSongs
         ? '<article class="card empty-state"><h3>No songs match</h3><p>Try a different search, or set Category and Artist back to “All”.</p></article>'
-        : `<article class="card empty-state"><h3>${label} songs are coming soon</h3><p>Songs from ${label} are being added to the archive. Please check back soon.</p></article>`;
+        : `<article class="card empty-state"><h3>${label} songs are coming soon</h3><p>These songs are being added to the archive. Please check back soon.</p></article>`;
     } else {
       songsGrid.innerHTML = songs.map((song, i) => cardHTML(song, "../", i)).join("");
     }
@@ -91,13 +98,14 @@
   async function bootstrap() {
     showSkeletons();
 
-    const [songs, categories] = await Promise.all([
-      getSongs({ sort: "latest", region: fixedRegion }),
-      fixedRegion ? Promise.resolve(null) : getCategories()
+    const [allSongs, categories] = await Promise.all([
+      getSongs({ sort: "latest", region: fixedRegion, section: fixedSection }),
+      fixedRegion || fixedSection ? Promise.resolve(null) : getCategories()
     ]);
+    const songs = allSongs.filter(inThisList);
     regionHasSongs = songs.length > 0;
 
-    // On a region page, only offer categories and artists that have songs in that region.
+    // On a region or collection page, only offer categories and artists that have songs there.
     setSelectOptions(categoryEl, categories || songs.map((song) => song.category));
     setSelectOptions(artistEl, songs.flatMap((song) => splitArtists(song.artist)));
 

@@ -74,7 +74,14 @@
       "value": "Durishetti Ramaiah (Sangeet Natak Akademi Award 2024)"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/kaddi-tantri.jpg",
+      "shows": "A kaddi tantri, with its gourd resonator and long neck",
+      "fit": "contain"
+    }
+  ],
   "videos": [
     {
       "url": "https://www.youtube.com/watch?v=kuzoJ_R_GzA",

@@ -75,7 +75,14 @@
       "value": "Pamba or veeranam drums, cymbals"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/titti.jpg",
+      "shows": "A titti, a skin-bag bagpipe with wooden pipes",
+      "fit": "contain"
+    }
+  ],
   "videos": [],
   "audio": [],
   "sources": [

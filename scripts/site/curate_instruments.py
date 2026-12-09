@@ -18,7 +18,11 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 RESEARCH = os.path.join(ROOT, "research", "instruments", "research-json")
 OUT = os.path.join(HERE, "instruments.json")
 # Research files kept for reference but not published (e.g. duplicates of another page).
-EXCLUDE = {"kingri"}  # same instrument as kikri.json, which has more sources
+EXCLUDE = {
+    "kingri",  # same instrument as kikri.json, which has more sources
+    # Removed from the site at the project's request, December 2026
+    "balla-chekka", "banjara-rabab", "gogod-rajan", "gujjidi", "pepre", "shankham", "vette",
+}
 TELUGU = re.compile(r"[ఀ-౿]")
 CATEGORIES = {"drum", "wind", "string", "idiophone"}
 REGIONS = {"Andhra", "Telangana"}
@@ -29,6 +33,7 @@ KEEP = ["id", "nameEn", "nameTe", "otherNames", "category", "classification", "r
 FREE_LICENSE = re.compile(r"^(cc0|cc-by(-sa)?-[0-9.]+|public-domain|pd-|gfdl)", re.I)
 YOUTUBE_HOST = re.compile(r"(youtube\.com/watch\?v=|youtu\.be/)")
 DRIVE_HOST = re.compile(r"(drive\.google\.com|lh3\.googleusercontent\.com)")
+LOCAL_PHOTOS = "../assets/instruments/"  # as written in the pages, which sit in instruments/
 
 
 def check_media(inst):
@@ -38,14 +43,18 @@ def check_media(inst):
     for image in inst.get("images") or []:
         own = image.get("source") == "project"
         if own:
-            # A photo the project supplied itself, served from its Google Drive folder (same
-            # arrangement as the song audio). No Commons file page or licence tag to check; it just
-            # has to say what it shows, and must not claim a licence nobody has verified.
+            # A photo the project supplied itself, either in assets/instruments/ or in its Google
+            # Drive folder. No Commons file page or licence tag to check; it just has to say what it
+            # shows, and must not claim a licence nobody has verified.
             for key in ["imageUrl", "shows"]:
                 if not image.get(key):
                     errs.append(f"images: missing {key} ({image.get('imageUrl')})")
-            if image.get("imageUrl") and not DRIVE_HOST.search(image["imageUrl"]):
-                errs.append(f"images: project imageUrl is not a Google Drive link: {image['imageUrl']!r}")
+            url = image.get("imageUrl") or ""
+            if url.startswith(LOCAL_PHOTOS):
+                if not os.path.isfile(os.path.join(ROOT, url[3:])):
+                    errs.append(f"images: file not found: {url!r}")
+            elif url and not DRIVE_HOST.search(url):
+                errs.append(f"images: project imageUrl is neither in assets/instruments/ nor on Google Drive: {url!r}")
             if image.get("license"):
                 errs.append("images: a project photo should not carry a licence tag unless its source is known")
             continue

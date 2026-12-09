@@ -84,7 +84,13 @@
       "value": "Burrakatha, Harikatha, Kolatam, Chirutala Ramayanam and many other forms"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/gajjelu.jpg",
+      "shows": "Gajjelu: rows of small brass bells stitched to red ankle pads"
+    }
+  ],
   "videos": [],
   "audio": [],
   "uncertain": [

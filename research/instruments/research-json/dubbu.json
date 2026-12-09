@@ -56,20 +56,10 @@
   ],
   "images": [
     {
-      "filePage": "https://commons.wikimedia.org/wiki/File:Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_(17_September_2022).jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_%2817_September_2022%29.jpg/1280px-Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_%2817_September_2022%29.jpg",
-      "author": "Department of Language and Culture, Government of Telangana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "shows": "Dubbula Koluvu artists with their small drums in a procession in Hyderabad"
-    },
-    {
-      "filePage": "https://commons.wikimedia.org/wiki/File:Dubbula_Koluvu_performance_in_Janapada_Jathara_(2019)_10.jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Dubbula_Koluvu_performance_in_Janapada_Jathara_%282019%29_10.jpg/1280px-Dubbula_Koluvu_performance_in_Janapada_Jathara_%282019%29_10.jpg",
-      "author": "Department of Language and Culture, Government of Telangana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "shows": "Dubbula Koluvu performers on stage with dubbu drums; some also hold curved animal horns"
+      "source": "project",
+      "imageUrl": "../assets/instruments/dubbu.jpg",
+      "shows": "A dubbu hung with small bells, in a player's hands",
+      "fit": "contain"
     }
   ],
   "videos": [],

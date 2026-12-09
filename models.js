@@ -10,7 +10,12 @@ const songSchema = new mongoose.Schema(
     artist: { type: String, default: "" },
     album: { type: String, default: "" },
     year: { type: String, default: "" },
-    lyrics: { type: String, required: true },
+    // "women" for songs in the Women's Songs collection; empty for the regional collections.
+    section: { type: String, default: "" },
+    // Empty when we only have a link to the lyrics or a recording of the song.
+    lyrics: { type: String, default: "" },
+    // A short note shown with the lyrics: where the text comes from, or why it is incomplete.
+    lyricsNote: { type: String, default: "" },
     // Line-aligned with `lyrics`: line N of each field belongs to lyric line N.
     lyricsTransliteration: { type: String, default: "" },
     lyricsTranslation: { type: String, default: "" },

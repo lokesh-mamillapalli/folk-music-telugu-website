@@ -37,10 +37,12 @@ function mapSong(songDoc) {
     titleEn: songDoc.titleEn,
     region: songDoc.region,
     category: songDoc.category,
+    section: songDoc.section || "",
     artist: songDoc.artist,
     album: songDoc.album || "",
     year: songDoc.year || "",
-    lyrics: songDoc.lyrics,
+    lyrics: songDoc.lyrics || "",
+    lyricsNote: songDoc.lyricsNote || "",
     lyricsTransliteration: songDoc.lyricsTransliteration || "",
     lyricsTranslation: songDoc.lyricsTranslation || "",
     summaryEn: songDoc.summaryEn || "",
@@ -196,11 +198,18 @@ app.get("/api/songs", async (req, res) => {
   const region = String(req.query.region || "").trim();
   const category = String(req.query.category || "").trim();
   const artist = String(req.query.artist || "").trim();
+  const section = String(req.query.section || "").trim();
   const sort = String(req.query.sort || "latest").trim();
 
   const filter = {};
   if (region && region !== "All") {
     filter.region = region;
+  }
+  if (section) {
+    filter.section = section;
+  } else if (filter.region) {
+    // The regional lists leave out the Women's Songs collection, which has its own page.
+    filter.section = { $ne: "women" };
   }
   if (category && category !== "All") {
     filter.category = category;
@@ -440,7 +449,8 @@ app.put("/api/songs/:id", requireAdmin, async (req, res) => {
   const lyrics = String(req.body.lyrics || song.lyrics).trim();
   let audioUrl = normalizeAudioUrl(req.body.audioUrl || song.audioVersions[0]?.url || "");
 
-  if (!audioUrl) {
+  // Women's songs link to where recordings are published, so they have no audio file of their own.
+  if (!audioUrl && song.section !== "women") {
     res.status(400).json({ error: "Provide a playable audio URL (Google Drive link is allowed)" });
     return;
   }
@@ -452,6 +462,10 @@ app.put("/api/songs/:id", requireAdmin, async (req, res) => {
   song.region = region;
   song.category = category;
   song.artist = artist;
+  // A note saying the lyrics are missing no longer applies once they are added.
+  if (!song.lyrics && lyrics) {
+    song.lyricsNote = "";
+  }
   song.lyrics = lyrics;
   Object.assign(song, readOptionalText(req.body, song));
   song.audioVersions = audioUrl ? [{ label: "Primary Audio", url: audioUrl }] : [];

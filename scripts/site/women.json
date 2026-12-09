@@ -42,6 +42,7 @@
   "categories": [
     {
       "id": "occupational",
+      "shared": "Work & Farming",
       "en": "Work songs",
       "te": "శ్రామిక గేయాలు",
       "roman": "Sramika Geyalu",
@@ -83,6 +84,7 @@
     },
     {
       "id": "celebration",
+      "shared": "Festival & Swing Songs",
       "en": "Festival songs",
       "te": "పండుగ పాటలు",
       "roman": "Panduga Paatalu",
@@ -124,6 +126,7 @@
     },
     {
       "id": "ritual",
+      "shared": "Wedding & Ceremony",
       "en": "Wedding and ritual songs",
       "te": "పెళ్లి, ఆచార పాటలు",
       "roman": "Pelli Paatalu",
@@ -165,6 +168,7 @@
     },
     {
       "id": "challenge",
+      "shared": "Family & Women's Life",
       "en": "Songs of complaint and resistance",
       "te": "సవాలు, ప్రతిఘటన పాటలు",
       "roman": "Savaalu Paatalu",
@@ -197,6 +201,7 @@
     },
     {
       "id": "life-stage",
+      "shared": "Family & Women's Life",
       "en": "Songs of a woman’s life",
       "te": "జీవిత దశల పాటలు",
       "roman": "Jeevitha Dashala Paatalu",
@@ -211,6 +216,7 @@
     },
     {
       "id": "daily-life",
+      "shared": "Village & Daily Life",
       "en": "Songs of daily life",
       "te": "దైనందిన జీవన పాటలు",
       "roman": "Roju Vaari Paatalu",
@@ -250,6 +256,7 @@
     },
     {
       "id": "lullabies",
+      "shared": "Lullabies & Children's Songs",
       "en": "Lullabies",
       "te": "లాలి / జోల పాటలు",
       "roman": "Laali / Jola Paatalu",
@@ -281,6 +288,7 @@
     },
     {
       "id": "protest",
+      "shared": "Protest & Social Issues",
       "en": "Revolutionary and protest songs",
       "te": "విప్లవ / ఉద్యమ పాటలు",
       "roman": "Viplava / Udyama Paatalu",
@@ -316,6 +324,7 @@
     },
     {
       "id": "goddess",
+      "shared": "Devotional & Mythology",
       "en": "Village goddess songs",
       "te": "గ్రామదేవత పాటలు",
       "roman": "Grama Devata Paatalu",
@@ -356,6 +365,7 @@
     },
     {
       "id": "love",
+      "shared": "Love & Romance",
       "en": "Love songs",
       "te": "ప్రేమ పాటలు",
       "roman": "Prema Paatalu",
@@ -396,6 +406,7 @@
     },
     {
       "id": "children",
+      "shared": "Lullabies & Children's Songs",
       "en": "Children’s play songs",
       "te": "పిల్లల ఆట పాటలు",
       "roman": "Pillala Ata Paatalu",
@@ -443,6 +454,7 @@
     },
     {
       "id": "humour",
+      "shared": "Comedy & Satire",
       "en": "Humorous and satirical songs",
       "te": "హాస్య పాటలు",
       "roman": "Hasya Paatalu",
@@ -466,6 +478,7 @@
     },
     {
       "id": "swing",
+      "shared": "Festival & Swing Songs",
       "en": "Swing songs",
       "te": "ఉయ్యాల పాటలు",
       "roman": "Uyyala Paatalu",
@@ -498,6 +511,7 @@
     },
     {
       "id": "myth",
+      "shared": "Devotional & Mythology",
       "en": "Mythological story songs",
       "te": "పౌరాణిక కథా గేయాలు",
       "roman": "Pouranika Kathalu",

@@ -17,7 +17,7 @@ const { Song, Category, slugify } = require("../models");
 // Shared category: the Andhra, Telangana and women's-song labels it takes in.
 const MERGED = {
   "Love & Romance": ["Love Songs", "Love songs", "Romance", "Heartbreak", "Tribal Romance"],
-  "Family & Women's Life": ["Family", "Domestic", "Domestic Tragedy", "Songs of a woman’s life"],
+  "Family & Women's Life": ["Family", "Domestic", "Domestic Tragedy", "Songs of a woman’s life", "Songs of complaint and resistance"],
   "Wedding & Ceremony": ["Marriage Songs", "Wedding and ritual songs"],
   "Lullabies & Children's Songs": ["Lullabies", "Children’s play songs"],
   "Devotional & Mythology": ["Devotional & Ritual Songs", "Devotional", "Village goddess songs", "Mythological story songs"],
@@ -28,7 +28,7 @@ const MERGED = {
   "Protest & Social Issues": [
     "Protest", "Movement", "Revolutionary", "Labor Rights", "Tribal Protest", "Tribal Rights",
     "Social songs", "Social Justice", "Social Tragedy", "Migration",
-    "Songs of complaint and resistance", "Revolutionary and protest songs"
+    "Revolutionary and protest songs"
   ],
   "Village & Daily Life": ["Nature", "Nostalgia", "Tribute", "Songs of daily life"]
 };

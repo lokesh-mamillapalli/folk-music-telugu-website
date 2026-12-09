@@ -4,6 +4,9 @@ The page follows the study "Women's Voices in Telugu Folk Music" (Y. Suneetha Re
 Prof. T. K. Saroja). Songs already in the archive are linked by key ("A007", "T013"), using the same
 slugs as the rest of the site (see language.load_songs).
 
+Each kind of song names its "shared" category, one of the categories the archive's songs are filed
+under (scripts/merge-categories.js). The page shows the kinds grouped under those names.
+
 Text fields in women.json may contain:
   {{cite:key}}   a numbered citation pointing to the source list at the foot of the page
   {{song:T018}}  a link to a song in the archive
@@ -12,9 +15,11 @@ Text fields in women.json may contain:
 Also writes assets/data/women-songs.json, which song pages read to show which kind of women's song
 they are.
 """
+import itertools
 import json
 import re
 from pathlib import Path
+from urllib.parse import quote
 
 from language import REGION_LABEL, esc, load_songs
 
@@ -60,10 +65,21 @@ class WomenRenderer:
         return re.sub(r"\{\{([^}]+)\}\}", repl, text or "")
 
     # ------------------------------------------------------------ sections
+    def groups(self):
+        """(shared category, [(number, kind)]) in page order. A group sits where its first kind did."""
+        grouped = {}
+        for cat in self.data["categories"]:
+            grouped.setdefault(cat["shared"], []).append(cat)
+        number = itertools.count(1)
+        return [(name, [(next(number), cat) for cat in cats]) for name, cats in grouped.items()]
+
     def toc(self):
-        links = ['<a href="#cat-{}"><span class="w-toc__num">{:02d}</span>{}</a>'.format(c["id"], i, esc(c["en"]))
-                 for i, c in enumerate(self.data["categories"], start=1)]
-        return "\n            ".join(links)
+        groups = []
+        for name, kinds in self.groups():
+            links = "".join('<a href="#cat-{}"><span class="w-toc__num">{:02d}</span>{}</a>'.format(c["id"], n, esc(c["en"]))
+                            for n, c in kinds)
+            groups.append('<div class="w-toc__group"><span class="w-toc__label">{}</span>{}</div>'.format(esc(name), links))
+        return "\n            ".join(groups)
 
     def example(self, ex):
         region = ex.get("region", "")
@@ -125,7 +141,15 @@ class WomenRenderer:
                               lead=self.rich(cat["lead"]), points=points, examples=examples, related=related)
 
     def categories(self):
-        return "".join(self.category(n, c) for n, c in enumerate(self.data["categories"], start=1))
+        return "".join("""
+        <div class="w-group">
+          <div class="w-group__head">
+            <p class="w-group__name">{name}</p>
+            <a class="text-link" href="{prefix}songs/index.html?category={query}">Browse these songs →</a>
+          </div>{kinds}
+        </div>""".format(name=esc(name), prefix=self.prefix, query=quote(name, safe=""),
+                          kinds="".join(self.category(n, c) for n, c in kinds))
+            for name, kinds in self.groups())
 
     def music(self):
         return "".join("""

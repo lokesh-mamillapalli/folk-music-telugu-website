@@ -1,0 +1,180 @@
+{
+  "id": "gajjelu",
+  "nameEn": "Gajjelu",
+  "nameTe": "గజ్జెలు",
+  "otherNames": [
+    {
+      "en": "Gajje (singular)",
+      "te": "గజ్జె"
+    },
+    {
+      "en": "Gajjiya",
+      "te": "గజ్జియ"
+    },
+    {
+      "en": "Muyyanga (Samanta tribal name)",
+      "te": "ముయ్యంగ"
+    }
+  ],
+  "category": "idiophone",
+  "classification": "Rattle idiophone: small bells worn on the body, mainly the ankles, and sounded by the wearer's movements",
+  "regions": [
+    "Andhra",
+    "Telangana"
+  ],
+  "communities": [
+    "Jangam storytellers (including Budige Jangams)",
+    "Haridasus",
+    "Harikatha performers",
+    "Chindu Bhagavatam performers",
+    "Pichhukuntla storytellers",
+    "Samanta tribal dancers"
+  ],
+  "summary": "Gajjelu are the small ankle bells that Telugu storytellers and dancers tie on before performing. Every step or stamp sounds them, so the performer adds a rhythm with the feet while singing.",
+  "sections": {
+    "about": [
+      "A gajje is a little bell. C. P. Brown's Telugu-English dictionary (1903) defines it as a little bell such as dancers wear, a tinkling ornament or rattle [1]. Performers tie them on the feet or legs [4][6].",
+      "Gajjelu are not the same thing as andelu. Brown defines ande as a silver foot ornament filled with small pebbles so that it sounds, worn by women on the ankles [2]. In storytelling, andelu are the rings a narrator sounds with the fingers: Prof. S. Gangappa describes the main Burrakatha narrator clinking andelu on the fingers of the left hand while wearing gajjelu on the legs [3]. An old verse he quotes names gajjelu, muvvalu and andelu together as jingling on the feet, so the words do overlap in places [3]."
+    ],
+    "construction": [],
+    "playing": [
+      "Worn on the legs, gajjelu are sounded by the dancer's or singer's footwork. In Burrakatha the narrator, with gajjelu on his legs, hops and leaps to suit the mood of the story [3]. The Sankranti Haridasu sings from house to house, strumming a tambura on his shoulder and keeping time with chirutalu in one hand, while dancing with gajjelu on his feet [7].",
+      "They are part of a storyteller's basic kit. Mikkilineni Radhakrishna Murthy lists, for a Jangam Katha troupe, one tambura, three andelu, gajjelu for both legs, two gummeta drums for the accompanists, and gowns and headcloths [4]. A Budige Jangam narrator ties gajjelu and muvvalu on his legs before shouldering the tambura [5]."
+    ],
+    "cultural": [
+      "Tying the gajje can mark the start of a performer's training. Among the Kotakonda Bhagavatulu, a family tradition of Bhagavatam performers, Mikkilineni reports, as hearsay, that each boy had his nose pierced at the age of five at the temple of Kaulutla Chenna Kesava, and had the gajje tied before the god as his first lessons began [14]. Brown also records the expression 'to tie the gajje' for appointing a woman as a dancer [1]."
+    ],
+    "usage": [
+      "In narrative and devotional performance, gajjelu appear in Harikatha, where the performer holds chirutalu and wears gajjelu [6], in Jangam Katha and Burrakatha [3][4], and among Pichhukuntla storytellers [16]. In Chindu Bhagavatam they are counted among the main instruments, along with the mridangam, cymbals and a harmonium drone [10]. In the Budiki katha of Srikakulam district, a form of Jamukula Katha, two jamuku drums and the gajjelu on the performers' legs are the only instruments [11].",
+      "Dancers wear them in Kolatam, where all the players tie gajjelu to their legs [8], in the Chirutala Ramayanam of Telangana, especially Karimnagar district [9], and in the Tappeta Gullu dance [12]. Among the Samanta tribal people of the Visakhapatnam and Srikakulam hill forests, all dancers of the peacock dance wear ankle bells, which they call muyyanga [13].",
+      "Bells of this name are also tied on animals: performing Gangireddu bulls are dressed with gajjelu on their legs, and the bull dances to the music with them on [15]."
+    ]
+  },
+  "traditions": [
+    "Burrakatha",
+    "Jangam Katha",
+    "Harikatha",
+    "Haridasu",
+    "Kolatam",
+    "Chirutala Ramayanam",
+    "Chindu Bhagavatam",
+    "Tappeta Gullu",
+    "Budiki (Jamukula) Katha",
+    "Pichhukuntla storytelling"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Small bells worn on the body"
+    },
+    {
+      "label": "Worn on",
+      "value": "Ankles and legs"
+    },
+    {
+      "label": "Sounded by",
+      "value": "Footwork: stepping, stamping and leaping"
+    },
+    {
+      "label": "Not the same as",
+      "value": "Andelu, the rings sounded with the fingers"
+    },
+    {
+      "label": "Heard in",
+      "value": "Burrakatha, Harikatha, Kolatam, Chirutala Ramayanam and many other forms"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "uncertain": [
+    "No Telugu source read describes the material, number or stringing of performers' gajjelu, or who makes them.",
+    "Usage overlaps between gajjelu, muvvalu and andelu; the Virataparvam verse quoted by Gangappa places andelu on the feet too. The distinction drawn here is between the hand-sounded andelu already on the site and the leg-worn bells.",
+    "Muvvalu may be a synonym or a different kind of small bell; sources list them side by side without distinguishing them.",
+    "Gusadi dancers are described by Mikkilineni as wearing small gajjelu at the waist and wrists; not included in the page text.",
+    "The Kotakonda custom is reported as hearsay ('it is said') in the source, and the Kotakonda tradition has Kuchipudi-style links, so it is not purely a folk example.",
+    "No free photo clearly showing Telugu performers' gajjelu was found on Wikimedia Commons ('File:Sankela (gajjelu).jpg' shows a different, museum-display anklet)."
+  ],
+  "sources": [
+    {
+      "title": "A Telugu-English Dictionary (1903), entry 'గజ్జె' (gajje), p. 350",
+      "publisher": "Charles Philip Brown; Digital Dictionaries of South Asia, University of Chicago",
+      "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%97%E0%B0%9C%E0%B1%8D%E0%B0%9C%E0%B1%86&searchhws=yes"
+    },
+    {
+      "title": "A Telugu-English Dictionary (1903), entry 'అందె' (ande), p. 15",
+      "publisher": "Charles Philip Brown; Digital Dictionaries of South Asia, University of Chicago",
+      "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%85%E0%B0%82%E0%B0%A6%E0%B1%86&searchhws=yes"
+    },
+    {
+      "title": "బుర్రకథ - సామాజిక ప్రయోజనం (Burrakatha: its social purpose), essay by Prof. S. Gangappa, TANA Chaitanya Sravanti 2006",
+      "publisher": "AndhraBharati",
+      "url": "https://andhrabharati.com/vachana/vyAsamulu/tAnA06_cs_02.html"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ప్రజల నుర్రూతలూగించిన జంగం కథలు, బుర్ర కథలు' (Jangam Kathas and Burrakathas)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9C%E0%B0%B2_%E0%B0%A8%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B1%82%E0%B0%A4%E0%B0%B2%E0%B1%82%E0%B0%97%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B0%BF%E0%B0%A8_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%82_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81%2C_%E0%B0%AC%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'బుడిగె వాయిద్యకారులే బుడిగె జంగాలు' (Budige Jangams)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ఏకపాత్రాభినయ గానం - హరికథా గానం' (Harikatha)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%8F%E0%B0%95%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%A8%E0%B0%AF_%E0%B0%97%E0%B0%BE%E0%B0%A8%E0%B0%82_-_%E0%B0%B9%E0%B0%B0%E0%B0%BF%E0%B0%95%E0%B0%A5%E0%B0%BE_%E0%B0%97%E0%B0%BE%E0%B0%A8%E0%B0%82"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'హరిదాసుల సంక్రాంతి విన్యాసాలు' (the Sankranti Haridasus)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B9%E0%B0%B0%E0%B0%BF%E0%B0%A6%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%82%E0%B0%A4%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%A8%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B8%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'కోకొల్లలుగా కోలాట నృత్యాలు' (Kolatam dances)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%95%E0%B1%8B%E0%B0%95%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B0%BE_%E0%B0%95%E0%B1%8B%E0%B0%B2%E0%B0%BE%E0%B0%9F_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'సిరిసిరి మువ్వల చిరుతల రామాయణం' (Chirutala Ramayanam)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B8%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%B8%E0%B0%BF%E0%B0%B0%E0%B0%BF_%E0%B0%AE%E0%B1%81%E0%B0%B5%E0%B1%8D%E0%B0%B5%E0%B0%B2_%E0%B0%9A%E0%B0%BF%E0%B0%B0%E0%B1%81%E0%B0%A4%E0%B0%B2_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%82"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'చిందులు తొక్కే చిందు భాగవతం' (Chindu Bhagavatam)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%9A%E0%B0%BF%E0%B0%82%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%A4%E0%B1%8A%E0%B0%95%E0%B1%8D%E0%B0%95%E0%B1%87_%E0%B0%9A%E0%B0%BF%E0%B0%82%E0%B0%A6%E0%B1%81_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%B5%E0%B0%A4%E0%B0%82"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'జనం మెచ్చిన జముకుల కథలు' (Jamukula Katha)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%9C%E0%B0%A8%E0%B0%82_%E0%B0%AE%E0%B1%86%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B0%BF%E0%B0%A8_%E0%B0%9C%E0%B0%AE%E0%B1%81%E0%B0%95%E0%B1%81%E0%B0%B2_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'తాదాత్మ్యం చెందించే తప్పెటగుళ్ళు' (Tappeta Gullu)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%A4%E0%B0%BE%E0%B0%A6%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B1%8D%E0%B0%AF%E0%B0%82_%E0%B0%9A%E0%B1%86%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B1%87_%E0%B0%A4%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%86%E0%B0%9F%E0%B0%97%E0%B1%81%E0%B0%B3%E0%B1%8D%E0%B0%B3%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ఆదిమ వాసులకు అద్దం పట్టే గిరిజన కళారూపాలు' (tribal art forms)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE_%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81_%E0%B0%85%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%82_%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%87_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'కూచిపూడి వారసులే కోటకొండ భాగవతులు' (the Kotakonda Bhagavatulu)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%95%E0%B1%82%E0%B0%9A%E0%B0%BF%E0%B0%AA%E0%B1%82%E0%B0%A1%E0%B0%BF_%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%B8%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%95%E0%B1%8B%E0%B0%9F%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%B5%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ముద్దుల యెద్దుల గంగిరెద్దాటలు' (Gangireddu bull performances)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2_%E0%B0%AF%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2_%E0%B0%97%E0%B0%82%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%BE%E0%B0%9F%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ఇంటింటా గోత్రాలు చెప్పే పిచ్చుకుంటులవారు' (the Pichhukuntla genealogists)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%87%E0%B0%82%E0%B0%9F%E0%B0%BF%E0%B0%82%E0%B0%9F%E0%B0%BE_%E0%B0%97%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%AA%E0%B0%BF%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B1%81%E0%B0%95%E0%B1%81%E0%B0%82%E0%B0%9F%E0%B1%81%E0%B0%B2%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    }
+  ]
+}

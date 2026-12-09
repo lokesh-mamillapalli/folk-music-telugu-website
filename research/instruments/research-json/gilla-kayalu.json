@@ -1,0 +1,110 @@
+{
+  "id": "gilla-kayalu",
+  "nameEn": "Gilla Kayalu (seed-pod dance rattle)",
+  "nameTe": "గిల్ల కాయలు",
+  "otherNames": [
+    {
+      "en": "Gilla / jillagada gajjelu",
+      "te": "గిల్ల/ జిల్లగడగజ్జెలు"
+    },
+    {
+      "en": "Gila bada or gila kai guti (Furer-Haimendorf's spelling)",
+      "te": ""
+    },
+    {
+      "en": "Damara guttulu",
+      "te": "దామర గుత్తులు"
+    }
+  ],
+  "category": "idiophone",
+  "classification": "Hand-held cluster rattle of seed shells (idiophone)",
+  "regions": [
+    "Telangana",
+    "Andhra"
+  ],
+  "communities": [
+    "Konda Reddi"
+  ],
+  "summary": "A bunch of dried, split gilla seeds strung on forest fibre, which Konda Reddi dancers hold and shake to mark the rhythm.",
+  "sections": {
+    "about": [
+      "Gilla kayalu (గిల్ల కాయలు) is a natural rattle of the Konda Reddis made from the seeds of the gilla creeper (Christoph von Furer-Haimendorf calls them sword-bean seeds). Strung in a bunch, the dried shells knock together and give a soft jingling sound. [1][2][3]",
+      "A 2023 Telangana government publication presents it as one of the instruments that tribal people made from sounding fruits, seeds and bamboo before metal was known, and says the Konda Reddis use it a great deal. [1]"
+    ],
+    "construction": [
+      "The seeds are collected from the creeper, which grows near water and climbs on trees. Each is broken into two halves and the kernel removed. A hole is made in each half, and the pieces are tied with a cord twisted from forest fibre and plaited into a tassel-like bunch. [1]",
+      "Christoph von Furer-Haimendorf, writing in the 1940s, recorded that an average rattle used about 50 halved sword-bean seeds strung on jungle-fibre twine. [2]"
+    ],
+    "playing": [
+      "The rattle is held in the hand and shaken to bring out the rhythm. In the 1940s it was used by women at dances: Haimendorf watched them dance in small chains, holding hands with the bunches of rattles clasped between their palms, and shaking them downwards as they stepped. [2]"
+    ],
+    "cultural": [],
+    "usage": [
+      "Haimendorf described the rattles' dull jingling as enlivening the women's dance and setting off the loud beating of the men's drums. [2]",
+      "Mikkilineni's account of the Konda Reddi dance before the mango harvest says that three or four women join arms and dance holding bunches of dry, rattling fruits, which he does not name, to the sound of drums. [4]",
+      "Kusuma Reddy says the instrument is played at festivals and during ritual offerings to deities. [1]"
+    ]
+  },
+  "traditions": [
+    "Konda Reddi mango festival dance",
+    "Konda Reddi festivals and kolupulu"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Seed-shell cluster rattle"
+    },
+    {
+      "label": "Materials",
+      "value": "Halved gilla (sword-bean) seeds, forest fibre"
+    },
+    {
+      "label": "Size",
+      "value": "About 50 seeds in a rattle (1940s)"
+    },
+    {
+      "label": "Played with",
+      "value": "Held and shaken in the hand"
+    },
+    {
+      "label": "Community",
+      "value": "Konda Reddi"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "The Reddis of the Bison Hills: A Study in Acculturation, Christoph von Furer-Haimendorf (1945)",
+      "publisher": "Macmillan, London (scan on Internet Archive)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.77283"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Adima vasulaku addam patte girijana kalarupalu' (ఆదిమ వాసులకు అద్దం పట్టే గిరిజన కళారూపాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE_%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81_%E0%B0%85%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%82_%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%87_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Indian Folk Musical Instruments, K. S. Kothari (1968), list of folk musical instruments",
+      "publisher": "Sangeet Natak Akademi, New Delhi (scan on Internet Archive)",
+      "url": "https://archive.org/details/dli.ministry.25964"
+    }
+  ],
+  "uncertain": [
+    "Names differ by source: గిల్ల కాయలు, గిల్ల/జిల్లగడగజ్జెలు, దామర గుత్తులు, 'gila bada' and 'gila kai guti'. A 1968 Sangeet Natak Akademi list has a 'Gilabada' under Andhra, probably the same, without any description. [5]",
+    "Mikkilineni does not name the dry fruits his dancers hold, and his account closely resembles Haimendorf's, so it may not be an independent observation.",
+    "Haimendorf says women use the rattle; the 2023 account does not specify who plays it.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "marfa",
+  "nameEn": "Marfa",
+  "nameTe": "మార్ఫా",
+  "otherNames": [
+    {
+      "en": "Arabi Marfa",
+      "te": "అరబ్బీ మార్ఫా"
+    },
+    {
+      "en": "Hadhrami Marfa",
+      "te": "హద్రామి మార్ఫా"
+    }
+  ],
+  "category": "drum",
+  "classification": "Membranophone: small hand-held drum struck with a stick",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Hyderabadi Siddis",
+    "Hyderabadi Hadhramis"
+  ],
+  "summary": "A small hand-held drum, and the band music of Hyderabad that is named after it. The tradition is of Afro-Arab origin and is played at weddings, processions and rallies.",
+  "sections": {
+    "about": [
+      "The marfa is a drum that has given its name to the marfa bands of Hyderabad. The tradition is Afro-Arab, associated with the city's Siddi (African-descended) and Hadhrami (Yemeni-descended) communities, and has been part of its festive life since the time of the Nizams [1][6]. Marfa is a Yemeni Arabic word for a kettledrum [6].",
+      "Accounts say that the Siddis, who came from East Africa in the 18th century and served the Nizams as cavalry guards, brought the music to the city, where the Nizams patronised it at official celebrations [4][6]."
+    ],
+    "construction": [
+      "Marfa drums are small circular drums, smaller than the daff played with them [2]. They are described as hemispherical [5][7]. The skins take in moisture in the rainy season and are usually heated before a performance to sound louder [2]."
+    ],
+    "playing": [
+      "The drum is held in the palm of one hand and the skin is struck with a stick held in the other [2]. The music is fast, and a band combines the marfa with the daff, dhol, sticks, steel pots and wooden strips called thapi [6]. Steel pots have replaced the earthen ghada pots used earlier [2]."
+    ],
+    "cultural": [
+      "Performances include dancing, typically with daggers, swords or canes, which probably derives from a Yemeni dance [6]. Bands add popular film songs and Banjara songs to the repertoire, along with some Arabic and Yemeni songs [4]."
+    ],
+    "usage": [
+      "Marfa bands play at weddings, political events and religious ceremonies of all communities [2][3], and are much booked for Ganesh processions [1]. A band traditionally has 8, 12, 16 or 22 members [4]; one troupe from Shah Ali Banda reports around fifty artists [1]. A.C. Guards and Barkas are localities associated with the Siddi and Hadhrami performers [2][3].",
+      "Troupes from Hyderabad also travel to perform in the Middle East [7]. Separately, Mikkilineni lists \"tasha-marfa\" among the instruments heard with the Veeranatyam dance of Veerabhadra devotees, without describing them [8]."
+    ]
+  },
+  "traditions": [
+    "Arabi (Hadhrami) Marfa bands of Hyderabad",
+    "Wedding baraat and procession music"
+  ],
+  "facts": [
+    {
+      "label": "City",
+      "value": "Hyderabad"
+    },
+    {
+      "label": "Held",
+      "value": "In one palm, struck with a stick"
+    },
+    {
+      "label": "Origin",
+      "value": "Afro-Arab (Siddi and Hadhrami communities)"
+    },
+    {
+      "label": "Band size",
+      "value": "Traditionally 8 to 22"
+    }
+  ],
+  "images": [
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Marfa_Artists_Performance_in_Independence_Day_Celebrations_at_Golconda_Fort_(15.08.2018)_02.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Marfa_Artists_Performance_in_Independence_Day_Celebrations_at_Golconda_Fort_%2815.08.2018%29_02.jpg/1280px-Marfa_Artists_Performance_in_Independence_Day_Celebrations_at_Golconda_Fort_%2815.08.2018%29_02.jpg",
+      "author": "Department of Language and Culture, Government of Telangana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "shows": "A marfa band at Golconda Fort with small hand-held marfa drums, larger barrel drums and steel pots"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=IKKTyxO2GEU",
+      "title": "Marfa band in Hyderabadi Shaadi | wedding baraat in Hyderabad | Barkas marfa | Hyderabad Fusion",
+      "channel": "Hyderabad Fusion",
+      "what": "Marfa band at a Hyderabad wedding procession (title verified; not watched)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ri6r6WFx9h8",
+      "title": "Hyderabadi Marfa Band | Marfa band without Piano | Original Marfa Band Baja | Butto - Bhutto Bandi",
+      "channel": "Hyderabad Mode",
+      "what": "Hyderabadi marfa band performance (title verified; not watched)"
+    }
+  ],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Asif Yar Khan, \"Hyderabad's Marfa bands see bookings soar ahead of Ganesh immersion\" (11 September 2026)",
+      "publisher": "Telangana Today",
+      "url": "https://telanganatoday.com/hyderabads-marfa-bands-see-bookings-soar-ahead-of-ganesh-immersion"
+    },
+    {
+      "title": "Absent histories: a case of Hyderabadi Siddis and Hadramis",
+      "publisher": "Zariya",
+      "url": "https://zariya.online/absent-histories-a-case-of-hyderabadi-siddis-and-hadramis1/"
+    },
+    {
+      "title": "J. S. Ifthekhar, \"Marfa drumbeats raise the tempo at poll rallies\" (30 November 2018)",
+      "publisher": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/301118/marfa-drumbeats-raise-the-tempo-at-poll-rallies.html"
+    },
+    {
+      "title": "హైద‌రాబాద్‌లో ఎన్ని బ్యాండ్‌లు ఉన్నా అర‌బ్బీ మార్ఫా బ్యాండ్‌కే ఎందుకంత క్రేజ్‌? (6 February 2022)",
+      "publisher": "Namasthe Telangana",
+      "url": "https://www.ntnews.com/sunday/do-you-know-speciality-of-marfa-band-438093"
+    },
+    {
+      "title": "Marfa (instrument)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Marfa_(instrument)"
+    },
+    {
+      "title": "Marfa (music)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Marfa_(music)"
+    },
+    {
+      "title": "Asif Yar Khan, \"'Arabi Marfa' beats making melody internationally\" (5 December 2021)",
+      "publisher": "Telangana Today",
+      "url": "https://telanganatoday.com/arabi-marfa-beats-making-melody-internationally"
+    },
+    {
+      "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"వీరనాట్యమే వీరుల కొలుపు\"",
+      "publisher": "Telugu University; text on Telugu Wikisource",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%A8%E0%B0%BE%E0%B0%9F%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B1%87_%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B1%81%E0%B0%B2_%E0%B0%95%E0%B1%8A%E0%B0%B2%E0%B1%81%E0%B0%AA%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "Editorial decision needed: this is a Hyderabadi Muslim (Siddi and Hadhrami) tradition of Deccani/Arabic background, not a Telugu-language folk tradition. It is included because it is long established in Telangana.",
+    "Whether the \"marfa\" in the older Telugu expression \"tasha-marfa\" is the same drum as the Hyderabadi marfa is not established.",
+    "Wikipedia describes the marfa as a single hemispherical drum; the exact shell material is not stated in the sources read.",
+    "The Telugu spelling appears as మార్ఫా and మర్ఫా."
+  ]
+}

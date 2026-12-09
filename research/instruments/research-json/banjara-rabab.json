@@ -1,0 +1,93 @@
+{
+  "id": "banjara-rabab",
+  "nameEn": "Rabab (Banjara Bhat rabab)",
+  "nameTe": "రబాబ్",
+  "otherNames": [],
+  "category": "string",
+  "classification": "String instrument with a skin-covered resonator (chordophone)",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Banjara (Lambada) Bhats"
+  ],
+  "summary": "The string instrument of the Bhats, the bards and genealogists of the Lambada (Banjara) people, who play it while singing the history of families and ancestors.",
+  "sections": {
+    "about": [
+      "The rabab (రబాబ్) is the instrument of the Bhats, a bardic group among the Banjaras (Lambadas). Bhats narrate the genealogies and historical stories of the community in alternating speech and song. [3][2]"
+    ],
+    "construction": [
+      "K. Kusuma Reddy describes it as broad at the head and narrow at the other end. Treated goat or sheep skin is fixed over the resonator, and four pegs at the end are used to tune it, tightening or slackening the strings. [1]",
+      "The strings are traditionally of cleaned and dried goat or sheep gut rather than iron. A 2024 article says some players now use plastic strings instead. [1][3]"
+    ],
+    "playing": [
+      "According to Kusuma Reddy the strings are played with a small bow-shaped stick called sabas, made from the wood of the jilledu (giant milkweed) plant. [1]",
+      "A study of Lambada Bhat narratives notes that the Bhats generally play the rabab while narrating, but sometimes leave it silent so that listeners follow the words correctly. [2]"
+    ],
+    "cultural": [
+      "Banjaras treat the rabab (and the sarangi of the Dhadi musicians) as especially sacred, as forms of the goddess Saraswati. Players have the names of their ancestors and of donors written on copper plates and fixed to the instruments. Oral stories are told about how the Banjaras came by them. [3]"
+    ],
+    "usage": [
+      "The Bhats use it to sing the community's stories. Their performances carry the memory of clan names and genealogies, in the Lambada language. [3][2]",
+      "Kusuma Reddy reports it being played in Nalgonda, Warangal, Khammam and Nizamabad districts of Telangana. [1]",
+      "A 2024 article counts the rabab among the instruments that are close to disappearing. [3]"
+    ]
+  },
+  "traditions": [
+    "Lambada Bhat genealogy narration",
+    "Banjara katha-ganam (story singing)"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "String instrument with skin-covered resonator"
+    },
+    {
+      "label": "Strings",
+      "value": "Goat or sheep gut; sometimes plastic now"
+    },
+    {
+      "label": "Pegs",
+      "value": "Four"
+    },
+    {
+      "label": "Played with",
+      "value": "Small bow-like stick ('sabas')"
+    },
+    {
+      "label": "Players",
+      "value": "Banjara Bhats"
+    },
+    {
+      "label": "Districts named",
+      "value": "Nalgonda, Warangal, Khammam, Nizamabad"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "A Foucauldian Genealogy of Singing Resistance in India, V. Rajunayak, Research Journal of English vol. 4 issue 2 (2019)",
+      "publisher": "Research Journal of English (RJOE)",
+      "url": "https://www.rjoe.org.in/Files/vol4issue2/new/RJOE-Dr%20Rajunayk%20250-265).pdf"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    }
+  ],
+  "uncertain": [
+    "The size printed in the 2023 book ('four inches long and ten inches wide') is implausible, probably a misprint, and has been left out. [1]",
+    "The rabab is usually a plucked instrument elsewhere; the 2023 book's description of a bow-shaped 'sabas' was not confirmed by a second source, and it may be a bow or a curved plectrum.",
+    "The number of strings is not clearly stated (four pegs, with one string to each).",
+    "Rababs of Kashmir, Afghanistan and elsewhere are different regional instruments; nothing about their construction has been used here.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

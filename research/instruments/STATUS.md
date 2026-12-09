@@ -1,4 +1,32 @@
-# Instruments research: status (paused 17 September 2026)
+# Instruments research: status
+
+## December 2026 round (51 instruments on the site)
+
+26 instruments were added to the earlier 25. Where this section differs from the notes below (written at the
+17 September pause), this section is current: the "Not finished" and "Leads" lists are largely resolved.
+
+- **Added.** Drums: aujam, budabukka, damarukam, dubbu, kiridi, mooga-dolu, nangara, rajanna-dolu, runja, urumu,
+  veeranam. Wind: kommu, mori, mukhaveena, pungi, shankham, titti. Strings: banjara-rabab, gogod-rajan,
+  kaddi-tantri, ronja-gontam. Bells and clappers: balla-chekka, gajjelu, gilla-kayalu, gujjidi, jeganta.
+- **How they were checked.** `evidence/<id>.evidence.json` (kept on the machine where the research was done, not
+  committed, because it quotes news articles and websites) holds a verbatim quote for each claim, as the researcher
+  recorded it. The quotes were machine-checked against the sources, then a second reader compared each page with
+  them and the wording was corrected. The evidence files were not rewritten after those corrections. Not
+  re-checked independently: the Calisphere record on mori (the site refuses automated requests). Videos were
+  judged from title and thumbnail, not watched. Human review is still pending.
+- **Thin pages, review first.** gogod-rajan, rajanna-dolu, gujjidi (detail from one account each); mukhaveena,
+  mori (little folk evidence); ronja-gontam (its Telugu name on the page is a description, and two accounts are
+  matched by inference).
+- **Held back** (`held-back/`, not published). marfa: well sourced, but a Hyderabadi Siddi and Hadhrami tradition,
+  so the team should decide whether it belongs. daggudu: a single short account.
+- **Rejected for lack of evidence.** ektara, kunda/ghatam, tasha, dolki, tamte, davande, kanjira, the Araku "tabor".
+- **To merge into existing pages.** Raj Gond tapna/dapna and Chenchu dapardi (dappu page); Doli Koya drum (dolu);
+  "sharada" as a name for the tambura. The dolu page's statement that veerangam is an instrument needs rechecking.
+- **New leads.** Savara panar, dagula barai, Chenchu flute and gourd pipe, Konda Reddi jew's harp (tonda ramma),
+  Banjara Dhadi sarangi, Koya kanchu melam, Pardhan and Andh instruments, tundi, bamsari. New sources worth using:
+  K. Kusuma Reddy, *తెలంగాణ గిరిజనుల సంస్కృతి* (2023, Telugu Wikisource); *Mula Dhwani* (2019, not yet read).
+
+## State at the 17 September 2026 pause
 
 Research was paused at the user's request. Everything gathered so far is saved in this folder.
 

@@ -1,0 +1,111 @@
+{
+  "id": "mori",
+  "nameEn": "Mori",
+  "nameTe": "మోరి",
+  "otherNames": [
+    {
+      "en": "Mori (long vowel spelling)",
+      "te": "మోరీ"
+    },
+    {
+      "en": "Mohori (spelling in a 1963 Araku field record)",
+      "te": ""
+    }
+  ],
+  "category": "wind",
+  "classification": "Wind instrument (aerophone); a similarly named 'mohori' recorded at Araku is likened to the shehnai",
+  "regions": [
+    "Andhra"
+  ],
+  "communities": [
+    "Hill communities of the Araku valley",
+    "Valmiki (also recorded as Dombo or Paidi)"
+  ],
+  "summary": "A wind instrument of the hill communities of the Araku valley, played with drums and paired horns for the Dhimsa dance.",
+  "sections": {
+    "about": [
+      "The mori is a wind instrument of the tribal music of the Araku valley and the surrounding agency areas of Andhra Pradesh along the Odisha border. [4][1][5]",
+      "A 1963 field record from Araku in the collection of the ethnomusicologist Nazir Jairazbhoy shows Korra Lakshmu, a wandering musician of the Valmiki, Dombo or Paidi people, with a 'mohori', which the archive describes as similar to a shehnai. [3]"
+    ],
+    "construction": [],
+    "playing": [
+      "The 1963 record notes that Korra Lakshmu demonstrated continuous breathing on the instrument, that is, keeping the sound going without a break for breath. [3]",
+      "The mori carries a tune that other instruments follow: Mikkilineni's chapter on tribal instruments says the kiridi, a clay drum, is played with two small sticks to follow the mori's melody. [2] The instruments for Dhimsa are played by men. [4]"
+    ],
+    "cultural": [],
+    "usage": [
+      "The mori is part of the music of the Dhimsa dance, together with drums such as the tudumu, kiridi and dappu, while paired horns (jodu kommu) are blown to rouse the dancers. [1][6][5]",
+      "Dhimsa is danced at the Chaitra festival (Chaitra Parvam), at weddings and on festival days. [1] It is danced mainly by Porja women, with Bagata, Valmiki, Khond, Gadaba, Konda Dora, Mukha Dora, Kotia and other communities also taking part. [7]",
+      "In a 2024 report Dhimsa performers said they were not recognised as artists, although the dance, with the mori among its instruments, continues to be performed. [5]"
+    ]
+  },
+  "traditions": [
+    "Dhimsa dance",
+    "Chaitra Parvam",
+    "Tribal weddings and festivals"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Wind instrument"
+    },
+    {
+      "label": "Region",
+      "value": "Araku valley, Andhra Pradesh"
+    },
+    {
+      "label": "Played with",
+      "value": "Tudumu, kiridi, dappu and paired horns"
+    },
+    {
+      "label": "Main use",
+      "value": "Dhimsa dance"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Arakuloyalo adimavasula nrityalu' (అరకులోయలో, ఆదిమవాసుల నృత్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%85%E0%B0%B0%E0%B0%95%E0%B1%81%E0%B0%B2%E0%B1%8B%E0%B0%AF%E0%B0%B2%E0%B1%8B,_%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Girijanula sangita vayidyalu' (గిరిజనుల సంగీత వాయిద్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Korra Lakshmu, music of the Valmiki, Dombo, or Paidi people, Araku (India), 1963 (N. A. Jairazbhoy)",
+      "publisher": "UCLA Ethnomusicology Archive, via Calisphere",
+      "url": "https://calisphere.org/item/ark:/21198/z1vq923g/"
+    },
+    {
+      "title": "Cultural Tourism",
+      "publisher": "Alluri Sitharama Raju District, Government of Andhra Pradesh",
+      "url": "https://allurisitharamaraju.ap.gov.in/cultural-tourism/"
+    },
+    {
+      "title": "Dhimsa dancers seek recognition as artists (2 December 2024)",
+      "publisher": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/dhimsa-dancers-seek-recognition-as-artists-1843171"
+    },
+    {
+      "title": "గిరిజన నృత్యాలు (tribal dances)",
+      "publisher": "Centre of Excellence for Studies in Classical Telugu (CIIL)",
+      "url": "https://cesct.ciil.org/folkloreT4.html"
+    },
+    {
+      "title": "ధింసా నృత్యం: కాళ్ల చప్పుళ్లలో దాగిన గిరిజన సంస్కృతి (1 August 2026)",
+      "publisher": "The Federal Andhra Pradesh",
+      "url": "https://andhrapradesh.thefederal.com/news/dhimsa-dance-tribal-culture-hidden-in-the-sound-of-footsteps-252163"
+    }
+  ],
+  "uncertain": [
+    "Treating the Telugu 'mori' of the dance accounts and the 'mohori' of the 1963 record as the same instrument is an inference from the name, place and instrument type; no source consulted states it. [1][3]",
+    "No source describes the mori's reed, material, size or maker, so the construction section is empty. Oboes with similar names in neighbouring Odisha were deliberately not used to fill the gap.",
+    "The 1963 item is a catalogued image with a short description; the related audio was not heard. [3]",
+    "Several Telugu web accounts of the Dhimsa instruments repeat Mikkilineni's wording and are not fully independent. [1][6]"
+  ]
+}

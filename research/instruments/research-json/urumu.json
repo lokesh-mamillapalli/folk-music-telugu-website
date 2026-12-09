@@ -1,0 +1,100 @@
+{
+  "id": "urumu",
+  "nameEn": "Urumu",
+  "nameTe": "ఉరుము",
+  "otherNames": [
+    {
+      "en": "Urumulu (plural)",
+      "te": "ఉరుములు"
+    },
+    {
+      "en": "Veeranam (local name)",
+      "te": "వీరణం"
+    }
+  ],
+  "category": "drum",
+  "classification": "Membranophone: double-headed drum, rubbed on one head and beaten on the other",
+  "regions": [
+    "Andhra"
+  ],
+  "communities": [
+    "Urumulavaru / Urumulollu (mainly of the Mala community)"
+  ],
+  "summary": "The thunder drum of the Urumulu performers of Anantapur district. One head is rubbed with a stick to make a rolling roar and the other is beaten, accompanying their ritual dance and songs.",
+  "sections": {
+    "about": [
+      "The urumu is the drum of the performers called Urumulavaru or Urumulollu in Anantapur district. Urumu is the Telugu word for thunder, and the drum's sound is compared to it [1][4]. The players belong mostly to the Mala community [1][2], a Scheduled Caste [3].",
+      "Mikkilineni calls it an ancient skin instrument and writes that the Urumulu held land grants in Vijayanagara times [1]. The drum is also called veeranam, although Telugu Wikipedia notes that it differs from the instrument of that name in Chittoor district [2]."
+    ],
+    "construction": [
+      "Descriptions of the body differ. Two accounts describe a hollow cylinder (one likens its shape to a maddela) made of brass or a bronze or bell-metal alloy, with goat skin on both ends fixed on rings and tightened with ropes [2][3]. Mikkilineni instead says urumus are made from the wood of a tree he calls pallaveru and covered with skin [1]. Telugu Wikipedia gives a length of about two and a half feet [2].",
+      "Origin stories are also told of it. In one, the goddess Akkamma had neem wood hollowed out and closed at both ends with goat skin [2]; in another, Shiva gave the performers the urumu to play while narrating Akkamma's story [4]."
+    ],
+    "playing": [
+      "The drum hangs from the left shoulder across the player's front and is tied at the right side of the waist [3]. The left head is rubbed with a thin stick and the right head is beaten with a thick one [3]. The rubbing stick is called jigupu pulla and the beating stick kottudu pulla; rubbing gives a \"boor boor\" and striking a \"dabu dabu\" sound [2].",
+      "Mikkilineni mentions kadara sticks for playing and cane sticks for rubbing the skin, and says that when the urumus are played together without pause they sound like rain clouds moving with thunder [1]."
+    ],
+    "cultural": [
+      "The Urumulu dance in circles, wearing large turbans, necklaces of coin-like pieces and long robes [1][3]. Their songs honour Srisaila Mallanna [1], Kadiri Narasimha, the ten avatars and the goddess Akkamma [3], and they often tell the story of Ganga [1]. In the kunkalata, people holding bunches of peacock feathers go into possession as the urumus thunder to a waking song [1].",
+      "The performers narrate the myth of the Akkammavarlu, local goddesses, and the sound of the urumu is used to pacify them [4]. The players are regarded as embodiments of Akkamma, and by custom do not use date-palm brooms, sit under a date palm or wear footwear [2]. Another account says they abstain from alcohol and meat [3]."
+    ],
+    "usage": [
+      "The urumu dance is found only in Anantapur district [3]. Estimates of the number of families differ: about seventy [1] or about two hundred [2][4]. Mikkilineni describes them performing in temple precincts and struggling to live from the hereditary occupation [1]."
+    ]
+  },
+  "traditions": [
+    "Urumula nrityam (thunder dance)",
+    "Akkamma worship and myth narration",
+    "Kunkalata (possession dance)"
+  ],
+  "facts": [
+    {
+      "label": "District",
+      "value": "Anantapur"
+    },
+    {
+      "label": "Heads",
+      "value": "Two, goat skin (as described)"
+    },
+    {
+      "label": "Technique",
+      "value": "One head rubbed, the other beaten"
+    },
+    {
+      "label": "Played by",
+      "value": "Urumulavaru (mainly Mala)"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"ఉరుమును మించిన ఉరుముల నృత్యం\"",
+      "publisher": "Telugu University; text on Telugu Wikisource",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%89%E0%B0%B0%E0%B1%81%E0%B0%AE%E0%B1%81%E0%B0%A8%E0%B1%81_%E0%B0%AE%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B0%BF%E0%B0%A8_%E0%B0%89%E0%B0%B0%E0%B1%81%E0%B0%AE%E0%B1%81%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82"
+    },
+    {
+      "title": "ఉరుము నృత్యము",
+      "publisher": "Telugu Wikipedia",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%89%E0%B0%B0%E0%B1%81%E0%B0%AE%E0%B1%81_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B1%81"
+    },
+    {
+      "title": "Urumulu (Thunder Dance)",
+      "publisher": "webindia123",
+      "url": "https://www.webindia123.com/andhra/ART/urumulu.htm"
+    },
+    {
+      "title": "Latha K. Reddy, \"Myth Ritual of Akkammadeities by Urumulavaru\", The Criterion 5(2), April 2014",
+      "publisher": "The Criterion",
+      "url": "https://www.the-criterion.com/V5/n2/Latha.pdf"
+    }
+  ],
+  "uncertain": [
+    "Body material: brass or bronze/bell metal (Telugu Wikipedia, webindia123) versus wood (Mikkilineni). Both are reported; the page does not decide.",
+    "Telugu Wikipedia gives a \"radius\" of one and a half feet, which with a 2.5 foot length is implausible (perhaps diameter is meant); not stated on the page.",
+    "Family count: about 70 (Mikkilineni, 1992) versus about 200 (Telugu Wikipedia; Latha 2014).",
+    "Much of the Telugu Wikipedia article repeats Mikkilineni; its construction details appear to follow Chigicherla Krishna Reddy, whose book was not read.",
+    "No free-licensed image or suitable video was found."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "daggudu",
+  "nameEn": "Daggudu",
+  "nameTe": "డగ్గుడు",
+  "otherNames": [],
+  "category": "drum",
+  "classification": "Drum shaped like a maddela (membranophone)",
+  "regions": [
+    "Andhra"
+  ],
+  "communities": [
+    "Savara"
+  ],
+  "summary": "A drum of the Savara people of Srikakulam district, shaped like a maddela, that is played in mourning when a member of the community dies and during ancestral rites.",
+  "sections": {
+    "about": [
+      "The daggudu (డగ్గుడు) is a drum used by the Savara community. Its shape is like that of a maddela, according to M. A. Rauf's account of tribal instruments as reproduced by Mikkilineni Radhakrishna Murthy. [1]"
+    ],
+    "construction": [],
+    "playing": [],
+    "cultural": [
+      "The daggudu belongs to occasions of death and remembrance. The Savaras of Srikakulam district play it during mourning when someone of their community dies. [1]",
+      "It is also used at the time of \"Agugama\" (ఆగుగామా), when rites are performed for the ancestors. [1]"
+    ],
+    "usage": [
+      "The account places its use among the Savaras of Srikakulam district, who Mikkilineni elsewhere describes as living in the hill areas of that district. [1][2]"
+    ]
+  },
+  "traditions": [
+    "Savara mourning rites",
+    "Savara ancestral rites (Agugama)"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Drum, maddela-like shape"
+    },
+    {
+      "label": "Community",
+      "value": "Savara"
+    },
+    {
+      "label": "Occasions",
+      "value": "Mourning and ancestral rites"
+    },
+    {
+      "label": "Region",
+      "value": "Srikakulam district, Andhra Pradesh"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Girijanula sangeeta vayidyalu' (గిరిజనుల సంగీత వాయిద్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Adima vasulaku addam patte girijana kalarupalu' (ఆదిమ వాసులకు అద్దం పట్టే గిరిజన కళారూపాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE_%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81_%E0%B0%85%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%82_%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%87_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "This page rests on a single short account (Rauf, quoted by Mikkilineni, 1992). Materials, size, number of heads and playing technique are not recorded.",
+    "An Odisha tribal development document on the Saoras names a drum 'Dagadan' and calls it a kettle drum. The names are similar, but a kettle drum is not maddela-shaped and the link was not established.",
+    "The rite name ఆగుగామా could not be checked in any other source.",
+    "Srikakulam district has since been reorganised, and current use was not confirmed. No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

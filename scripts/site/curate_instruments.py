@@ -26,7 +26,7 @@ SECTIONS = ["about", "construction", "playing", "cultural", "usage"]
 KEEP = ["id", "nameEn", "nameTe", "otherNames", "category", "classification", "regions", "communities",
         "summary", "sections", "traditions", "facts", "sources", "uncertain", "images", "videos", "audio"]
 # Only these count as freely licensed (never fair use / all-rights-reserved / "for educational use").
-FREE_LICENSE = re.compile(r"^(cc0|cc-by(-sa)?-[0-9.]+|public domain|pd-|gfdl)", re.I)
+FREE_LICENSE = re.compile(r"^(cc0|cc-by(-sa)?-[0-9.]+|public-domain|pd-|gfdl)", re.I)
 YOUTUBE_HOST = re.compile(r"(youtube\.com/watch\?v=|youtu\.be/)")
 DRIVE_HOST = re.compile(r"(drive\.google\.com|lh3\.googleusercontent\.com)")
 

@@ -1,0 +1,78 @@
+{
+  "id": "ronja-gontam",
+  "nameEn": "Ronja Gontam (bamboo zither)",
+  "nameTe": "వెదురు వాద్యం",
+  "otherNames": [],
+  "category": "string",
+  "classification": "Bamboo tube zither: two strings cut from the skin of the bamboo itself (chordophone)",
+  "regions": [
+    "Telangana",
+    "Andhra"
+  ],
+  "communities": [
+    "Konda Reddi"
+  ],
+  "summary": "A rare Konda Reddi instrument made from one length of bamboo, with two \"strings\" split from its own outer skin and left attached at both ends.",
+  "sections": {
+    "about": [
+      "The ronja gontam is a string instrument of the Konda Reddis made entirely from a section of bamboo. The name is recorded by Christoph von Furer-Haimendorf in the 1940s; a 2023 Telugu account of Konda Reddi instruments describes the same kind of object simply as a bamboo instrument (వెదురు వాద్యం) that is plucked, not blown. [1][2]"
+    ],
+    "construction": [
+      "In Haimendorf's description the sound box is a section of bamboo stem. Two strings are formed by slicing up two narrow strips of the bark while leaving their ends attached. Small wooden wedges placed between the strings and the stem at each end and in the middle tighten them. No holes are cut in the walls, and the instrument was about 45 to 50 cm long. [1]",
+      "Kusuma Reddy describes an instrument about one and a half feet long: the outer layer is removed, two thin strips are carved on either side of a bamboo node to act as strings, two short sticks about three inches long are set in the middle, and one end of the tube is closed while a hole is made at the other, forming a long resonator. [2]"
+    ],
+    "playing": [
+      "Haimendorf says the strings were struck with a small wooden plectrum held in the right hand and gave only one note. Kusuma Reddy says it is played rhythmically with the finger. [1][2]"
+    ],
+    "cultural": [],
+    "usage": [
+      "It was already uncommon in the 1940s, when Haimendorf found it only occasionally, in remote hill villages. He did not link it to the ceremonial occasions, for which the Reddis used percussion. [1]"
+    ]
+  },
+  "traditions": [
+    "Konda Reddi music"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Bamboo tube zither"
+    },
+    {
+      "label": "Strings",
+      "value": "Two, cut from the bamboo skin"
+    },
+    {
+      "label": "Length",
+      "value": "About 45 to 50 cm"
+    },
+    {
+      "label": "Played with",
+      "value": "Small wooden plectrum (1945) or finger (2023)"
+    },
+    {
+      "label": "Community",
+      "value": "Konda Reddi"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "The Reddis of the Bison Hills: A Study in Acculturation, Christoph von Furer-Haimendorf (1945)",
+      "publisher": "Macmillan, London (scan on Internet Archive)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.77283"
+    },
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "No Telugu-script form of the name 'ronja gontam' was found, so the descriptive term వెదురు వాద్యం ('bamboo instrument') used by Kusuma Reddy is given as the Telugu name.",
+    "The equivalence of the two descriptions is inferred from the same community and the same construction idea; no source links them by name.",
+    "The accounts differ on how it is played (plectrum or finger) and on whether the tube has a hole.",
+    "Current use was not confirmed. No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

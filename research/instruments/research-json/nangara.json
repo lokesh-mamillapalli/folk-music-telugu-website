@@ -1,0 +1,95 @@
+{
+  "id": "nangara",
+  "nameEn": "Nagara (Banjara Nangara)",
+  "nameTe": "నగారా",
+  "otherNames": [
+    {
+      "en": "Nangara",
+      "te": "నంగారా"
+    }
+  ],
+  "category": "drum",
+  "classification": "Bowl-shaped kettle drum (single-headed membranophone)",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Lambada (Banjara)"
+  ],
+  "summary": "The kettle drum of the Lambada (Banjara) people, played at their dances and, by custom, struck at the headman's house to announce the birth of a boy.",
+  "sections": {
+    "about": [
+      "The nagara, also called nangara (నంగారా), is a skin drum of the Lambadas or Banjaras. A Telangana government publication on tribal culture lists it with the rabab and sarangi as Banjara instruments, and a 2024 article names it first among them. [1][2]",
+      "The Mathura community of Adilabad, who resemble the Lambadas but are distinct from them, also use nagaras. [1][3]"
+    ],
+    "construction": [
+      "The nagara belongs to the family of bowl-shaped drums: it is narrow at the bottom and wide at the top, where the skin is stretched. Drums of this general family come in many sizes. [1]"
+    ],
+    "playing": [
+      "It is played with sticks and also with the hands. [1]",
+      "A 2024 article says the Banjaras also use a bronze vessel called kachodo as an instrument, and make it up together with the nangara. [2]"
+    ],
+    "cultural": [
+      "The drum serves as a signal in the tanda (Lambada settlement). When a boy is born, the nagara kept in the headman's (nayak's) house is sounded; when a girl is born, a bronze plate is sounded in her home. In this way the whole tanda learns of the birth. [1]"
+    ],
+    "usage": [
+      "Banjaras of the former undivided Adilabad and Karimnagar districts play the nagara when they dance, and its sound is described as lively and rousing. It is also among the instruments of the Bhats, the Banjara bards. [2]",
+      "Lambada dancing also depends heavily on the dappu frame drum. [1]",
+      "Among the neighbouring Mathura people of Adilabad, men play tappetas, dholaks and nagaras during the Gokulashtami game called 'lengi na khel' while the women dance. [3]"
+    ]
+  },
+  "traditions": [
+    "Lambada (Banjara) dance",
+    "Tanda birth announcements"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Kettle drum"
+    },
+    {
+      "label": "Head",
+      "value": "Skin over the wide upper end"
+    },
+    {
+      "label": "Played with",
+      "value": "Sticks and hands"
+    },
+    {
+      "label": "Community",
+      "value": "Lambada (Banjara)"
+    },
+    {
+      "label": "Region",
+      "value": "Telangana, including old Adilabad and Karimnagar districts"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Arakuloyalo, adimavasula nrityalu' (అరకులోయలో, ఆదిమవాసుల నృత్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%85%E0%B0%B0%E0%B0%95%E0%B1%81%E0%B0%B2%E0%B1%8B%E0%B0%AF%E0%B0%B2%E0%B1%8B%2C_%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "The shape and playing description in the 2023 book is written about nagaras in general (it says Gonds call such drums tudum and Banjaras and Mathuras call them nagara). It is not a measured description of a Banjara drum. [1]",
+    "The same passage notes that nagaras are used in many parts of India and were formerly sounded in war and on forts; that wider history is not specific to the Telugu region.",
+    "Materials of the shell and of the skin are not stated for the Banjara drum.",
+    "The phrase about the kachodo being included in the nangara is brief and its exact meaning is unclear. [2]",
+    "An earlier round of this research dropped a general entry for nagara for lack of evidence; this page is only about the Banjara drum. Use by Lambadas (Sugalis) of Andhra Pradesh was not confirmed.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

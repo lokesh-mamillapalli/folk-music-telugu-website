@@ -1,0 +1,94 @@
+{
+  "id": "balla-chekka",
+  "nameEn": "Balla Chekka",
+  "nameTe": "బల్లచెక్క",
+  "otherNames": [
+    {
+      "en": "Balla chekkalu (plural)",
+      "te": "బల్లచెక్కలు"
+    }
+  ],
+  "category": "idiophone",
+  "classification": "Foot-sounded wooden idiophone: a board or plank trodden to make sharp clacks",
+  "regions": [
+    "Andhra",
+    "Telangana"
+  ],
+  "communities": [
+    "Tholu Bommalata shadow puppeteer troupes"
+  ],
+  "summary": "Balla chekka are wooden boards placed under the performers' feet in Tholu Bommalata, the Telugu leather shadow puppet theatre. Treading on them gives sharp clacks for galloping horses, chariots, blows and battles.",
+  "sections": {
+    "about": [
+      "In Tholu Bommalata, the shadow puppet theatre of Andhra Pradesh and Telangana [2], part of the sound comes from wood under the performers' feet. Mikkilineni Radhakrishna Murthy calls these balla chekkalu and says the troupe treads on them as each episode requires [1]. Telugu Wikipedia also lists a tokkudu billa (treading block) among the instruments of the shadow play, without saying whether it is the same thing [3]."
+    ],
+    "construction": [
+      "The sources describe them simply as wooden boards or planks [1][2]. One account speaks of wooden boards that make up the base platform on which the puppeteer steps [2]."
+    ],
+    "playing": [
+      "The performers sit and work behind the screen. According to Mikkilineni, the singers who play the harmonium, cymbals and maddela drum also have the boards under their feet and tread on them to suit the scene, rapidly and to great effect when chariots and horses race and in battle episodes [1].",
+      "The puppeteer uses them too. When two puppets fight, he strikes one against the other with his hands and at the same instant stamps the board below, so that the blows sound real, while the other performers add shouts and commotion [1].",
+      "Sahapedia's account says making the sound effects is the puppeteer's responsibility, produced largely by the strings of bells worn as anklets and by stepping rhythmically on the wooden boards [2]."
+    ],
+    "cultural": [
+      "The boards are one part of a family troupe's art. Tholu Bommalata troupes are family based, with the profession passing from father to son, and the musicians belong to the same family and sit behind the puppeteers [2]."
+    ],
+    "usage": [
+      "Balla chekka are used in Tholu Bommalata performances, alongside the harmonium drone, cymbals and maddela, and with other noise makers such as empty tins struck for thunder and the sound of the nagara drum [1]. Sahapedia notes that troupes can differ in their combinations of instruments, and that Indian shadow puppetry is endangered although some families still perform [2]."
+    ]
+  },
+  "traditions": [
+    "Tholu Bommalata (leather shadow puppetry)"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Wooden board trodden underfoot"
+    },
+    {
+      "label": "Material",
+      "value": "Wood"
+    },
+    {
+      "label": "Played with",
+      "value": "The feet"
+    },
+    {
+      "label": "Used for",
+      "value": "Fights, battles, running horses and chariots"
+    },
+    {
+      "label": "Heard in",
+      "value": "Tholu Bommalata"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "uncertain": [
+    "That tokkudu billa and balla chekka are the same object is an inference: Telugu Wikipedia names 'tokkudu billa' in its instrument list and describes balla chekkalu elsewhere in the same article, without equating them.",
+    "The 'Bandla chekka' spelling in the assignment was not found in any source; 'balla chekka' is the attested form.",
+    "Telugu Wikipedia's description of the boards repeats Mikkilineni's text almost word for word, so it is not independent confirmation.",
+    "English Wikipedia's Tholu bommalata article instead describes a wooden stilted shoe struck against school seating planks for fight scenes; not used.",
+    "The UNIMA encyclopedia describes a plank tied to the puppeteer's foot, but for Tamil Nadu's tolu bommalatam, so it was not used.",
+    "Whether the boards are loose planks, a platform, or both seems to vary or is unclear.",
+    "Telangana use rests on Sahapedia's general statement that the tradition covers both states."
+  ],
+  "sources": [
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'బొమ్మలూ, తోలుబొమ్మలూ' (dolls and leather puppets)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%B2%E0%B1%82%2C_%E0%B0%A4%E0%B1%8B%E0%B0%B2%E0%B1%81%E0%B0%AC%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%B2%E0%B1%82"
+    },
+    {
+      "title": "Tholu Bommalata: Telugu Shadow Puppet Theatre, by Serena Autiero",
+      "publisher": "Sahapedia",
+      "url": "https://www.sahapedia.org/tholu-bommalata-telugu-shadow-puppet-theatre"
+    },
+    {
+      "title": "తోలుబొమ్మలాట (Tholu Bommalata)",
+      "publisher": "Telugu Wikipedia",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%8B%E0%B0%B2%E0%B1%81%E0%B0%AC%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%B2%E0%B0%BE%E0%B0%9F"
+    }
+  ]
+}

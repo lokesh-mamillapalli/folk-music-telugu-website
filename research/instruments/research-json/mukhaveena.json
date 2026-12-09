@@ -1,0 +1,129 @@
+{
+  "id": "mukhaveena",
+  "nameEn": "Mukhaveena",
+  "nameTe": "ముఖవీణ",
+  "otherNames": [
+    {
+      "en": "Mukavina (C. R. Day's spelling)",
+      "te": ""
+    },
+    {
+      "en": "Mugaveenai (Tamil)",
+      "te": ""
+    }
+  ],
+  "category": "wind",
+  "classification": "Small double-reed pipe of the oboe family (aerophone)",
+  "regions": [
+    "Andhra"
+  ],
+  "communities": [
+    "Tolu bommalata puppeteer families"
+  ],
+  "summary": "A small, shrill reed pipe, a shorter relative of the nagaswaram. Despite its name it is not a veena; in Telugu folk theatre it is known from the leather shadow-puppet tradition.",
+  "sections": {
+    "about": [
+      "The name means roughly 'mouth veena', but the mukhaveena is a wind instrument, not a string instrument. [2] It belongs to the oboe family and resembles the nagaswaram at about half the size. [1]",
+      "A Telugu survey of Andhra's performing arts by K. Reddappa names it among the instruments of folk music, along with the nadaswaram, conch, kommu and dappu. [3] A modern reference likewise says that it is played in south India like the nadaswaram but is more common in folk music. [2]"
+    ],
+    "construction": [
+      "As general background on southern India, C. R. Day (1891) describes a pipe with a conical bore widening downwards and seven holes. [1] A modern description gives its usual length as about a foot and a half. [2]"
+    ],
+    "playing": [
+      "Its tone is shriller than the nagaswaram's and very piercing. In combination with other instruments it was accompanied by a sruti pipe that held a drone. [1]"
+    ],
+    "cultural": [],
+    "usage": [
+      "The mukhaveena is among the instruments of Tolu bommalata, the leather shadow-puppet theatre of the Telugu region, together with drums, harmonium, cymbals and conch. Musicians belong to the family troupe and sit behind the puppeteers, and troupes differ in the combination of instruments they use. [4]",
+      "The World Encyclopedia of Puppetry Arts says that the travelling puppeteers settle during the monsoon to make or repair their leather figures and instruments such as the mukhaveena. [5]",
+      "The instrument also appears in older literature about court dance. Mikkilineni Radhakrishna Murthy quotes the poet Srinatha's description of a dance performance that included a chief mukhaveena player along with a mridangam player, time-keepers and singers. [6] Day wrote that the players of the ordinary southern Indian band (mela), heard at temple ceremonies, weddings and festivals, were mostly drawn from the Telugu-speaking Mangala barber community, and that one form of such a band used a single mukhaveena with a flute, a flageolet, a drone and a small side drum. [1]"
+    ]
+  },
+  "traditions": [
+    "Tolu bommalata (leather shadow puppetry)"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Small oboe-family reed pipe"
+    },
+    {
+      "label": "Size",
+      "value": "About half a nagaswaram; around a foot and a half"
+    },
+    {
+      "label": "Holes",
+      "value": "Seven (Day, 1891)"
+    },
+    {
+      "label": "Folk use",
+      "value": "Shadow-puppet theatre"
+    }
+  ],
+  "images": [
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:The_Music_and_Musical_Instruments_of_Southern_India_and_the_Deccan_(page_217_crop).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/The_Music_and_Musical_Instruments_of_Southern_India_and_the_Deccan_%28page_217_crop%29.jpg/1280px-The_Music_and_Musical_Instruments_of_Southern_India_and_the_Deccan_%28page_217_crop%29.jpg",
+      "author": "C. R. Day (1860-1900)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shows": "Plate from C. R. Day's 1891 book of southern Indian pipes; the small reed pipe second from the left is the mukhaveena, and the longer one second from the right is the nagaswaram",
+      "fit": "contain"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=wjGQvr83fzA",
+      "title": "Mukhaveena Played By N Ramajogulu Garu",
+      "channel": "Narsipuram Satish",
+      "what": "N. Ramajogulu, described as a temple musician at Dwaraka Tirumala, plays the mukhaveena. This is not a puppet-theatre performance."
+    }
+  ],
+  "audio": [],
+  "sources": [
+    {
+      "title": "The Music and Musical Instruments of Southern India and the Deccan (C. R. Day, 1891)",
+      "publisher": "Novello, Ewer and Co. (scan on Internet Archive)",
+      "url": "https://archive.org/details/musicmusicalinst00dayc"
+    },
+    {
+      "title": "Mukhavina (Mugaveenai)",
+      "publisher": "chandrakantha.com (David Courtney)",
+      "url": "https://chandrakantha.com/music-and-dance/instrumental-music/indian-instruments/mukhavina/"
+    },
+    {
+      "title": "ఆంధ్రప్రదేశ్ సంగీత, రంగస్థల కళారంగం: ఒక పర్యావలోకనం (K. Reddappa, ATA 2006)",
+      "publisher": "Eemaata library",
+      "url": "https://eemaata.com/em/library/ata-2006/286.html?allinonepage=1"
+    },
+    {
+      "title": "Tholu Bommalata: Telugu Shadow Puppet Theatre (Serena Autiero)",
+      "publisher": "Sahapedia",
+      "url": "https://www.sahapedia.org/tholu-bommalata-telugu-shadow-puppet-theatre"
+    },
+    {
+      "title": "Tolu Bommalata",
+      "publisher": "World Encyclopedia of Puppetry Arts (UNIMA)",
+      "url": "https://wepa.unima.org/en/tolu-bommalata/"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Kakatiyula kalavinyasam' (కాకతీయుల కళావిన్యాసం)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%95%E0%B0%BE%E0%B0%95%E0%B0%A4%E0%B1%80%E0%B0%AF%E0%B1%81%E0%B0%B2_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B5%E0%B0%BF%E0%B0%A8%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B8%E0%B0%82"
+    },
+    {
+      "title": "Folk theatre of Andhra Pradesh (PDF)",
+      "publisher": "Modali Nagabhushana Sarma (mnsarma.in)",
+      "url": "https://mnsarma.in/wp-content/uploads/2024/04/Folk-Theatre.pdf"
+    }
+  ],
+  "uncertain": [
+    "Evidence for folk use is thin: two accounts of shadow puppetry and one survey list. Present-day use by puppet troupes was not confirmed, and Modali Nagabhushana Sarma's account of puppet music names mridangam, talam, harmonium and (in the south) clarinet, with an earlier drone, but not the mukhaveena. [4][5][3][7]",
+    "The construction details are from general accounts of South India, not from an Andhra instrument. [1][2]",
+    "Mikkilineni also mentions the mukhaveena with the Telugu Bhagavata plays of the Thanjavur region, which is outside Andhra Pradesh and Telangana and so is not used above.",
+    "Telangana use was not specifically shown, although Sahapedia treats Tolu bommalata as a tradition of both states. [4]",
+    "Reddappa's list only names the instrument among folk instruments; it does not say who plays it. [3]",
+    "Day's remark on Telugu-speaking barber musicians concerns southern Indian bands in general and does not say that those players used the mukhaveena in Andhra villages. [1]",
+    "The video description is based on its title, description and preview frame; it was not played through."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "titti",
+  "nameEn": "Titti",
+  "nameTe": "తిత్తి",
+  "otherNames": [
+    {
+      "en": "Tutti",
+      "te": ""
+    },
+    {
+      "en": "Masaka titti (name given in a Wikipedia article)",
+      "te": ""
+    },
+    {
+      "en": "Tolu titti (leather bag)",
+      "te": "తోలు తిత్తి"
+    }
+  ],
+  "category": "wind",
+  "classification": "Bagpipe used as a drone (reed aerophone)",
+  "regions": [
+    "Andhra",
+    "Telangana"
+  ],
+  "communities": [
+    "Performers of the Katamaraju kathalu",
+    "Vira Vidyavantulu of Palnadu",
+    "Pambala",
+    "Pichchukuntla"
+  ],
+  "summary": "A skin bag blown as a bagpipe to hold a steady drone behind Telugu ballad singers, from the heroic tales of Palnadu and Katamaraju to the genealogy recitals of the Pichchukuntla.",
+  "sections": {
+    "about": [
+      "Titti is a Telugu word for a bag or purse, and C. P. Brown's dictionary gives titti-kadu as a piper. [1] As a musical instrument it is a bag, often called a leather bag, that supplies the sruti or drone for storytellers. [2][3]"
+    ],
+    "construction": [
+      "A field-based note on the Palnadu epic describes it as a goatskin drone. [3] A Wikipedia article says it is made from a whole goat skin and, citing Gene Roghair's study of that epic, that a reed pipe is set into one leg and a bamboo blowpipe into another. [4]",
+      "For comparison, C. R. Day's 1891 account of the south Indian sruti bagpipe, which he does not tie to Telugu performers, describes a bag of kid skin, a mouth pipe for inflating it and a cane drone pipe holding a reed. [5]"
+    ],
+    "playing": [
+      "The player blows into the bag to hold a continuous drone under the singing; it gives the pitch (sruti) rather than the tune. [4][6]",
+      "One of the supporting performers (vanta) takes charge of it while another plays the drum and the lead singer narrates. [7][8] In Day's description of the south Indian bagpipe, holes in the pipe are stopped with wax to set the pitch. [5]"
+    ],
+    "cultural": [
+      "The titti belongs to performers whose work is to keep alive the stories of heroes, goddesses and family lineages. The Pichchukuntla recite the genealogies of other communities, and in Telangana one of their sub-groups is itself listed under the name Titti. [8]"
+    ],
+    "usage": [
+      "In singing the Katamaraju stories, the performers use the leather bag for sruti, with the veeranam drums and hand cymbals. [2]",
+      "The Vira Vidyavantulu who sing the Palnadu heroes' story use a pair of pamba drums, the titti and cymbals. Mikkilineni, quoting the scholar Tangirala, describes them as Dalit performers; of three assistants, one plays the drum, a second holds the titti and a third keeps time on cymbals. [7] In 1974 recordings from Janapadu in Guntur district, the singer Alissetti Galeyya, of the Telaga community, was accompanied by pamba drums, titti, finger cymbals and ankle bells. [3]",
+      "The Pambala, who sing the stories of the goddess Ankamma, also take their pitch from a titti blown alongside their paired drums. [6]",
+      "Among the Pichchukuntla of Rayalaseema, the earlier instruments were only a bell and the titti; the tambura and the gummeta drum came into use later. [9] In Telangana, one assistant of a Pichchukuntla narrator blows the titti and another plays the dakki drum. [8]"
+    ]
+  },
+  "traditions": [
+    "Katamaraju kathalu",
+    "Palnati Virula Katha (Epic of Palnadu)",
+    "Pambala Ankamma stories",
+    "Pichchukuntla genealogy recitals"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Bagpipe used as a drone"
+    },
+    {
+      "label": "Material",
+      "value": "Goat skin bag with pipes"
+    },
+    {
+      "label": "Role",
+      "value": "Holds the sruti for ballad singers"
+    },
+    {
+      "label": "Played with",
+      "value": "Pamba or veeranam drums, cymbals"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "A Telugu-English Dictionary (C. P. Brown, 1903), entry 'తిత్తి'",
+      "publisher": "Digital Dictionaries of South Asia, University of Chicago",
+      "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%A4%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%A4%E0%B0%BF&searchhws=yes&matchtype=exact"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Gadagada ladinche Katamaraju kommu kathalu' (గడగడ లాడించే కాటమరాజు కొమ్ము కథలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%A1%E0%B0%97%E0%B0%A1_%E0%B0%B2%E0%B0%BE%E0%B0%A1%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B1%87_%E0%B0%95%E0%B0%BE%E0%B0%9F%E0%B0%AE%E0%B0%B0%E0%B0%BE%E0%B0%9C%E0%B1%81_%E0%B0%95%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B1%81_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Palnati Virula Katha (notes and 1974 field recordings, used with G. H. Roghair's permission)",
+      "publisher": "Kacchapi Charitable Trust (geetamsangeetam.org)",
+      "url": "https://geetamsangeetam.org/palanaati-veerula-katha/"
+    },
+    {
+      "title": "Titti (bagpipe)",
+      "publisher": "English Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Titti_(bagpipe)"
+    },
+    {
+      "title": "The Music and Musical Instruments of Southern India and the Deccan (C. R. Day, 1891)",
+      "publisher": "Novello, Ewer and Co. (scan on Internet Archive)",
+      "url": "https://archive.org/details/musicmusicalinst00dayc"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Pambalavaru' (పంబలవారు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B0%82%E0%B0%AC%E0%B0%B2%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Palanati vira vidyavantulu' (పలనాటి వీర విద్యావంతులు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B0%B2%E0%B0%A8%E0%B0%BE%E0%B0%9F%E0%B0%BF_%E0%B0%B5%E0%B1%80%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B5%E0%B0%82%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణలో వివిధ కులాల ఆశ్రిత కళాకారులు (caste-linked performers of Telangana)",
+      "publisher": "Eenadu Pratibha",
+      "url": "https://pratibha.eenadu.net/tspsc/lesson/group-ii/paper-ii/telugumedium/artists-belonging-to-different-castes-in-telangana/2-1016-240-502-904-1043-13924-22583-23040005312"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Intinta gotralu cheppe pichchukuntulavaru' (ఇంటింటా గోత్రాలు చెప్పే పిచ్చుకుంటులవారు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%87%E0%B0%82%E0%B0%9F%E0%B0%BF%E0%B0%82%E0%B0%9F%E0%B0%BE_%E0%B0%97%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%AA%E0%B0%BF%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B1%81%E0%B0%95%E0%B1%81%E0%B0%82%E0%B0%9F%E0%B1%81%E0%B0%B2%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "Sources differ on the reed. The Wikipedia article speaks of a double reed; Day's south Indian bagpipe has a cane reed cut in one piece with a tongue, which is a single reed. The Telugu instrument's reed has not been verified from a specimen or from Roghair's book directly. [4][5]",
+    "The account of how it is blown and squeezed is general to bagpipes; the Telugu sources say only that it is blown or held for the drone. [4][6][7]",
+    "Present-day use is not established. Mikkilineni's book dates from 1992 and the Palnadu recordings from 1974. [2][3]",
+    "The compound name 'sruti titti' was not found in the sources consulted; they say titti, or a titti for sruti.",
+    "Neither picture shows a Telugu performer or a documented Telugu titti. No suitable video was verified."
+  ]
+}

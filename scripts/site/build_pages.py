@@ -678,10 +678,15 @@ def region_tags(regions):
     return "".join('<span class="region-tag" data-region="{}">{}</span>'.format(esc(r), esc(REGION_LABEL.get(r, r))) for r in regions)
 
 
+def fit_style(image):
+    """Tall pictures (book plates, portraits) are shown whole instead of cropped to the frame."""
+    return ' style="object-fit: contain"' if image.get("fit") == "contain" else ""
+
+
 def media_tile(inst):
     images = inst.get("images") or []
     if images:
-        return '<img src="{}" alt="{}" loading="lazy" width="400" height="300" />'.format(esc(images[0]["imageUrl"]), esc(images[0]["shows"]))
+        return '<img src="{}" alt="{}" loading="lazy" width="400" height="300"{} />'.format(esc(images[0]["imageUrl"]), esc(images[0]["shows"]), fit_style(images[0]))
     return '<div class="media-placeholder" aria-hidden="true"><span lang="te">{}</span></div>'.format(esc(inst["nameTe"]))
 
 
@@ -714,7 +719,7 @@ def hero_media_html(inst):
         return ""
     parts = ['<section class="card inst-media-card">']
     for image in images:
-        parts.append('<img class="inst-hero__img" src="{}" alt="{}" loading="lazy" />'.format(esc(image["imageUrl"]), esc(image["shows"])))
+        parts.append('<img class="inst-hero__img" src="{}" alt="{}" loading="lazy"{} />'.format(esc(image["imageUrl"]), esc(image["shows"]), fit_style(image)))
         parts.append(media_credit("Photo: " + image["shows"], image.get("filePage"), image.get("author"),
                                   image.get("license"), image.get("note")))
     for video in videos:

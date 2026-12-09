@@ -1,0 +1,101 @@
+{
+  "id": "dubbu",
+  "nameEn": "Dubbu",
+  "nameTe": "దుబ్బు",
+  "otherNames": [],
+  "category": "drum",
+  "classification": "Membranophone: small two-headed drum (form varies by district)",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Dubbula performers (Dubbulollu, also called Kolupulollu or Durgammalollu), reported as mostly Chakali and Tenugu"
+  ],
+  "summary": "A small drum of Telangana ritual storytellers, who play it while narrating the story of the goddess Kanaka Durga and conducting her worship in village homes.",
+  "sections": {
+    "about": [
+      "The dubbu is a small drum of Telangana whose players tell the stories of the goddess Kanaka Durga [1][2]. The performers are known as Dubbulollu, Kolupulollu or Durgammalollu, after the drum, the ritual (kolupu) and the goddess [1]."
+    ],
+    "construction": [
+      "Telugu Wikipedia describes a drum one and a half to two spans long and about as wide, made with a wood it calls gummadi teku, with seven holes on each side, closed at both ends with goat or buffalo skin and hung with small bells [1].",
+      "The form is not the same everywhere. According to Bhaktavatsala Reddy, the dubbu of Warangal district is small, shaped like a dappu and played by hand, while that of Nalgonda district is shaped like the oggu [2]."
+    ],
+    "playing": [
+      "The drum is played sitting down. One side is struck with a curved stick and the other with the hand, giving a sound written as \"dudundoo\". The player also ties ankle bells and moves his foot so that they sound in time with the beat [1]."
+    ],
+    "cultural": [
+      "Dubbula performers are mostly from the Chakali and Tenugu communities, and only men conduct the Kanaka Durga rites. Five people are needed: one tells the story, one plays the dubbu, one performs the gavu offering and two attend to decoration and other tasks [2].",
+      "Families of any caste invite them to perform a rite of appeasement when someone is ill or thought to be affected by the evil eye, and a whole village may hold the rite together once in three years; a household that sponsors it fasts [2]. Telugu Wikipedia says the Durgamma kolupu is offered to fulfil vows and at auspicious family occasions, beginning at midnight and running until daybreak [1].",
+      "A survey of Telangana art forms counts the Dubbula kolupu among the ritual arts and calls the performers priests who worship Peddevara with the dubbu [3]."
+    ],
+    "usage": [
+      "The drum is described as rare [1]. Dubbula Koluvu artists performed at the folk festival held by the Telangana Department of Language and Culture at Ravindra Bharathi, Hyderabad, on 31 August 2019 [1]."
+    ]
+  },
+  "traditions": [
+    "Dubbula kolupu (Durgamma kolupu)",
+    "Kanaka Durga story narration"
+  ],
+  "facts": [
+    {
+      "label": "State",
+      "value": "Telangana"
+    },
+    {
+      "label": "Heads",
+      "value": "Goat or buffalo skin (one account)"
+    },
+    {
+      "label": "Played with",
+      "value": "Curved stick and hand"
+    },
+    {
+      "label": "Used for",
+      "value": "Kanaka Durga rites and narration"
+    }
+  ],
+  "images": [
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_(17_September_2022).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_%2817_September_2022%29.jpg/1280px-Dubbula_Koluvu_Artists_in_Telangana_Jateeya_Samaikyatha_Vajrotsavalu_%2817_September_2022%29.jpg",
+      "author": "Department of Language and Culture, Government of Telangana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "shows": "Dubbula Koluvu artists with their small drums in a procession in Hyderabad"
+    },
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Dubbula_Koluvu_performance_in_Janapada_Jathara_(2019)_10.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Dubbula_Koluvu_performance_in_Janapada_Jathara_%282019%29_10.jpg/1280px-Dubbula_Koluvu_performance_in_Janapada_Jathara_%282019%29_10.jpg",
+      "author": "Department of Language and Culture, Government of Telangana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "shows": "Dubbula Koluvu performers on stage with dubbu drums; some also hold curved animal horns"
+    }
+  ],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "దుబ్బు(చర్మ వాయిద్యం)",
+      "publisher": "Telugu Wikipedia",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B1%81%E0%B0%AC%E0%B1%8D%E0%B0%AC%E0%B1%81(%E0%B0%9A%E0%B0%B0%E0%B1%8D%E0%B0%AE_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%82_)"
+    },
+    {
+      "title": "N. Bhaktavatsala Reddy, \"తెలంగాణా కళారూపాలు - ఒక విహంగ వీక్షణం\" (TANA, 2006)",
+      "publisher": "AndhraBharati",
+      "url": "https://andhrabharati.com/vachana/vyAsamulu/tAnA06_cs_07.html"
+    },
+    {
+      "title": "తెలంగాణ జానపద కళారూపాలు",
+      "publisher": "Deccan Land",
+      "url": "https://deccanland.com/2020/05/01/%E0%B0%A4%E0%B0%B2%E0%B0%97%E0%B0%A3-%E0%B0%9C%E0%B0%A8%E0%B0%AA%E0%B0%A6-%E0%B0%95%E0%B0%B3%E0%B0%B0%E0%B0%AA%E0%B0%B2-folk-art-of-telangana/"
+    }
+  ],
+  "uncertain": [
+    "Telugu Wikipedia also says the instrument is played mostly by Adivasis in Madhya Pradesh and Telangana, which conflicts with Bhaktavatsala Reddy (mostly Chakali and Tenugu castes) and with its own mention of Bahujan castes. Not stated on the page.",
+    "Shape differs by district (dappu-like in Warangal, oggu-like in Nalgonda); the construction details from Telugu Wikipedia may apply to only one form.",
+    "The Telugu Wikipedia article is an orphan article that cites Mula Dhwani (Jayadhir Tirumala Rao and Guduru Manoja, 2019) and newspapers; those were not read.",
+    "The photographs show performers labelled Dubbula Koluvu; some stage photographs may include other drum types in the same troupe.",
+    "Whether the oggu-shaped Nalgonda dubbu is distinct from the published oggu should be checked with a field source."
+  ]
+}

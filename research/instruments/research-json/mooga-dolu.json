@@ -1,0 +1,92 @@
+{
+  "id": "mooga-dolu",
+  "nameEn": "Mooga Dolu",
+  "nameTe": "మూగడోలు",
+  "otherNames": [
+    {
+      "en": "Muvva dolu",
+      "te": "మువ్వడోలు"
+    }
+  ],
+  "category": "drum",
+  "classification": "Very long two-headed drum of hollowed wood (membranophone), played by two people",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Nayakpod (Naikpod)"
+  ],
+  "summary": "A sacred drum of the Nayakpod people, about two metres long, hung up and played from both ends by two drummers during the worship of Lakshmi Devara.",
+  "sections": {
+    "about": [
+      "The mooga dolu (మూగడోలు, also muvva dolu) is a large drum of the Nayakpod tribe. A 2023 Telangana government publication names it among the traditional instruments they play at the festival of Lakshmi Devi and calls it a distinctive mark of their culture. [1]",
+      "It is about two metres long and made so that two players can beat it from its two ends. [2][1]"
+    ],
+    "construction": [
+      "A mature vegisa tree (Indian kino) is felled, and a two-metre length of its trunk is hollowed out, shaped smooth and round, and coated with castor oil so that sun and rain do not spoil or crack it. [1]",
+      "The heads were formerly made from the hide of wild animals (the account names the 'konda gorre', a wild animal, and the langur); goat skin is used now. [1]"
+    ],
+    "playing": [
+      "For the worship of Lakshmi Devara the drum is hung from a post, and two people stand one on each side and play it. It is played only during this worship. [2]"
+    ],
+    "cultural": [
+      "The Nayakpods regard the drum as extremely sacred and worship it as a form of their god Mugala Rayudu. [2]",
+      "It is kept safe at the shrine of Lakshmi Devara, the family deity of the tribe, in the Nayakpod settlement. [2]"
+    ],
+    "usage": [
+      "At the Lakshmi Devi festival the Nayakpods play the mooga dolu together with the flute, the runja drum and wooden dance sticks, and are known for dancing in masks. [1]",
+      "A 2024 field article on Telangana tribal instruments counts the mooga dolu among the rare instruments that are close to disappearing, with the players who remain now elderly. [2]"
+    ]
+  },
+  "traditions": [
+    "Lakshmi Devara (Lakshmi Devi) worship and festival"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Long two-headed wooden drum"
+    },
+    {
+      "label": "Length",
+      "value": "About two metres"
+    },
+    {
+      "label": "Materials",
+      "value": "Vegisa wood, castor oil, goat skin"
+    },
+    {
+      "label": "Played by",
+      "value": "Two drummers, one at each end"
+    },
+    {
+      "label": "Community",
+      "value": "Nayakpod"
+    },
+    {
+      "label": "Occasion",
+      "value": "Lakshmi Devara worship"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    }
+  ],
+  "uncertain": [
+    "Both detailed sources date from 2023-24 and no independent third account was found.",
+    "Whether the heads are struck with hands, sticks or both is not stated.",
+    "The 2023 book also writes the name as muvva dolu (మువ్వడోలు); which form the community prefers was not established.",
+    "The Nayakpods also live in Andhra Pradesh, but no source read describes this drum there.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

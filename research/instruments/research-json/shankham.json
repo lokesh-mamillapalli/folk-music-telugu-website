@@ -1,0 +1,160 @@
+{
+  "id": "shankham",
+  "nameEn": "Shankham (Conch)",
+  "nameTe": "శంఖం",
+  "otherNames": [
+    {
+      "en": "Shankhamu",
+      "te": "శంఖము"
+    },
+    {
+      "en": "Sankhu / chank",
+      "te": "శంఖు"
+    }
+  ],
+  "category": "wind",
+  "classification": "Shell trumpet (lip-blown aerophone)",
+  "regions": [
+    "Andhra",
+    "Telangana"
+  ],
+  "communities": [
+    "Dasari (including the Sankhu Dasaris)",
+    "Ganta Jangam",
+    "Budige (Beda, Budga) Jangam",
+    "Viramushti",
+    "Golla",
+    "Tolu bommalata puppeteer families"
+  ],
+  "summary": "A sea shell blown as a trumpet. In Telugu folk life it is the sign of wandering Vaishnava and Shaiva performers, who sound it from door to door, and it leads some funeral processions.",
+  "sections": {
+    "about": [
+      "The shankham is a conch shell used as a horn. [1] The sacred chank of southern India is the shell of a marine snail, which Thurston and Rangachari identify as Turbinella rapa; in their time it was gathered by divers near the pearl banks off Tuticorin. [2]",
+      "The shell is also a major temple object. C. R. Day, writing in 1891, even described it as not in secular use as a musical instrument, sounded in temples, processions and before shrines. [12] Accounts from the Telugu country show that wandering religious performers also carry it into streets and homes. [3][5]"
+    ],
+    "construction": [
+      "The instrument is a natural shell, so it plays no tune in the ordinary sense; Day notes that the player can still shape its clear, mellow tone considerably with the lips. [12]"
+    ],
+    "playing": [
+      "The player blows the shell through the lips. [12] Ganta Jangams pair it with a bell: they sound the conch, ring a bell topped with a figure of Nandi and quote the sayings of Basaveshwara. [5]"
+    ],
+    "cultural": [
+      "The conch is one of the five insignia of a Dasari, a Vaishnava mendicant. As recorded for Anantapur district, these are the conch, blown to announce his arrival; a gong; a tall iron lamp; a brass or copper alms vessel; and a small image of Hanuman worn round the neck. [3][4] Mikkilineni notes that some of these singers are known as Sanku Dasaris. [4]",
+      "In Visakhapatnam district the whole caste called itself Sankhu (conch-blowing) Dasaris. C. Hayavadana Rao, quoted by Thurston and Rangachari, found them popular ballad singers but said that a Dasari carrying the full set of insignia was by then scarcely met with there. [3]",
+      "Households receive the Ganta Jangam, who comes ringing his bell and blowing his conch, as if he were Basaveshwara himself, and give him alms; he returns sacred ash (vibhuti). [5]"
+    ],
+    "usage": [
+      "Budige (Beda) Jangams conduct funeral rites in Dalit, tribal and other households, walking ahead of the body to the cremation ground while blowing the conch and ringing a bell. [6]",
+      "Jangam story-singers used to go from house to house by day with conch and bell, announcing the story they would perform that night. [7]",
+      "Viramushti mendicants beg to the sound of the deep jeganta gong, the conch and a tappeta drum. [8] In Golla suddulu performances, which use horns and veeranam drums, some performers also blow conches. [9]",
+      "The conch is among the instruments of Tolu bommalata, the Telugu leather shadow-puppet theatre. [10] Modali Nagabhushana Sarma notes that puppeteers sound a hollow bone (pavada) or a conch only in fight scenes, to signal the start of battle. [11]"
+    ]
+  },
+  "traditions": [
+    "Dasari singing",
+    "Ganta Jangam rounds",
+    "Jangam katha",
+    "Funeral processions",
+    "Golla suddulu",
+    "Tolu bommalata"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Shell trumpet"
+    },
+    {
+      "label": "Material",
+      "value": "Natural conch (chank) shell"
+    },
+    {
+      "label": "Often paired with",
+      "value": "Bell or gong"
+    },
+    {
+      "label": "Main uses",
+      "value": "Mendicant singers, funerals, shadow-puppet battle scenes, temple ritual"
+    }
+  ],
+  "images": [
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Hindu_priest_blowing_conch_during_punja.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Hindu_priest_blowing_conch_during_punja.jpg",
+      "author": "Claude Renault (cropped by uploader)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "shows": "A man blowing a conch fitted with a metal mouthpiece during a puja in Tirupati (a ritual setting, not one of the folk performers described here)"
+    }
+  ],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "A Telugu-English Dictionary (C. P. Brown, 1903), entry 'శంఖము'",
+      "publisher": "Digital Dictionaries of South Asia, University of Chicago",
+      "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%B6%E0%B0%82%E0%B0%96%E0%B0%AE%E0%B1%81&searchhws=yes&matchtype=exact"
+    },
+    {
+      "title": "Castes and Tribes of Southern India, vol. 1 (Edgar Thurston and K. Rangachari, 1909)",
+      "publisher": "Government Press, Madras (Project Gutenberg text)",
+      "url": "https://www.gutenberg.org/ebooks/42991"
+    },
+    {
+      "title": "Castes and Tribes of Southern India, vol. 2 (Edgar Thurston and K. Rangachari, 1909)",
+      "publisher": "Government Press, Madras (Project Gutenberg text)",
+      "url": "https://www.gutenberg.org/ebooks/42992"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Garuda stambham Dasari' (గరుడ స్తంభం దాసరి)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%B0%E0%B1%81%E0%B0%A1_%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B0%82%E0%B0%AD%E0%B0%82_%E0%B0%A6%E0%B0%BE%E0%B0%B8%E0%B0%B0%E0%B0%BF"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Ganta jangalu' (గంట జంగాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%82%E0%B0%9F_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Budige vayidyakarule Budige Jangalu' (బుడిగె వాయిద్యకారులే బుడిగె జంగాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Prajala nurrutaluginchina Jangam kathalu, Burrakathalu' (ప్రజల నుర్రూతలూగించిన జంగం కథలు, బుర్ర కథలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9C%E0%B0%B2_%E0%B0%A8%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B1%82%E0%B0%A4%E0%B0%B2%E0%B1%82%E0%B0%97%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B0%BF%E0%B0%A8_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%82_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81,_%E0%B0%AC%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Virashaivapu Viramushti varu' (వీరశైవపు వీరముష్ఠి వారు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%B6%E0%B1%88%E0%B0%B5%E0%B0%AA%E0%B1%81_%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%AE%E0%B1%81%E0%B0%B7%E0%B1%8D%E0%B0%A0%E0%B0%BF_%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Suddulu cheppe Golla suddulu' (సుద్దులు చెప్పే గొల్లసుద్దులు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B8%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%97%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%B8%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Tholu Bommalata: Telugu Shadow Puppet Theatre (Serena Autiero)",
+      "publisher": "Sahapedia",
+      "url": "https://www.sahapedia.org/tholu-bommalata-telugu-shadow-puppet-theatre"
+    },
+    {
+      "title": "Folk theatre of Andhra Pradesh (PDF)",
+      "publisher": "Modali Nagabhushana Sarma (mnsarma.in)",
+      "url": "https://mnsarma.in/wp-content/uploads/2024/04/Folk-Theatre.pdf"
+    },
+    {
+      "title": "The Music and Musical Instruments of Southern India and the Deccan (C. R. Day, 1891)",
+      "publisher": "Novello, Ewer and Co. (scan on Internet Archive)",
+      "url": "https://archive.org/details/musicmusicalinst00dayc"
+    }
+  ],
+  "uncertain": [
+    "Most detailed accounts of conch-using performers are old (1909) or from a 1992 survey, and say little about current practice. [3][5]",
+    "Much of the evidence concerns Andhra districts or does not name a district; the Telangana link here is weak, resting on general statements about Telugu traditions such as shadow puppetry. [10]",
+    "Day's remark that the conch is not in secular use is a general statement about India, not about Telugu areas; the mendicant, funeral and puppet uses here are religious or ritual but outside the temple. [12]",
+    "The species name follows the 1909 source; current scientific naming differs and was not checked. [2]",
+    "No account of how mouthpieces are cut or fitted was found."
+  ]
+}

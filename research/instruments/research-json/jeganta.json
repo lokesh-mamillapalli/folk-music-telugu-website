@@ -1,0 +1,199 @@
+{
+  "id": "jeganta",
+  "nameEn": "Jeganta",
+  "nameTe": "జేగంట",
+  "otherNames": [
+    {
+      "en": "Ganta (bell)",
+      "te": "గంట"
+    },
+    {
+      "en": "Cheganta (small bronze gong, as spelt for Gangireddu performers)",
+      "te": "చేగంట"
+    },
+    {
+      "en": "Jaganta",
+      "te": "జాగంట"
+    },
+    {
+      "en": "Kanjeganta (bronze jeganta)",
+      "te": "కంజేగంట"
+    }
+  ],
+  "category": "idiophone",
+  "classification": "Struck idiophone: a metal gong or bell",
+  "regions": [
+    "Andhra",
+    "Telangana"
+  ],
+  "communities": [
+    "Dasaris",
+    "Jangams (including Ganta Jangams, Budige Jangams and Mukebarla Jangams)",
+    "Gangireddu performers",
+    "Veeramushtis",
+    "Chenchu singers",
+    "Bala Santu performers"
+  ],
+  "summary": "The jeganta is a metal gong, and the ganta a bell, carried by wandering singers and religious mendicants in the Telugu country. Its ring announces their arrival at the door and keeps time for their songs.",
+  "sections": {
+    "about": [
+      "C. P. Brown's Telugu-English dictionary (1903) explains jeganta as a gong or bell, derives it from jayaghanta, and glosses it in Telugu as a large bell sounded as a sign of victory [1]. In the folk performance accounts used here, jeganta usually means a bronze or bell-metal gong [2][5][8], and ganta a bell [2][3].",
+      "This page covers both, because the same kinds of travelling performers use them and Brown's dictionary gives jeganta both meanings, gong and bell [1]."
+    ],
+    "construction": [
+      "The gong is described as made of bronze or bell-metal [2][5][8]. The Gangireddu performer's version is a small one held in the hand [8], and Chenchu singers also carried small jegantas [6]. The bell carried by the Ganta Jangams has a figure of Nandi, Siva's bull, at its crown [3]."
+    ],
+    "playing": [
+      "The gong is struck with a stick. Chenchu singers, coming in groups of three or four, each held a small jeganta and beat time on it with a stick while one sang the line and the others joined the refrain [6]. The Mukebarla Jangams strike a bronze jeganta with a long, thick stick called the nikoru pulla as they open their song with prayers to their chosen deities [5].",
+      "A Ganta Jangam rings his bell and blows a conch as he goes. He also moves a small stick round the bell to draw from it the sound of Om [3]."
+    ],
+    "cultural": [
+      "For the Vaishnava Dasaris of Anantapur district, the gong was one of five marks of the calling, with the conch, an iron lamp, a brass or copper alms vessel and a small image of Hanuman worn at the neck. The Dasari blew the conch to announce himself and struck the gong as he went his rounds [2]. Mikkilineni Radhakrishna Murthy likewise names the conch, jeganta, lamp stand, copper pot and Hanuman medal as the five signs of the singing mendicants called Dasaris [4].",
+      "The Ganta Jangams are named for the metal bell they carry [2]. Dressed with sacred ash and a long robe, they went from house to house quoting the sayings of Basaveswara, and households gave alms, seeing in the visitor Basaveswara himself [3].",
+      "Bell and conch also belong to death rites: when there is a death in the Mala, Madiga, tribal and other marginalised households they serve, Budige Jangams walk ahead of the body to the cremation ground blowing the conch and ringing the bell [9]."
+    ],
+    "usage": [
+      "Gangireddu performers, who lead decorated bulls from village to village, play a sruti pipe, a drum and a small bronze jeganta [8]. Early twentieth century records say they usually travelled in pairs, one with a drum and the other with a bell-metal gong [2].",
+      "The Veeramushtis, a Veerasaiva group, beg while sounding the deep-toned jeganta, the conch and the tappeta drum [7]. Performers known as jeganta bhagavatulu, along with Haridasus, were still singing devotional pleas in villages when Mikkilineni wrote [12].",
+      "The bell also served to rouse villagers or call them together. The Bala Santu performers of Rayalaseema and Telangana woke villagers with a bell before dawn as they went from house to house telling fortunes [10], and the Komma Dasari climbed a tree and rang a bell loudly to gather an audience for his songs [11]. In Rayalaseema, the Pichhukuntla storytellers at first used only a bell and a titti (bag drone) [13]."
+    ]
+  },
+  "traditions": [
+    "Dasari singing",
+    "Ganta Jangam alms rounds",
+    "Gangireddu",
+    "Bitro Nitro songs",
+    "Chenchu songs",
+    "Veeramushti alms rounds",
+    "Jeganta Bhagavatulu",
+    "Bala Santu",
+    "Komma Dasari",
+    "Funeral processions"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Metal gong (jeganta) or bell (ganta)"
+    },
+    {
+      "label": "Materials",
+      "value": "Bronze or bell-metal (gong)"
+    },
+    {
+      "label": "Played with",
+      "value": "A stick (gong); rung, or circled with a stick (bell)"
+    },
+    {
+      "label": "Often paired with",
+      "value": "Conch shell"
+    },
+    {
+      "label": "Heard from",
+      "value": "Dasaris, Jangams, Gangireddu performers"
+    }
+  ],
+  "images": [
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Gangireddula_vallu.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gangireddula_vallu.jpg",
+      "author": "Kalyan Kumar",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "shows": "A Gangireddu performer with his decorated animal, holding a small round metal gong"
+    },
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Jamgam_2.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Jamgam_2.JPG/1280px-Jamgam_2.JPG",
+      "author": "Bhaskaranaidu",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "shows": "A Jangam devara in Andhra Pradesh holding a small hand bell in one hand and a conch in the other"
+    },
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:D%C4%81saris.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/D%C4%81saris.jpg",
+      "author": "Edgar Thurston",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "shows": "Two Dasaris in an old plate from Castes and Tribes of Southern India; the man on the right holds a round gong with its beater",
+      "fit": "contain"
+    }
+  ],
+  "videos": [],
+  "audio": [],
+  "uncertain": [
+    "Gong and bell may deserve separate pages: jeganta is mostly the flat gong, ganta the cup-shaped bell with a clapper or handle. Brown's gloss covers both senses.",
+    "Spellings vary: jeganta (జేగంట), jaganta (జాగంట), cheganta (చేగంట), kanjeganta (కంజేగంట).",
+    "Image identifications are by eye: the Thurston plate does not say the two Dasaris are from the Telugu districts (Dasaris are also found in Tamil country), and the Commons description of the Gangireddu photo does not name the object in the man's hand.",
+    "The Dasari account in Thurston quotes a writer on Anantapur district; Thurston also notes that Dasaris with this full set of insignia were scarcely met with in Vizagapatam.",
+    "The accounts of Thurston (1909) and Mikkilineni (1992) are historical; current practice was not checked.",
+    "Mikkilineni also reports two gantas fixed on the Palnati ballad singers' paired drum (veerajodu); not included in the text."
+  ],
+  "sources": [
+    {
+      "title": "A Telugu-English Dictionary (1903), entry 'జేగంట' (jēgaṇṭa), p. 469",
+      "publisher": "Charles Philip Brown; Digital Dictionaries of South Asia, University of Chicago",
+      "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%9C%E0%B1%87%E0%B0%97%E0%B0%82%E0%B0%9F&searchhws=yes"
+    },
+    {
+      "title": "Castes and Tribes of Southern India, Vol. 2 (1909), entries on Dasari, Gangeddulu and Jangam",
+      "publisher": "Edgar Thurston and K. Rangachari; Project Gutenberg eBook 42992",
+      "url": "https://www.gutenberg.org/cache/epub/42992/pg42992.txt"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'గంట జంగాలు' (the Ganta Jangams)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%82%E0%B0%9F_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'గరుడ స్తంభం దాసరి' (the Garuda-stambham Dasaris)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%B0%E0%B1%81%E0%B0%A1_%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B0%82%E0%B0%AD%E0%B0%82_%E0%B0%A6%E0%B0%BE%E0%B0%B8%E0%B0%B0%E0%B0%BF"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ముకెబర్ల జంగాల బిట్రో నిట్రో పదాలు' (the Bitro Nitro songs of the Mukebarla Jangams)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B1%81%E0%B0%95%E0%B1%86%E0%B0%AC%E0%B0%B0%E0%B1%8D%E0%B0%B2_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2_%E0%B0%AC%E0%B0%BF%E0%B0%9F%E0%B1%8D%E0%B0%B0%E0%B1%8B_%E0%B0%A8%E0%B0%BF%E0%B0%9F%E0%B1%8D%E0%B0%B0%E0%B1%8B_%E0%B0%AA%E0%B0%A6%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'చెంచులు చెప్పే శ్రీరంగ నీతులు' (Chenchu songs)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%9A%E0%B1%86%E0%B0%82%E0%B0%9A%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B0%E0%B0%82%E0%B0%97_%E0%B0%A8%E0%B1%80%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'వీరశైవపు వీరముష్ఠి వారు' (the Veerasaiva Veeramushtis)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%B6%E0%B1%88%E0%B0%B5%E0%B0%AA%E0%B1%81_%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%AE%E0%B1%81%E0%B0%B7%E0%B1%8D%E0%B0%A0%E0%B0%BF_%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ముద్దుల యెద్దుల గంగిరెద్దాటలు' (Gangireddu bull performances)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2_%E0%B0%AF%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2_%E0%B0%97%E0%B0%82%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%BE%E0%B0%9F%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'బుడిగె వాయిద్యకారులే బుడిగె జంగాలు' (Budige Jangams)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'బాల సంతు వారు' (the Bala Santu performers)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B0%BE%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%A4%E0%B1%81_%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'కొమ్మాయి దాసుడే, కొమ్మదాసరి' (the Komma Dasari)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%95%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%BF_%E0%B0%A6%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%A1%E0%B1%87%2C_%E0%B0%95%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%A6%E0%B0%BE%E0%B0%B8%E0%B0%B0%E0%B0%BF"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'అక్షయంగా వెలుగొందిన యక్షగానం' (Yakshaganam)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%85%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B0%AF%E0%B0%82%E0%B0%97%E0%B0%BE_%E0%B0%B5%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%8A%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%A8_%E0%B0%AF%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B0%97%E0%B0%BE%E0%B0%A8%E0%B0%82"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (తెలుగువారి జానపద కళారూపాలు), chapter 'ఇంటింటా గోత్రాలు చెప్పే పిచ్చుకుంటులవారు' (the Pichhukuntla genealogists)",
+      "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University, Hyderabad, 1992 (digitised on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%87%E0%B0%82%E0%B0%9F%E0%B0%BF%E0%B0%82%E0%B0%9F%E0%B0%BE_%E0%B0%97%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%AA%E0%B0%BF%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B1%81%E0%B0%95%E0%B1%81%E0%B0%82%E0%B0%9F%E0%B1%81%E0%B0%B2%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B1%81"
+    }
+  ]
+}

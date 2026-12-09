@@ -1,0 +1,108 @@
+{
+  "id": "kiridi",
+  "nameEn": "Kiridi",
+  "nameTe": "కిరిడి",
+  "otherNames": [],
+  "category": "drum",
+  "classification": "Clay-bodied drum (membranophone), played with two sticks",
+  "regions": [
+    "Andhra"
+  ],
+  "communities": [
+    "Tribal communities of the Araku valley and Visakhapatnam agency"
+  ],
+  "summary": "A clay drum with a goat-skin head, played with two small sticks. It is one of the instruments that accompany the Dhimsa dance of the tribal communities of the Araku valley.",
+  "sections": {
+    "about": [
+      "The kiridi (కిరిడి) is a drum of the tribal ensemble that plays for the Dhimsa dance in the Araku valley and the surrounding agency area of north coastal Andhra Pradesh. Mikkilineni Radhakrishna Murthy names it among the distinctive traditional instruments of Dhimsa, and recent news reports list it in the same way. [2][3][4]",
+      "A 1968 Sangeet Natak Akademi publication on folk instruments also records \"Kiridi\" from Andhra, classed as a membranophone (a skin drum), in a list that its compilers warned was not fully verified. [5]"
+    ],
+    "construction": [
+      "M. A. Rauf's account of tribal instruments, reproduced by Mikkilineni, describes the kiridi as a drum made of clay with goat skin fitted over the top. [1]"
+    ],
+    "playing": [
+      "It is played with two small wooden sticks, following the tune of the mori, the wind instrument of the same ensemble. [1][6]",
+      "In the Dhimsa ensemble described by Mikkilineni it plays alongside the tundi, mori, tudumu and dappu, and pairs of horns (jodu kommu) are blown now and then to spur on the dancers. [2]"
+    ],
+    "cultural": [],
+    "usage": [
+      "Dhimsa is danced at the Chaitra festival (also called the festival of spears), at weddings and on other festival days, and visiting villages join one another to dance it. [2]",
+      "A 2026 report says the dance is performed mainly by women of the Porja tribe, with Bagata, Valmiki, Khond, Gadaba, Konda Dora, Mukha Dora, Kotia and other communities also taking part, to instruments including the dappu, mori, kiridi, tudumu and jodu kommu. [4]",
+      "In December 2024 the Deccan Chronicle reported on Dhimsa dancers who were seeking recognition as artists, and named the dappu, tudumu, mori, kiridi and jodukommu as the instruments that give the dance its rhythm. [3]"
+    ]
+  },
+  "traditions": [
+    "Dhimsa dance",
+    "Chaitra festival (itela panduga)",
+    "Tribal weddings"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Clay drum with a skin head"
+    },
+    {
+      "label": "Materials",
+      "value": "Clay body, goat skin"
+    },
+    {
+      "label": "Played with",
+      "value": "Two small wooden sticks"
+    },
+    {
+      "label": "Ensemble",
+      "value": "Dhimsa: mori, tudumu, dappu, horns"
+    },
+    {
+      "label": "Region",
+      "value": "Araku valley and Visakhapatnam agency, Andhra Pradesh"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Girijanula sangeeta vayidyalu' (గిరిజనుల సంగీత వాయిద్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Arakuloyalo, adimavasula nrityalu' (అరకులోయలో, ఆదిమవాసుల నృత్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%85%E0%B0%B0%E0%B0%95%E0%B1%81%E0%B0%B2%E0%B1%8B%E0%B0%AF%E0%B0%B2%E0%B1%8B%2C_%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Dhimsa dancers seek recognition as artists (2 December 2024)",
+      "publisher": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/dhimsa-dancers-seek-recognition-as-artists-1843171"
+    },
+    {
+      "title": "ధింసా నృత్యం… కాళ్ల చప్పుళ్లలో దాగిన గిరిజన సంస్కృతి (Dhimsa: tribal culture in the sound of footsteps), 1 August 2026",
+      "publisher": "The Federal Andhra Pradesh",
+      "url": "https://andhrapradesh.thefederal.com/news/dhimsa-dance-tribal-culture-hidden-in-the-sound-of-footsteps-252163"
+    },
+    {
+      "title": "Indian Folk Musical Instruments, K. S. Kothari (1968), list of folk musical instruments",
+      "publisher": "Sangeet Natak Akademi, New Delhi (scan on Internet Archive)",
+      "url": "https://archive.org/details/dli.ministry.25964"
+    },
+    {
+      "title": "Cultural Tourism",
+      "publisher": "Alluri Sitharama Raju District, Government of Andhra Pradesh",
+      "url": "https://allurisitharamaraju.ap.gov.in/cultural-tourism/"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    }
+  ],
+  "uncertain": [
+    "The physical description rests on one account (M. A. Rauf, as quoted by Mikkilineni). Its size, the shape of the body, and how the skin is fastened and tuned are not recorded in any source read.",
+    "Spelling varies in English: kiridi, and elsewhere kirindi or kidgi on popular websites. A 2024 Telugu article lists a 'కిద్ది' (kiddi) among instruments of Andhra tribes; it may be the same drum but this is not stated. [7]",
+    "A popular blog describes the Dhimsa ensemble as including 'a small clay kettledrum beaten with two cane sticks' without giving its name; it was not used here because it does not say that this is the kiridi.",
+    "Dhimsa is shared with the Koraput region of Odisha. Nothing on this page is taken from Odisha descriptions.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "rajanna-dolu",
+  "nameEn": "Rajanna Dolu (Shivamelam)",
+  "nameTe": "రాజన్న డోలు",
+  "otherNames": [
+    {
+      "en": "Shivamelam",
+      "te": "శివమేళం"
+    },
+    {
+      "en": "Chamallali Dolu",
+      "te": "చామల్లాలీ డోలు"
+    }
+  ],
+  "category": "drum",
+  "classification": "Membranophone: pair of round iron-framed drums played with sticks",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Rajannalu (Pooja Golla caste)"
+  ],
+  "summary": "A paired drum of Telangana played in praise of Shiva by the Rajannalu, who go from house to house with an image of Rajeshwara.",
+  "sections": {
+    "about": [
+      "The instrument played in praise of Shiva is called shivamelam, and also chamallali dolu. Those who play it while carrying the god Rajeshwara on their heads and seeking alms are called Rajannalu; they belong to the Pooja Golla caste [1]. Performances recorded by the Telangana government are labelled Rajanna dolu [2]."
+    ],
+    "construction": [
+      "The players make the instrument themselves. They take two round iron frames, cover one with goat skin and the other with deer skin, and tie the two together as a pair. The front is draped with a quilt stitched with designs in coloured cloth and mirrors [1]."
+    ],
+    "playing": [
+      "The two drums are played with two different sticks, one of tangedu wood and one called jana, which are bent to shape while green and tied with thread [1].",
+      "Thirty-three rhythmic patterns can be played on it, but at the time of writing (2006) only four were in use: pirla debba, majili debba, veerangam and eerlagiri debba [1]."
+    ],
+    "cultural": [
+      "Usually a husband and wife, or two men, set out together, one carrying the deity and the other drumming. They start before dawn, go from house to house and to the threshing floors at harvest time, receive grain and give blessings. They seek alms from people of all castes [1]."
+    ],
+    "usage": [
+      "The Rajannalu stay at least fifteen days in a village and visit the surrounding places, living in huts of date-palm matting outside the settlement [1]. Rajanna dolu artists also appeared at the Janapada Jathara folk festival at Ravindra Bharathi, Hyderabad, on 31 August 2019 [2]."
+    ]
+  },
+  "traditions": [
+    "Rajannalu alms rounds with the image of Rajeshwara",
+    "Rajanna dolu troupe performance at public festivals"
+  ],
+  "facts": [
+    {
+      "label": "State",
+      "value": "Telangana"
+    },
+    {
+      "label": "Form",
+      "value": "Two iron-framed drums tied as a pair"
+    },
+    {
+      "label": "Heads",
+      "value": "Goat skin and deer skin"
+    },
+    {
+      "label": "Played with",
+      "value": "Two sticks"
+    },
+    {
+      "label": "Played by",
+      "value": "Rajannalu (Pooja Golla)"
+    }
+  ],
+  "images": [
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_(2019).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_%282019%29.jpg/1280px-Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_%282019%29.jpg",
+      "author": "Department of Language and Culture, Government of Telangana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "shows": "A troupe with paired Rajanna dolu drums draped in brightly patterned, tasselled cloth"
+    },
+    {
+      "filePage": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_Artists_from_Hyderabad_01.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rajanna_Dolu_Artists_from_Hyderabad_01.jpg/1280px-Rajanna_Dolu_Artists_from_Hyderabad_01.jpg",
+      "author": "Department of Language and Culture, Government of Telangana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "shows": "Close view of players with paired drums and curved sticks"
+    }
+  ],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "N. Bhaktavatsala Reddy, \"తెలంగాణా కళారూపాలు - ఒక విహంగ వీక్షణం\" (TANA, 2006)",
+      "publisher": "AndhraBharati",
+      "url": "https://andhrabharati.com/vachana/vyAsamulu/tAnA06_cs_07.html"
+    },
+    {
+      "title": "Photograph record: Rajanna Dolu at Ravindra Bharathi in Janapada Jathara (2019)",
+      "publisher": "Department of Language and Culture, Government of Telangana, on Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rajanna_Dolu_at_Ravindra_Bharathi_in_Janapada_Jathara_(2019).jpg"
+    }
+  ],
+  "uncertain": [
+    "The identification of the photographed \"Rajanna dolu\" with the Shivamelam / chamallali dolu of Bhaktavatsala Reddy is the researcher's inference from the name (Rajannalu) and the matching pair of drums with mirrored quilt. No single source read states both names together.",
+    "The detailed description rests on one scholarly article; a second textual source was not found.",
+    "This is a different instrument from the barrel-shaped dolu on the published dolu page.",
+    "Synthetic heads appear to be used today (white heads in photographs), but no source says so; not stated on the page.",
+    "No suitable video was found."
+  ]
+}

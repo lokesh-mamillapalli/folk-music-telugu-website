@@ -1,0 +1,85 @@
+{
+  "id": "gujjidi",
+  "nameEn": "Gujjidi (Gujjadi Mogga)",
+  "nameTe": "గుజ్జిడి",
+  "otherNames": [
+    {
+      "en": "Gujjadi mogga",
+      "te": "గుజ్జడి మొగ్గ"
+    }
+  ],
+  "category": "idiophone",
+  "classification": "Stamped iron rattle-staff (idiophone)",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Gutti Koya"
+  ],
+  "summary": "A tall iron rod fitted with hollow iron \"buds\" holding pellets, which Gutti Koya women strike on the ground in time while they dance with the men's drums.",
+  "sections": {
+    "about": [
+      "The gujjidi (గుజ్జిడి), also called gujjadi mogga, is a metal rattle-staff of the Gutti Koyas, a branch of the Koya people. A 2024 article describes the Gutti Koyas as having migrated from Chhattisgarh and settled around Eturnagaram in Telangana, and names the gujjidi as one of their distinctive instruments. [2][1]"
+    ],
+    "construction": [
+      "It is an iron rod about as tall as the woman who holds it. The top of the rod is formed into a knob with three small iron spokes, on which hang cast-iron \"buds\" (mogga) with iron balls inside them; eight buds are fitted. [1]"
+    ],
+    "playing": [
+      "The women hold the rod and strike it on the ground at intervals, in rhythm, so that the buds sound. [1]"
+    ],
+    "cultural": [],
+    "usage": [
+      "It is used in a dance performed by men and women together. The men circle while playing the dolu koyya, a wooden drum slung from the neck, and the women keep time to it with the gujjidi. [1]"
+    ]
+  },
+  "traditions": [
+    "Gutti Koya dance"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Iron rattle-staff"
+    },
+    {
+      "label": "Materials",
+      "value": "Iron rod, cast-iron buds with iron pellets"
+    },
+    {
+      "label": "Played by",
+      "value": "Women"
+    },
+    {
+      "label": "Played with",
+      "value": "Struck on the ground"
+    },
+    {
+      "label": "Goes with",
+      "value": "Dolu koyya drum"
+    },
+    {
+      "label": "Community",
+      "value": "Gutti Koya"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    }
+  ],
+  "uncertain": [
+    "The detailed description comes from one source (Kusuma Reddy, 2023); the 2024 article confirms only the name and the community. [1][2]",
+    "Spellings vary even within the sources: గుజ్జిడి, గుజ్జడి మొగ్గ, గుజ్జుడి మొగ్గ.",
+    "The instrument comes with a community that migrated from Chhattisgarh; it may be better known there. No Chhattisgarh information has been used.",
+    "Whether Gutti Koya settlements in Andhra Pradesh use it was not checked. No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

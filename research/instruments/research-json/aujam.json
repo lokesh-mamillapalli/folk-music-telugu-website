@@ -1,0 +1,105 @@
+{
+  "id": "aujam",
+  "nameEn": "Aujam",
+  "nameTe": "ఔజం",
+  "otherNames": [
+    {
+      "en": "Abzem (Furer-Haimendorf's spelling)",
+      "te": ""
+    }
+  ],
+  "category": "drum",
+  "classification": "Large hourglass-shaped, two-headed wooden drum (membranophone), struck by hand on one head",
+  "regions": [
+    "Telangana",
+    "Andhra"
+  ],
+  "communities": [
+    "Konda Reddi"
+  ],
+  "summary": "A long hourglass drum of the Konda Reddi people of the Godavari hills, carved from a single block of wood, slung from the shoulder and beaten with the hand on one head at festivals, dances and rituals.",
+  "sections": {
+    "about": [
+      "The aujam (ఔజం) is a large hourglass-shaped skin drum of the Konda Reddis, who live in the hills along the Godavari. K. Kusuma Reddy describes it as a big drum shaped like a damaru, and a Telangana field article counts it as an instrument special to this tribe and a mark of its identity. [2][3]",
+      "The anthropologist Christoph von Furer-Haimendorf, who studied the Reddis in the 1940s, recorded what appears to be the same drum as the hour-glass drum 'abzem', one of two kinds of wooden, two-headed drum that the Reddis had. A 1968 Sangeet Natak Akademi list also records 'Abzem' from Andhra. [1][4]"
+    ],
+    "construction": [
+      "Haimendorf describes a shell hollowed from a single block of Gmelina arborea wood, narrowing to a cylinder at the waist, which was sometimes decorated with carved mouldings. The average shell was about 110 cm long, with heads about 24 cm across. Heads of deer, nilgai or goat skin were stretched on bamboo hoops and laced from end to end with cords, braced by small bamboo bridges. [1]",
+      "Kusuma Reddy's more recent account says a Konda Reddi priest makes the drum with great devotion from jackfruit wood, carving it about three feet long, wide and round at both ends and narrow in the middle. A ring of seven short sticks is bound round the middle with fibre, skin is fixed on both ends with twelve holes, and seven small lumps of wax are stuck where the hand strikes, to make the sound louder. [2]"
+    ],
+    "playing": [
+      "The drum is carried on a cord over the shoulder, held at a slant, and played on the lower head with the palm and fingers of one hand. Kusuma Reddy likewise notes that it is played on one side only. [1][2]",
+      "At a night dance that Haimendorf watched, the men with hourglass drums struck the lower head with the right palm at each step, while others played the cylindrical drum with a stick and hand. [1]"
+    ],
+    "cultural": [
+      "Making a drum was a ritual act. Haimendorf wrote that drums were the only Reddi instruments made with a ritual: after hollowing the shell and before stretching the skins, the maker killed a chicken, bored a hole in the shell with a red-hot iron and poured a little blood inside, asking that the drum might have a loud voice. This applied to both Reddi drums. [1]",
+      "According to Kusuma Reddy, only men play the aujam. [2]"
+    ],
+    "usage": [
+      "It is played at the great annual feasts and the dancing that follows them, and in dances and ritual offerings to deities (kolupulu). Its sound is said to carry a great distance. [1][2]",
+      "Kusuma Reddy writes about the Konda Reddis living on the borders of Khammam district in Telangana; in the 1940s the tribe was divided between Hyderabad State and the East Godavari Agency of Madras Presidency. A 2024 article lists the aujam among tribal instruments that are now close to disappearing. [2][1][3]"
+    ]
+  },
+  "traditions": [
+    "Konda Reddi annual feasts and dances",
+    "Konda Reddi ritual offerings (kolupulu)"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Hourglass drum, two heads, one played"
+    },
+    {
+      "label": "Wood",
+      "value": "Gmelina arborea (1940s account) or jackfruit (2023 account)"
+    },
+    {
+      "label": "Heads",
+      "value": "Deer, nilgai or goat skin"
+    },
+    {
+      "label": "Played with",
+      "value": "Palm and fingers of one hand"
+    },
+    {
+      "label": "Made by",
+      "value": "A Konda Reddi priest (2023 account)"
+    },
+    {
+      "label": "Community",
+      "value": "Konda Reddi"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "The Reddis of the Bison Hills: A Study in Acculturation, Christoph von Furer-Haimendorf (1945)",
+      "publisher": "Macmillan, London (scan on Internet Archive)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.77283"
+    },
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    },
+    {
+      "title": "Indian Folk Musical Instruments, K. S. Kothari (1968), list of folk musical instruments",
+      "publisher": "Sangeet Natak Akademi, New Delhi (scan on Internet Archive)",
+      "url": "https://archive.org/details/dli.ministry.25964"
+    }
+  ],
+  "uncertain": [
+    "The identification of Haimendorf's 'abzem' with the 'ఔజం' of the Telugu sources rests on the matching name, community, hourglass shape and one-sided playing; no source states the equivalence outright.",
+    "The wood differs between accounts: Gmelina arborea (1945) and jackfruit (2023). Both are reported above.",
+    "Haimendorf's measurements and chicken-blood ritual date from the 1940s; whether the ritual is still practised was not confirmed.",
+    "The scanned text gives an implausibly small waist circumference, probably an OCR error, so it is not quoted.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

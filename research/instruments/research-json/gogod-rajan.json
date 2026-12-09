@@ -1,0 +1,85 @@
+{
+  "id": "gogod-rajan",
+  "nameEn": "Gogod-rajan",
+  "nameTe": "గోగోడ్-రాజన్",
+  "otherNames": [],
+  "category": "string",
+  "classification": "Two-stringed bowed fiddle with a coconut-shell resonator (chordophone)",
+  "regions": [
+    "Andhra"
+  ],
+  "communities": [
+    "Savara"
+  ],
+  "summary": "A small two-stringed fiddle of the Savara people of Srikakulam district, with a coconut-shell body covered in lizard skin, a bamboo neck and a bow.",
+  "sections": {
+    "about": [
+      "The gogod-rajan (గోగోడ్-రాజన్) is a bowed string instrument used by the Savaras of Srikakulam district in north coastal Andhra Pradesh. The description comes from M. A. Rauf, writing on tribal musical instruments, as reproduced by Mikkilineni Radhakrishna Murthy. [1]",
+      "A 1968 Sangeet Natak Akademi publication also records the name \"Gog-od-rajan\" under Andhra, in a list that its compilers warned was not fully verified. [2]",
+      "The Savaras (Saoras) also live across the state border in Odisha, where a case study of a tribal development agency, published by Odisha State Open University, names \"Gogerajan\" as one of the string instruments of the Lanjia Saoras. That is a record from Odisha. [3]"
+    ],
+    "construction": [
+      "An ordinary coconut shell serves as the sound box, with lizard skin stretched tight over it. One end of a bamboo stick 12 to 16 inches long is fixed to the shell with a nail, and the other end carries two pegs that can be turned. [1]",
+      "A thin piece of wood is placed on the sound box as a bridge, and two strings run over it to the pegs. Turning the pegs tightens the strings. [1]"
+    ],
+    "playing": [
+      "The fiddle is played with a bow made in the shape of an archery bow. [1]"
+    ],
+    "cultural": [],
+    "usage": [
+      "It is described as a musical instrument of the Savaras of Srikakulam district. [1]"
+    ]
+  },
+  "traditions": [
+    "Savara music"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Bowed fiddle"
+    },
+    {
+      "label": "Strings",
+      "value": "Two"
+    },
+    {
+      "label": "Resonator",
+      "value": "Coconut shell covered with lizard skin"
+    },
+    {
+      "label": "Neck",
+      "value": "Bamboo, 12 to 16 inches"
+    },
+    {
+      "label": "Community",
+      "value": "Savara, Srikakulam district"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Girijanula sangeeta vayidyalu' (గిరిజనుల సంగీత వాయిద్యాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Indian Folk Musical Instruments, K. S. Kothari (1968), list of folk musical instruments",
+      "publisher": "Sangeet Natak Akademi, New Delhi (scan on Internet Archive)",
+      "url": "https://archive.org/details/dli.ministry.25964"
+    },
+    {
+      "title": "Case study: Schemes of ITDA Parlakhemundi (section on Saora culture; Odisha)",
+      "publisher": "Odisha State Open University (e-resources)",
+      "url": "http://osou.ac.in/eresources/Case-study-Schemes-of-ITDA-Parlakhemundi.pdf"
+    }
+  ],
+  "uncertain": [
+    "Everything about construction and playing comes from a single account (Rauf, quoted by Mikkilineni, 1992).",
+    "The 1968 Sangeet Natak Akademi list marks the instrument with the code for membranophone, which does not fit a two-stringed fiddle; the list itself warns that classifications may be wrong. [2]",
+    "Spellings vary: గోగోడ్ - రాజన్, Gog-od-rajan, Gogerajan. Whether the Odisha Gogerajan is exactly the same instrument was not established.",
+    "Srikakulam district has since been reorganised; the Savara hill areas the source refers to may now fall partly in Parvathipuram Manyam district. No source read confirms current use.",
+    "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
+  ]
+}

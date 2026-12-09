@@ -1,0 +1,112 @@
+{
+  "id": "damarukam",
+  "nameEn": "Damarukam",
+  "nameTe": "డమరుకం",
+  "otherNames": [
+    {
+      "en": "Damaru",
+      "te": "ఢమరుకం"
+    },
+    {
+      "en": "Damaruvu",
+      "te": "డమరువు"
+    }
+  ],
+  "category": "drum",
+  "classification": "Membranophone: small hourglass drum",
+  "regions": [
+    "Andhra",
+    "Telangana"
+  ],
+  "communities": [
+    "Goravayyalu (Kuruva / Kuruma community)",
+    "Oggu katha performers"
+  ],
+  "summary": "The small hourglass drum which Goravayya devotees of Mallanna hold in the right hand, with a flute in the left, as they sing, dance and seek alms, chiefly in Rayalaseema.",
+  "sections": {
+    "about": [
+      "Damarukam is the Telugu name for a small drum shaped like an hourglass [5]. In folk performance it is closely identified with the Goravayyalu, Shaiva devotees from the Kuruva community who dress in black woollen blankets and bearskin headgear [1][2][4].",
+      "In their legend, Shiva took the form of Mailara to kill the demons Mani and Malla, wearing the very costume the Goravayyas wear today, with a damarukam in his right hand [2]."
+    ],
+    "construction": [],
+    "playing": [
+      "A Goravayya holds the damarukam in the right hand and a flute in the left [1][3][4]. Telugu Wikipedia says the left hand formerly held a bell, for which the flute is now used [2].",
+      "Mikkilineni writes that while singing, the damarukam is played on one side only, with four fingers, and that the performers do not sing while they dance. Following Krishna Reddy, he renders its sound in syllables such as \"budabudda bud\" [1]. The dancers sound the damarukam and flute as they move round in circles in even numbers [1]."
+    ],
+    "cultural": [
+      "By custom the eldest or youngest son of a Kuruva family becomes a Goravayya. The boy is initiated by a guru or ganachari, with gurus based at Gattu Mallayya hill in Kurnool district [1][2]; after receiving a string of cowries he is given woollen clothes, the damarukam, a bag of turmeric powder (bandaru) and a bell [2].",
+      "Goravayyas gather at Dasara to sing and dance for Mallanna [1]. In the oggu seva, they circle vessels of milk, curd and fruit sounding the damarukam and bell, bark like dogs and drink from the vessels as dogs do [2]. Going from house to house, they bless families and apply bandaru [1]."
+    ],
+    "usage": [
+      "The tradition is reported from Anantapur [1] and Kurnool districts, and also from Kadapa and Chittoor [2]. Telugu Wikipedia, citing a 2005 newspaper report, says the number of Goravayyas in Chittoor district had fallen from about forty to nine [2]. A Telangana examination-preparation site also describes Goravayya dancers with a dhamarukam at the Inavolu and Komaravelli Mallanna temples, naming both Golla and Kuruma performers [6].",
+      "The damarukam is also heard elsewhere: Mikkilineni says Oggu katha tellers open by invoking Ganga with the dolu, the veeranam and the damarukam [7]."
+    ]
+  },
+  "traditions": [
+    "Goravayyala nrityam (Gorava dance)",
+    "Oggu seva",
+    "Oggu katha (opening invocation)"
+  ],
+  "facts": [
+    {
+      "label": "Shape",
+      "value": "Small hourglass"
+    },
+    {
+      "label": "Held in",
+      "value": "Right hand (Goravayyas), with a flute in the left"
+    },
+    {
+      "label": "Played by",
+      "value": "Goravayyalu of the Kuruva community"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"సీమవాసుల గొరవయ్యల నృత్యం\"",
+      "publisher": "Telugu University; text on Telugu Wikisource",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B8%E0%B1%80%E0%B0%AE%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%97%E0%B1%8A%E0%B0%B0%E0%B0%B5%E0%B0%AF%E0%B1%8D%E0%B0%AF%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82"
+    },
+    {
+      "title": "గొరవయ్యలు",
+      "publisher": "Telugu Wikipedia",
+      "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%8A%E0%B0%B0%E0%B0%B5%E0%B0%AF%E0%B1%8D%E0%B0%AF%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Goravayyalu",
+      "publisher": "webindia123",
+      "url": "https://www.webindia123.com/andhra/art/art4.htm"
+    },
+    {
+      "title": "Dance: Janapada Nrtya",
+      "publisher": "Andhra Cultural Portal",
+      "url": "http://andhraportal.org/dance-janapada-nrtya/"
+    },
+    {
+      "title": "C. P. Brown, A Telugu-English Dictionary (1903), entry డమరుకము",
+      "publisher": "Digital South Asia Library, University of Chicago",
+      "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%A1%E0%B0%AE%E0%B0%B0%E0%B1%81%E0%B0%95%E0%B0%AE%E0%B1%81&searchhws=yes&matchtype=exact"
+    },
+    {
+      "title": "Telangana Tribal and Folk Dances",
+      "publisher": "KP IAS Academy",
+      "url": "https://kpiasacademy.com/telangana-tribal-folk-dances/"
+    },
+    {
+      "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"బగ్గు గొల్లల ఒగ్గు కథలు\"",
+      "publisher": "Telugu University; text on Telugu Wikisource",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B1%81_%E0%B0%97%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%B2_%E0%B0%92%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B1%81_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "No source read describes the materials or dimensions of the Goravayya damarukam, so the construction section is empty.",
+    "The Telangana usage rests on a coaching-institute site and should be confirmed.",
+    "In Rayalaseema, Goravayyas are called oggappalu; whether their drum is ever itself called oggu (the site has a separate oggu page) was not established.",
+    "The budabukka is also described as a small damarukam; it has its own page.",
+    "A YouTube video \"Goravayyalu - Gorava Natyam Dedicated to Lord Shiva\" (V6 News Telugu, https://www.youtube.com/watch?v=cc9FcrIRufI) was not listed because the title does not mention the drum and it was not watched.",
+    "No free-licensed image of an Andhra or Telangana Goravayya damarukam was found (the Commons Gorava photo is from Karnataka)."
+  ]
+}

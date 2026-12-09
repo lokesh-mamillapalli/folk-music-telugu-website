@@ -330,7 +330,7 @@ def song_fields(p, extra_notes=True, admin=False):
           </label>
           <label>
             <span class="label-row">Category <span class="req">required</span></span>
-            <input id="{p}-category" list="{p}-category-options" type="text" maxlength="80" placeholder="e.g. Work Songs" required />
+            <input id="{p}-category" list="{p}-category-options" type="text" maxlength="80" placeholder="e.g. Work &amp; Farming" required />
             <datalist id="{p}-category-options"></datalist>
           </label>
           <label>

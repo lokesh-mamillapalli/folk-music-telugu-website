@@ -72,7 +72,7 @@ for name in os.listdir(SRC):
 assert set(audio_by_num) == set(csv_by_num), (set(csv_by_num) - set(audio_by_num), set(audio_by_num) - set(csv_by_num))
 
 # ---- 4. write output folder, mirroring andhra-songs/ ----
-# Keep values added after the first build (Telugu titles, artist/album/year research).
+# Keep values added after the first build (Telugu titles, merged categories, artist/album/year research).
 previous = {}
 if os.path.exists(f"{OUT}/songs.csv"):
     previous = {r["no"]: r for r in csv.DictReader(open(f"{OUT}/songs.csv", encoding="utf-8-sig"))}
@@ -102,7 +102,7 @@ for num in sorted(csv_by_num):
         "no": no,
         "titleTe": previous.get(no, {}).get("titleTe", ""),
         "titleEn": row["Song Name"].strip(),
-        "category": row["Genre"].strip(),
+        "category": previous.get(no, {}).get("category") or row["Genre"].strip(),
         "artist": previous.get(no, {}).get("artist", ""),
         "album": previous.get(no, {}).get("album", ""),
         "year": previous.get(no, {}).get("year", ""),

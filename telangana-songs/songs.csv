@@ -1,7 +1,7 @@
 ﻿no,titleTe,titleEn,category,artist,album,year,sourceUrl,audioFile,originalAudioFile,lyricsLines,transliterationLines
-001,ఆకు పచ్చ చందమామ,Aaku Pacha Chanda,Work & Farming,Kousalya,,,https://archive.org/details/arrjp-t/Aaku+Pacha+Chanda.mp3,001.mp3,1_Aaku Pacha Chanda.mp3,8,8
+001,ఆకు పచ్చ చందమామ,Aaku Pacha Chanda,Work & Farming,,,,https://archive.org/details/arrjp-t/Aaku+Pacha+Chanda.mp3,001.mp3,1_Aaku Pacha Chanda.mp3,8,8
 002,అమ్మ తెలంగాణమా,Amma Telanganama,Protest & Social Issues,Gaddar,,,https://archive.org/details/arrjp-t/Amma+Telanganama.mp3,002.mp3,2_Amma Telanganama.mp3,26,26
-003,అసైదులా హారతి,Asaidula Haarati,Protest & Social Issues,Kodari Sreenu,,,https://archive.org/details/arrjp-t/Asaidula+Haarati.mp3,003.mp3,3_Asaidula Haarati.mp3,19,19
+003,అసైదులా హారతి,Asaidula Haarati,Protest & Social Issues,,,,https://archive.org/details/arrjp-t/Asaidula+Haarati.mp3,003.mp3,3_Asaidula Haarati.mp3,19,19
 004,ఎర్ర జెండా,Erra Jenda,Protest & Social Issues,,,,https://archive.org/details/arrjp-t/Erra+Jenda.mp3,004.mp3,4_Erra Jenda.mp3,20,20
 005,మందులోడా ఓరి,Manduloda Ori,Love & Romance,,,,https://archive.org/details/arrjp-t/Manduloda+Ori.mp3,005.mp3,5_Manduloda Ori.mp3,17,17
 006,ఓ పెండ్లామా నా పెండ్లామా,O Pinlama Naa Penlama,Family & Women's Life,,,,https://archive.org/details/arrjp-t/O-pinlama-naa-penlama.mp3,006.mp3,6_O Pinlama Naa Penlama.mp3,14,14
@@ -9,8 +9,8 @@
 008,సాసు హమారా,Saasu Hamara,Family & Women's Life,Booda Paramesh,,,https://archive.org/details/arrjp-t/Saasu+Hamara.mp3,008.mp3,8_Saasu Hamara.mp3,13,14
 009,సందులున్న గిరక,Sandulunna Giraka,Love & Romance,,,,https://archive.org/details/arrjp-t/Sandulunna+Giraka.mp3,009.mp3,9_Sandulunna Giraka.mp3,11,11
 010,సరోజ నీ పలుకే,Saroja Nee Paluke,Love & Romance,,,,https://archive.org/details/arrjp-t/Saroja+Nee+Paluke.mp3,010.mp3,10_Saroja Nee Paluke.mp3,5,5
-011,వీర కిశోర వీర కిశోర,Veera Kishora Veera Kishora,Laments & Elegies,Vimalakka,,,https://archive.org/details/arrjp-t/Veera+Kishora+Veera+Kishora+-+Vimalakka+Songs+Telangana+Folk+Songs+New+Telugu+Folk+Songs.mp3,011.mp3,11_Veera Kishora Veera Kishora.mp3,6,6
-012,అందాల దేవికి గర్భం,Andala Deviki Garbam,Family & Women's Life,"Matla Tirupathi, Ramadevi, Aruna, Venu",,,https://archive.org/details/arrjp-t/andala_deviki_garbam_telangana_folk_songs.mp3,012.mp3,12_Andala Deviki Garbam.mp3,10,10
+011,వీర కిశోర వీర కిశోర,Veera Kishora Veera Kishora,Laments & Elegies,,,,https://archive.org/details/arrjp-t/Veera+Kishora+Veera+Kishora+-+Vimalakka+Songs+Telangana+Folk+Songs+New+Telugu+Folk+Songs.mp3,011.mp3,11_Veera Kishora Veera Kishora.mp3,6,6
+012,అందాల దేవికి గర్భం,Andala Deviki Garbam,Family & Women's Life,,,,https://archive.org/details/arrjp-t/andala_deviki_garbam_telangana_folk_songs.mp3,012.mp3,12_Andala Deviki Garbam.mp3,10,10
 013,అత్తా ఓ అత్తా,Atha O Atha,Family & Women's Life,Ramadevi,,,https://archive.org/details/arrjp-t/atha_o_atha_folk_songs.mp3,013.mp3,13_Atha O Atha.mp3,9,9
 014,అత్తా ఓ అత్తా నీ బిడ్డ,Atta Oo Atta Nee Bidda,Family & Women's Life,,,,https://archive.org/details/arrjp-t/atta_oo_atta_nee_bidda_telangana_folk_songs.mp3,014.mp3,14_Atta Oo Atta Nee Bidda.mp3,16,16
 015,అత్తరు సాయబో రా రా,Attaru Saibo Raaraa Popular,Love & Romance,Jadala Ramesh,,,https://archive.org/details/arrjp-t/attaru_saibo_raaraa_popular_telangana_folk_song.mp3,015.mp3,15_Attaru Saibo Raaraa Popular.mp3,5,5
@@ -23,7 +23,7 @@
 022,కల్లు తాగి కల్లు తాగి కలుసుకుంటివా,Kallu Tagi Kallu Tagi Kalusukuntiva,Family & Women's Life,,,,https://archive.org/details/arrjp-t/kallu_tagi_kallu_tagi_kalusukuntiva_telangana_folk_song.mp3,022.mp3,22_Kallu Tagi Kallu Tagi Kalusukuntiva.mp3,5,5
 023,కొమ్మలల్లో కోయిలమ్మ,Kommalallo Koilamma,Love & Romance,Gidde Ram Narsaiah,,,https://archive.org/details/arrjp-t/kommalallo_koilamma_telangana_folk_song.mp3,023.mp3,23_Kommalallo Koilamma.mp3,4,4
 024,మేనమామ కూతురా,Menamama Kuthura Most,Love & Romance,,,,https://archive.org/details/arrjp-t/menamama_kuthura_most_popular_folk_song.mp3,024.mp3,24_Menamama Kuthura Most.mp3,5,5
-025,నా అందం చూడో బావయ్యో,Na Andam Chudo Bavayyo,Love & Romance,Ramadevi,,,https://archive.org/details/arrjp-t/na_andam_chudo_bavayyo_telangana_folk_song.mp3,025.mp3,25_Na Andam Chudo Bavayyo.mp3,5,5
+025,నా అందం చూడో బావయ్యో,Na Andam Chudo Bavayyo,Love & Romance,,,,https://archive.org/details/arrjp-t/na_andam_chudo_bavayyo_telangana_folk_song.mp3,025.mp3,25_Na Andam Chudo Bavayyo.mp3,5,5
 026,నన్ను కొట్టకురో తిట్టకురో,Nanu Kottakuro Thittakuro,Family & Women's Life,,,,https://archive.org/details/arrjp-t/nanu_kottakuro_thittakuro_popular_telugu_folk_song.mp3,026.mp3,26_Nanu Kottakuro Thittakuro.mp3,5,5
 027,నాయి దొరో నా చిన్ని దొర రాజిరెడ్డీ,Nayi Dhoro Na Chinni Dhora Raji Reddy,Laments & Elegies,,,,https://archive.org/details/arrjp-t/nayi_dhoro_na_chinni_dhora_raji_reddy_song_telangana_folk_song.mp3,027.mp3,27_Nayi Dhoro Na Chinni Dhora Raji Reddy.mp3,1,1
 028,రంగమ్మ మంగమ్మ,Rangamma Mangamma,Love & Romance,,,,https://archive.org/details/arrjp-t/rangamma_mangamma.mp3,028.mp3,28_Rangamma Mangamma.mp3,6,6
@@ -31,7 +31,7 @@
 030,రేగుర్తి తాళ్ళల్ల అవుదుర్తి తాళ్ళల్ల,Regurthi Thallala Avudurthi Duet Telu Vijaya Telangana,Comedy & Satire,Telu Vijaya,,,https://archive.org/details/arrjp-t/regurthi_thallala_avudurthi_duet_folk_songs_telu_vijaya_telangana_song.mp3,030.mp3,30_Regurthi Thallala Avudurthi Duet Telu Vijaya Telangana.mp3,8,8
 031,సారా సారమ్మ సారా,Sara Saramma Sara Popular,Comedy & Satire,Gidde Ram Narsaiah,,,https://archive.org/details/arrjp-t/sara_saramma_sara_popular_telangana_folk_song.mp3,031.mp3,31_Sara Saramma Sara Popular.mp3,5,5
 032,సిన్నంగ పోయేటి ఓ వదినే,Sinnamgapoyeti O Vadhinae Most,Family & Women's Life,,,,https://archive.org/details/arrjp-t/sinnamgapoyeti_o_vadhinae_most_popular_folk_song.mp3,032.mp3,32_Sinnamgapoyeti O Vadhinae Most.mp3,4,4
-033,తెల్ల చీర తెల్ల రైక,Tella Cheera Tella Raika,Family & Women's Life,"Jangi Reddy, Sunitha",,,https://archive.org/details/arrjp-t/tella_cheera_tella_raika_popular_telugu_folk_song.mp3,033.mp3,33_Tella Cheera Tella Raika.mp3,3,3
+033,తెల్ల చీర తెల్ల రైక,Tella Cheera Tella Raika,Family & Women's Life,Jangi Reddy,,,https://archive.org/details/arrjp-t/tella_cheera_tella_raika_popular_telugu_folk_song.mp3,033.mp3,33_Tella Cheera Tella Raika.mp3,3,3
 034,ఏడికే పిల్లా రజిత,Yadike Pilla Rajitha,Love & Romance,"Vadlakonda Anil Kumar, Swarna",,,https://archive.org/details/arrjp-t/yadike_pilla_rajitha_telugu_folk_video_song.mp3,034.mp3,34_Yadike Pilla Rajitha.mp3,17,17
 035,ఎగిలివారంగ తయారై,Yegilli Baranga Thayyarai,Family & Women's Life,Vadlakonda Anil Kumar,,,https://archive.org/details/arrjp-t/yegilli_baranga_thayyarai_telangana_folk_song.mp3,035.mp3,35_Yegilli Baranga Thayyarai.mp3,15,15
 036,ఏమంటు చెప్పనే ఏరువాక,Emantu Cheppane Eruvaaka,Work & Farming,Chinthala Yadagiri,,,https://youtu.be/8bAZiKzWxoo,036.mp3,36_Emantu Cheppane Eruvaaka.mp3,6,6
@@ -42,24 +42,24 @@
 041,పచ్చని మా పల్లెటూరు,Pachani Maa Palleturu,Village & Daily Life,Chinthala Yadagiri,,,https://youtu.be/8bAZiKzWxoo,041.mp3,41_Pachani Maa Palleturu.mp3,5,5
 042,ఎంత చెప్పినా తీరు రైతన్న వ్యధలు,Entha Cheppina Theeru Raithanna Vyadhalu,Work & Farming,Chinthala Yadagiri,,,https://youtu.be/8bAZiKzWxoo,042.mp3,42_Entha Cheppina Theeru Raithanna Vyadhalu.mp3,5,5
 043,కర్రు ఊడిపోయింది,Karru Oodipoyindi,Work & Farming,Chinthala Yadagiri,,,https://youtu.be/8bAZiKzWxoo,043.mp3,43_Karru Oodipoyindi.mp3,5,5
-044,సిగురు సింతల్ల మీద,Siguru Sinthalla Meedha,Village & Daily Life,Lahari,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,044.mp3,44_Siguru Sinthalla Meedha.mp3,5,5
-045,బంతి పూల దండ,Banthi Puvvula Dhanda,Love & Romance,"Shekpally Narsimlu, Varam",SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,045.mp3,45_Banthi Puvvula Dhanda.mp3,5,5
-046,పాకాల చెరువెనకారో,Paakala Cheruvu Venakaaro,Village & Daily Life,"Mallika, Gajwel Venu",SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,046.mp3,46_Paakala Cheruvu Venakaaro.mp3,5,5
-047,డబల్ డబల్ అంగిలోనికి,Dabal Dabal Angiloniki,Love & Romance,Lahari,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,047.mp3,47_Dabal Dabal Angiloniki.mp3,9,9
-048,గిర్రా గిర్రా బండి,Girra Girra Bandi,Love & Romance,"Gajwel Swami, Nagalaxmi",SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,048.mp3,48_Girra Girra Bandi.mp3,6,6
-049,ఆత్రంగా పోతున్నవ్ ఏ ఊరు,Aathranga Pothunnav Ye Ooru,Love & Romance,"Gajwel Venu, Janaki",SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,049.mp3,49_Aathranga Pothunnav Ye Ooru.mp3,17,17
+044,సిగురు సింతల్ల మీద,Siguru Sinthalla Meedha,Village & Daily Life,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,044.mp3,44_Siguru Sinthalla Meedha.mp3,5,5
+045,బంతి పూల దండ,Banthi Puvvula Dhanda,Love & Romance,Varam,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,045.mp3,45_Banthi Puvvula Dhanda.mp3,5,5
+046,పాకాల చెరువెనకారో,Paakala Cheruvu Venakaaro,Village & Daily Life,Gajwel Venu,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,046.mp3,46_Paakala Cheruvu Venakaaro.mp3,5,5
+047,డబల్ డబల్ అంగిలోనికి,Dabal Dabal Angiloniki,Love & Romance,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,047.mp3,47_Dabal Dabal Angiloniki.mp3,9,9
+048,గిర్రా గిర్రా బండి,Girra Girra Bandi,Love & Romance,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,048.mp3,48_Girra Girra Bandi.mp3,6,6
+049,ఆత్రంగా పోతున్నవ్ ఏ ఊరు,Aathranga Pothunnav Ye Ooru,Love & Romance,Gajwel Venu,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,049.mp3,49_Aathranga Pothunnav Ye Ooru.mp3,17,17
 050,రింగు రింగు యెంటికలయ్య,Ringu Ringu Yentikalayya,Love & Romance,Prabha,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,050.mp3,50_Ringu Ringu Yentikalayya.mp3,9,9
 051,యాపర్ల జాపర్ల సాయిలన్నా,Yaparla Japarla Sailanna,Comedy & Satire,Prabha,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,051.mp3,51_Yaparla Japarla Sailanna.mp3,6,6
-052,ఎన్నడు రానోడు బావొచ్చినాడో,Yennadu Raanodu Baavochinaado,Love & Romance,Mallika,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,052.mp3,52_Yennadu Raanodu Baavochinaado.mp3,6,6
-053,ఏమి పనులు వస్తాయి,Yemi Panulu Vasthaayi,Family & Women's Life,Shaikpally Narsimulu,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,053.mp3,53_Yemi Panulu Vasthaayi.mp3,6,6
-054,మారదే మారదే,Maaradhe Maaradhe,Love & Romance,B. Mahipal,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,054.mp3,54_Maaradhe Maaradhe.mp3,7,7
-055,గున్న గున్న మావుల్లో,Gunna Gunna Maavulla,Love & Romance,Thejashvini,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,055.mp3,55_Gunna Gunna Maavulla.mp3,3,4
-056,రవ్వ రవ్వలయ్య,Rava Reevalayya,Devotional & Mythology,Yellamma,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,056.mp3,56_Rava Reevalayya.mp3,5,5
+052,ఎన్నడు రానోడు బావొచ్చినాడో,Yennadu Raanodu Baavochinaado,Love & Romance,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,052.mp3,52_Yennadu Raanodu Baavochinaado.mp3,6,6
+053,ఏమి పనులు వస్తాయి,Yemi Panulu Vasthaayi,Family & Women's Life,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,053.mp3,53_Yemi Panulu Vasthaayi.mp3,6,6
+054,మారదే మారదే,Maaradhe Maaradhe,Love & Romance,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,054.mp3,54_Maaradhe Maaradhe.mp3,7,7
+055,గున్న గున్న మావుల్లో,Gunna Gunna Maavulla,Love & Romance,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,055.mp3,55_Gunna Gunna Maavulla.mp3,3,4
+056,రవ్వ రవ్వలయ్య,Rava Reevalayya,Devotional & Mythology,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,056.mp3,56_Rava Reevalayya.mp3,5,5
 057,బిలబిలాల వాసన,Bilabilaala Vaasana,Love & Romance,Prabha,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,057.mp3,57_Bilabilaala Vaasana.mp3,5,5
-058,ఓరి నాగా,Ori Naaga,Devotional & Mythology,Santhoshamma,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,058.mp3,58_Ori Naaga.mp3,5,5
-059,సిక్కుడు నీవెంత సిగ్గారి,Sikkudu Neeventha Siggaari,Love & Romance,Rojaramani,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,059.mp3,59_Sikkudu Neeventha Siggaari.mp3,5,5
+058,ఓరి నాగా,Ori Naaga,Devotional & Mythology,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,058.mp3,58_Ori Naaga.mp3,5,5
+059,సిక్కుడు నీవెంత సిగ్గారి,Sikkudu Neeventha Siggaari,Love & Romance,,SUPERHIT Telangana Folk Songs,2021,https://www.jiosaavn.com/album/superhit-telangana-folk-songs/XndyqWwlRZE_,059.mp3,59_Sikkudu Neeventha Siggaari.mp3,5,5
 060,అడవిలోన తిరిగేటి,Aadavilona Tirigeti,Laments & Elegies,Gaddam Ramesh,,,https://www.youtube.com/watch?v=W3HgYK2pUEs,060.mp3,60_Aadavilona Tirigeti.mp3,4,4
-061,ఇల్లిడిసి వెళ్ళిపోతున్నా,Illidisi Yellipottunna,Protest & Social Issues,Garjana,,,https://www.youtube.com/watch?v=W3HgYK2pUEs,061.mp3,61_Illidisi Yellipottunna.mp3,4,8
+061,ఇల్లిడిసి వెళ్ళిపోతున్నా,Illidisi Yellipottunna,Protest & Social Issues,,,,https://www.youtube.com/watch?v=W3HgYK2pUEs,061.mp3,61_Illidisi Yellipottunna.mp3,4,8
 062,ముద్దుల బావయ్యో,Muddula Bavayyo,Protest & Social Issues,"S. V. Mallik Teja, Swarna",,,https://www.youtube.com/watch?v=W3HgYK2pUEs,062.mp3,62_Muddula Bavayyo.mp3,10,27
 063,నా అరటాకులంటి,Na Aratakulanti,Protest & Social Issues,Swarna,,,https://www.youtube.com/watch?v=W3HgYK2pUEs,063.mp3,63_Na Aratakulanti.mp3,6,28
 064,వడగండ్ల వాన నిన్ను,Vadagandla Vana Ninnu,Work & Farming,Akunuri Devaiah,,,https://www.youtube.com/watch?v=W3HgYK2pUEs,064.mp3,64_Vadagandla Vana Ninnu.mp3,4,4
@@ -70,27 +70,27 @@
 069,పంచ భూతాలు చూపని,Pancha Bhoothalu Chupani,Protest & Social Issues,,,,https://www.youtube.com/watch?v=g7Ke6DTFr6E,069.mp3,69_Pancha Bhoothalu Chupani.mp3,6,6
 070,రతనాల కొడుకా రారా,Ratanala Koduka Raara,Laments & Elegies,,,,https://www.youtube.com/watch?v=g7Ke6DTFr6E,070.mp3,70_Ratanala Koduka Raara.mp3,32,24
 071,సెల్ ఫోన్ వచ్చిందో,Cellphone Vachindo,Comedy & Satire,,,,https://www.youtube.com/watch?v=g7Ke6DTFr6E,071.mp3,71_Cellphone Vachindo.mp3,6,6
-072,జాంపండు పిల్లో,Jampandu Pillo,Love & Romance,Sarangapani,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,072.mp3,72_Jampandu Pillo.mp3,11,11
-073,కల్లు ముంత,Kallu Muntha,Comedy & Satire,Sarangapani,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,073.mp3,73_Kallu Muntha.mp3,9,9
-074,రేలా రే,Rela Re,Festival & Swing Songs,Prasad,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,074.mp3,74_Rela Re.mp3,8,8
-075,లాలగూడ లంబాడోళ్ళ,Lalaguda Lambadola,Love & Romance,Susheela.B,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,075.mp3,75_Lalaguda Lambadola.mp3,9,9
-076,సెట సెట,Seta Seta,Love & Romance,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,076.mp3,76_Seta Seta.mp3,13,13
-077,బొట్ల బొట్ల,Botla Botla,Love & Romance,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,077.mp3,77_Botla Botla.mp3,7,7
-078,వయ్యారి భామ రో,Vayyari Bama Ro,Love & Romance,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,078.mp3,78_Vayyari Bama Ro.mp3,11,11
-079,ఎన్నియలో,Yeniyallo,Laments & Elegies,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,079.mp3,79_Yeniyallo.mp3,4,4
-080,బాపనోళ్ళ పిల్ల,Bapanolla Pilla,Love & Romance,Sujatha,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,080.mp3,80_Bapanolla Pilla.mp3,4,4
-081,పోరు బందరు,Poru Bandaru,Love & Romance,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,081.mp3,81_Poru Bandaru.mp3,5,5
-082,అందరికి అమ్మ,Andariki Amma,Devotional & Mythology,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,082.mp3,82_Andariki Amma.mp3,10,10
-083,గజ్జెలెడ్ల బండి,Gajala Edla Bandi,Love & Romance,Balu,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,083.mp3,83_Gajala Edla Bandi.mp3,8,8
-084,పంట సేను,Panta Senu,Love & Romance,Sarangapani,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,084.mp3,84_Panta Senu.mp3,7,7
+072,జాంపండు పిల్లో,Jampandu Pillo,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,072.mp3,72_Jampandu Pillo.mp3,11,11
+073,కల్లు ముంత,Kallu Muntha,Comedy & Satire,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,073.mp3,73_Kallu Muntha.mp3,9,9
+074,రేలా రే,Rela Re,Festival & Swing Songs,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,074.mp3,74_Rela Re.mp3,8,8
+075,లాలగూడ లంబాడోళ్ళ,Lalaguda Lambadola,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,075.mp3,75_Lalaguda Lambadola.mp3,9,9
+076,సెట సెట,Seta Seta,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,076.mp3,76_Seta Seta.mp3,13,13
+077,బొట్ల బొట్ల,Botla Botla,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,077.mp3,77_Botla Botla.mp3,7,7
+078,వయ్యారి భామ రో,Vayyari Bama Ro,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,078.mp3,78_Vayyari Bama Ro.mp3,11,11
+079,ఎన్నియలో,Yeniyallo,Laments & Elegies,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,079.mp3,79_Yeniyallo.mp3,4,4
+080,బాపనోళ్ళ పిల్ల,Bapanolla Pilla,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,080.mp3,80_Bapanolla Pilla.mp3,4,4
+081,పోరు బందరు,Poru Bandaru,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,081.mp3,81_Poru Bandaru.mp3,5,5
+082,అందరికి అమ్మ,Andariki Amma,Devotional & Mythology,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,082.mp3,82_Andariki Amma.mp3,10,10
+083,గజ్జెలెడ్ల బండి,Gajala Edla Bandi,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,083.mp3,83_Gajala Edla Bandi.mp3,8,8
+084,పంట సేను,Panta Senu,Love & Romance,,Old Is Gold Janapada Geethalu,2010,https://www.jiosaavn.com/album/old-is-gold-janapada-gee thalu/5mHz3qTEp8g_,084.mp3,84_Panta Senu.mp3,7,7
 085,ఎల్లు ఎల్లు ఎల్లమ్మ,Yellu Yellu Yellamma,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,085.mp3,85_Yellu Yellu Yellamma.mp3,5,5
 086,లష్కర్ల వెలసిన ఓ రాణీ,Laskarlo Velasina O Rani,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,086.mp3,86_Laskarlo Velasina O Rani.mp3,5,5
-087,గుభ గుభ గుగ్గిలాలు,Gubha Gubha Guggilalu,Devotional & Mythology,Shankar,,,https://www.youtube.com/watch?v=2_EXzhBse28,087.mp3,87_Gubha Gubha Guggilalu.mp3,4,4
+087,గుభ గుభ గుగ్గిలాలు,Gubha Gubha Guggilalu,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,087.mp3,87_Gubha Gubha Guggilalu.mp3,4,4
 088,బోర బండ మీద,Bora Banda Meedha,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,088.mp3,88_Bora Banda Meedha.mp3,4,4
 089,పోదాం పదే జాతరో,Podam Pade Jatharo,Festival & Swing Songs,D. Sarangapani,,,https://www.youtube.com/watch?v=2_EXzhBse28,089.mp3,89_Podam Pade Jatharo.mp3,5,5
-090,ఎదురులేని దేవతవమ్మా,Eduruleni Devathavamma,Devotional & Mythology,"Shankar, Ramesh",,,https://www.youtube.com/watch?v=2_EXzhBse28,090.mp3,90_Eduruleni Devathavamma.mp3,4,4
-091,అమ్మ రావే దేవి రావే,Amma Rave Devi Rave,Devotional & Mythology,Ramesh,,,https://www.youtube.com/watch?v=2_EXzhBse28,091.mp3,91_Amma Rave Devi Rave.mp3,18,18
-092,దండాలు దండాలు,Dandalu Dandalu,Devotional & Mythology,"Ramesh, Ramu",,,https://www.youtube.com/watch?v=2_EXzhBse28,092.mp3,92_Dandalu Dandalu.mp3,5,5
+090,ఎదురులేని దేవతవమ్మా,Eduruleni Devathavamma,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,090.mp3,90_Eduruleni Devathavamma.mp3,4,4
+091,అమ్మ రావే దేవి రావే,Amma Rave Devi Rave,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,091.mp3,91_Amma Rave Devi Rave.mp3,18,18
+092,దండాలు దండాలు,Dandalu Dandalu,Devotional & Mythology,,,,https://www.youtube.com/watch?v=2_EXzhBse28,092.mp3,92_Dandalu Dandalu.mp3,5,5
 093,చలో విజయగీతి,Chalo Vijayageeti,Protest & Social Issues,Vimalakka,Vimalakka Hits,2023,https://music.apple.com/us/album/vimalakka-hits/1717043510,093.mp3,93_Chalo Vijayageeti.mp3,10,10
 094,జై జై తెలంగాణ చలో,Jai Jai Telangana Chalo,Protest & Social Issues,Vimalakka,Vimalakka Hits,2023,https://music.apple.com/us/album/vimalakka-hits/1717043510,094.mp3,94_Jai Jai Telangana Chalo.mp3,10,10
 095,మొగులుపై ఎన్నెలా,Mogulupai Vennela,Protest & Social Issues,Vimalakka,Vimalakka Hits,2023,https://music.apple.com/us/album/vimalakka-hits/1717043510,095.mp3,95_Mogulupai Vennela.mp3,6,6

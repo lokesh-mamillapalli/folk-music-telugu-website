@@ -91,6 +91,7 @@
 
 [data-region="Andhra"] { --region: var(--andhra); --region-soft: var(--andhra-soft); }
 [data-region="Telangana"] { --region: var(--telangana); --region-soft: var(--telangana-soft); }
+[data-region="Both"] { --region: var(--primary); --region-soft: color-mix(in srgb, var(--primary) 12%, transparent); }
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -564,6 +565,19 @@ sup.cite + sup.cite { margin-left: 0.05em; }
 /* Pattern cards with example lists */
 .feature-grid--examples { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 @media (max-width: 860px) { .feature-grid--examples { grid-template-columns: 1fr; } }
+.pattern-index, .pattern-group { grid-column: 1 / -1; }
+.pattern-index { display: grid; gap: 0.6rem; }
+.pattern-index__row { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0.4rem 1rem; align-items: baseline; }
+.pattern-index__row > span { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.pattern-index__row > div { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.pattern-index a {
+  padding: 0.3rem 0.75rem; border-radius: 999px; border: 1px solid var(--line-strong); font-size: 0.84rem; color: var(--ink);
+  text-decoration: none;
+}
+.pattern-index a:hover { border-color: var(--region); color: var(--region); }
+.pattern-group { margin-top: 1.2rem; font-size: 1.3rem; }
+.feature-grid--examples .feature { scroll-margin-top: 90px; }
+@media (max-width: 600px) { .pattern-index__row { grid-template-columns: 1fr; } }
 .example-head {
   display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.4rem; padding-bottom: 0.35rem;
   border-bottom: 1px solid var(--line); font-size: 0.72rem !important; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3) !important;
@@ -579,7 +593,15 @@ sup.cite + sup.cite { margin-left: 0.05em; }
 .example__forms .arrow { color: var(--ink-3); font-family: var(--font-body); font-size: 0.8rem; }
 .example__roman { font-style: italic; font-size: 0.85rem; color: var(--ink-2); grid-column: 1; }
 .example__meaning { grid-column: 2; grid-row: 1; font-size: 0.9rem; color: var(--ink); }
-.example .song-refs { grid-column: 2; grid-row: 2 / span 2; }
+.example .song-refs { grid-column: 2; grid-row: 2; }
+.example__line {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.6rem; margin-top: 0.25rem;
+  padding: 0.15rem 0 0.15rem 0.7rem; border-left: 2px solid color-mix(in srgb, var(--region, var(--primary)) 45%, transparent);
+}
+.example__line [lang="te"] { font-family: var(--font-te); font-size: 0.93rem; color: var(--ink-2); }
+.example__line mark { background: var(--region-soft); color: var(--ink); font-weight: 600; border-radius: 3px; padding: 0 0.1em; }
+.example__from { font-size: 0.75rem; color: var(--ink-3); }
+.example__from::before { content: "— "; }
 @media (max-width: 520px) {
   .example { grid-template-columns: 1fr; }
   .example__meaning, .example .song-refs, .example__roman { grid-column: 1; grid-row: auto; }
@@ -617,6 +639,14 @@ sup.cite + sup.cite { margin-left: 0.05em; }
 .vocab-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
 .vocab-group { display: flex; align-items: center; gap: 0.6rem; font-size: 1.1rem; margin: 2rem 0 0.9rem; }
 .vocab-group:first-child { margin-top: 0; }
+.vocab-index { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.6rem; }
+.vocab-index a {
+  display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.75rem; border-radius: 999px;
+  border: 1px solid var(--line-strong); font-size: 0.84rem; color: var(--ink); text-decoration: none;
+}
+.vocab-index a span { font-size: 0.74rem; font-weight: 600; color: var(--region); }
+.vocab-index a:hover { border-color: var(--region); color: var(--region); }
+.vocab-index + .vocab-group { margin-top: 0; }
 .vocab-group .count { font: 600 0.75rem/1 var(--font-body); color: var(--region); background: var(--region-soft); padding: 0.3rem 0.55rem; border-radius: 999px; }
 .vocab { display: flex; flex-direction: column; padding: 18px 20px; border-radius: var(--radius); background: var(--bg-elev); border: 1px solid var(--line); border-top: 3px solid var(--region, var(--primary)); }
 .vocab__word { font-family: var(--font-te-display); font-size: 1.45rem; font-weight: 600; color: var(--ink); line-height: 1.45; }

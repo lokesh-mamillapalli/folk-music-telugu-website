@@ -1,6 +1,7 @@
 """Render the home page's language sections from language.json.
 
-Every example and vocabulary word is linked to the songs whose lyrics contain it. Songs are read from
+Every example and vocabulary word is linked to the songs whose lyrics contain it, and each pattern example
+quotes the line it was found in, cut straight from the lyrics file. Songs are read from
 andhra-songs/ and telangana-songs/ (songs.csv + lyrics/NNN.txt) and given the same slugs that
 scripts/import-songs.js gives them in the database, so the links open the right song page.
 
@@ -21,11 +22,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = Path(__file__).resolve().parent / "language.json"
-REGION_LABEL = {"Andhra": "Andhra Pradesh", "Telangana": "Telangana"}
+REGION_LABEL = {"Andhra": "Andhra Pradesh", "Telangana": "Telangana", "Both": "Both regions"}
 FOLDERS = (("Andhra", "andhra-songs"), ("Telangana", "telangana-songs"))
 TOKEN = re.compile(r"[ఀ-౿‌‍]+")
 SHOW_SONGS = 3      # song links shown before "+N more"
-SHOW_EXAMPLES = 5   # examples shown on a pattern card before "Show all"
+SHOW_EXAMPLES = 3   # examples shown on a pattern card before "Show all"
+QUOTE_WORDS = 3     # words quoted on each side of an example
+# Speaker labels, stage directions and pauses end a quotable stretch of a lyric line.
+BREAK = re.compile(r'[():\[\]{}|/<>?!"“”]|\.{2,}|…|\s[-–—]\s')
+LETTER = "\u0c00-\u0c7f\u200c\u200d"
 
 
 def esc(value):
@@ -38,6 +43,44 @@ def slugify(value):
 
 def word_id(region, te):
     return "w-{}-{}".format(region[0].lower(), "-".join(TOKEN.findall(te)))
+
+
+def phrase_re(pattern):
+    """A pattern that may span several words, matched only on whole words."""
+    return re.compile("(?<![{0}])(?:{1})(?![{0}])".format(LETTER, pattern))
+
+
+def matchers(item):
+    """Functions that return the (start, end) of the item's word or phrase in a stretch of text, or None."""
+    words = [re.compile(p) for p in item.get("match", []) if p]
+    phrases = [phrase_re(p) for p in item.get("phrase", []) if p]
+    found = []
+    if words:
+        found.append(lambda text: next((m.span() for m in TOKEN.finditer(text) if any(w.fullmatch(m.group()) for w in words)), None))
+    found.extend((lambda r: lambda text: (lambda m: m.span() if m else None)(r.search(text)))(r) for r in phrases)
+    return found
+
+
+def quote(lines, item):
+    """(before, match, after) from the first line that has the item, preferring one with some context."""
+    best = None
+    for line in lines:
+        for part in BREAK.split(line):
+            for find in matchers(item):
+                span = find(part)
+                if not span:
+                    continue
+                before = part[:span[0]].split()[-QUOTE_WORDS:]
+                after = part[span[1]:].split()[:QUOTE_WORDS]
+                found = (" ".join(before).lstrip(",.;- "), part[span[0]:span[1]], " ".join(after).rstrip(",.;- "))
+                # Keep the spacing around the match as it is in the lyrics.
+                glue_before = " " if found[0] and part[:span[0]].endswith(" ") else ""
+                glue_after = " " if found[2] and part[span[1]:].startswith(" ") else ""
+                found = (found[0] + glue_before, found[1], glue_after + found[2])
+                if len(before) + len(after) >= 2:
+                    return found
+                best = best or found
+    return best
 
 
 def load_songs():
@@ -65,6 +108,7 @@ def load_songs():
                 "key": region[0] + no, "region": region, "no": no, "slug": slug,
                 "titleEn": row["titleEn"], "titleTe": row["titleTe"],
                 "tokens": set(TOKEN.findall(lyrics)),
+                "lines": [line.strip() for line in lyrics.splitlines() if line.strip()],
             }
     return songs
 
@@ -83,8 +127,11 @@ class Renderer:
         if item.get("songs"):
             keys = list(item["songs"])
         else:
-            patterns = [re.compile(p) for p in item.get("match", []) if p]
-            keys = [k for k, s in self.songs.items() if any(p.fullmatch(t) for p in patterns for t in s["tokens"])]
+            words = [re.compile(p) for p in item.get("match", []) if p]
+            phrases = [phrase_re(p) for p in item.get("phrase", []) if p]
+            keys = [k for k, s in self.songs.items()
+                    if any(w.fullmatch(t) for w in words for t in s["tokens"])
+                    or any(p.search(line) for p in phrases for line in s["lines"])]
         missing = [k for k in keys if k not in self.songs]
         if missing:
             raise SystemExit("language.json: unknown song(s) {} for {}".format(missing, item.get("te") or item.get("folk")))
@@ -127,25 +174,67 @@ class Renderer:
         return "\n".join("            " + item for item in items)
 
     # ------------------------------------------------------------ patterns
+    def quote_html(self, example, keys):
+        """The line the example comes from: from the song named in "quote", else the first that has it."""
+        item = example if example.get("match") or example.get("phrase") else {"match": [re.escape(example["folk"])]}
+        wanted = [example["quote"]] if example.get("quote") else keys
+        # A line with the headword exactly as shown beats one with a longer form of it.
+        exact = {"phrase": [re.escape(example["folk"])]}
+        for wanted_item in (exact, {**item, "match": example["quote_match"]} if example.get("quote_match") else item):
+            for key in wanted:
+                found = quote(self.songs[key]["lines"], wanted_item)
+                if found:
+                    before, word, after = found
+                    return ('<span class="example__line"><span lang="te">{}<mark>{}</mark>{}</span>'
+                            '<span class="example__from">{}</span></span>').format(
+                        esc(before), esc(word), esc(after), esc(self.songs[key]["titleEn"]))
+        if example.get("quote"):
+            raise SystemExit("language.json: {} is not in song {}".format(example["folk"], example["quote"]))
+        return ""
+
     def example_row(self, example, region):
         songs = [] if example.get("speech") else self.find_songs(example, region)
         if songs:
             where = self.song_list(songs)
-        else:
+            line = self.quote_html(example, songs)
+        elif example.get("speech"):
             where = '<span class="song-refs song-refs--none">Everyday speech</span>'
+            line = ""
+        else:
+            raise SystemExit("language.json: no song has {}".format(example["folk"]))
+        std = ""
+        if example.get("std"):
+            std = '<span class="arrow" aria-hidden="true">←</span><s lang="te">{}</s>'.format(esc(example["std"]))
         return """
               <li class="example">
-                <span class="example__forms"><b lang="te">{folk}</b><span class="arrow" aria-hidden="true">←</span><s lang="te">{std}</s></span>
+                <span class="example__forms"><b lang="te">{folk}</b>{std}</span>
                 <span class="example__roman">{roman}</span>
                 <span class="example__meaning">{meaning}</span>
                 {where}
-              </li>""".format(folk=esc(example["folk"]), std=esc(example["std"]), roman=esc(example["roman"]),
-                              meaning=esc(example["meaning"]), where=where)
+                {line}
+              </li>""".format(folk=esc(example["folk"]), std=std, roman=esc(example["roman"]),
+                              meaning=esc(example["meaning"]), where=where, line=line)
+
+    def pattern_index(self):
+        """Jump links to every card, one row per group."""
+        groups = {}
+        for pattern in self.data["patterns"]:
+            groups.setdefault(pattern["group"], []).append(pattern)
+        rows = []
+        for group, patterns in groups.items():
+            links = "".join('<a href="#pattern-{}" data-region="{}">{}</a>'.format(p["id"], p["region"], esc(p["name"])) for p in patterns)
+            rows.append('\n            <div class="pattern-index__row"><span>{}</span><div>{}</div></div>'.format(esc(group), links))
+        return '\n          <nav class="pattern-index" aria-label="All {} patterns">{}\n          </nav>'.format(
+            len(self.data["patterns"]), "".join(rows))
 
     def patterns_html(self):
-        cards = []
+        cards = [self.pattern_index()]
+        group = None
         for pattern in self.data["patterns"]:
             region = pattern["region"]
+            if pattern["group"] != group:
+                group = pattern["group"]
+                cards.append('\n          <h3 class="pattern-group">{}</h3>'.format(esc(group)))
             rows = [self.example_row(e, region) for e in pattern["examples"]]
             shown, rest = rows[:SHOW_EXAMPLES], rows[SHOW_EXAMPLES:]
             more = ""
@@ -162,11 +251,12 @@ class Renderer:
             <span class="region-tag">{label}</span>
             <h3>{name}</h3>
             <p>{summary}{cites}</p>
-            <p class="example-head"><span>Folk form ← standard Telugu</span><span>{n} examples</span></p>
+            <p class="example-head"><span>{head}</span><span>{n} examples</span></p>
             <ul class="example-list">{shown}
             </ul>{more}
           </article>""".format(region=region, id=pattern["id"], label=REGION_LABEL[region], name=esc(pattern["name"]),
-                                summary=pattern["summary"], cites=cites, n=len(rows), shown="".join(shown), more=more))
+                                summary=pattern["summary"], cites=cites,
+                                head=esc(pattern.get("head", "Folk form ← standard Telugu")), n=len(rows), shown="".join(shown), more=more))
         return "".join(cards)
 
     # ------------------------------------------------------------ vocabulary
@@ -197,9 +287,11 @@ class Renderer:
 {cards}
           </div>""".format(gid=gid, name=esc(group["group"]), n=len(group["words"]), cards=cards))
             hidden = "" if region == "Andhra" else " hidden"
+            jump = "".join('<a href="#{}">{} <span>{}</span></a>'.format(g["id"], esc(g["group"]), len(g["words"])) for g in groups)
             panels.append("""        <div class="vocab-panel" data-vocab-panel="{region}" data-region="{region}"{hidden}>
+          <nav class="vocab-index" aria-label="{label} word groups">{jump}</nav>
 {parts}
-        </div>""".format(region=region, hidden=hidden, parts="\n".join(parts)))
+        </div>""".format(region=region, hidden=hidden, label=esc(REGION_LABEL[region]), jump=jump, parts="\n".join(parts)))
         return "\n\n".join(panels)
 
     def vocab_toggle(self):

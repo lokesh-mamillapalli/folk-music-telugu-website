@@ -26,6 +26,10 @@
       return;
     }
     let visible = 0;
+    const index = panel.querySelector(".vocab-index");
+    if (index) {
+      index.hidden = Boolean(query);
+    }
     panel.querySelectorAll(".vocab-grid").forEach((grid) => {
       let inGroup = 0;
       grid.querySelectorAll(".vocab").forEach((card) => {

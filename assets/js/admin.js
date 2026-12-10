@@ -234,9 +234,9 @@
       return;
     }
     await removeSong(songId);
+    resetForm();
     formMessage.textContent = "Song deleted.";
     formMessage.style.color = "#166534";
-    resetForm();
     await renderSongList();
   });
 

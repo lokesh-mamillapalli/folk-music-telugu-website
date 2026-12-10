@@ -122,7 +122,7 @@ def footer(prefix, current=""):
         <h4>The project</h4>
         <p class="project-title">Folk Music of Andhra Pradesh and Telangana: A Linguistic, Musical, and Cultural Study</p>
         <p class="project-title"><a href="{prefix}women/index.html">Women’s Voices in Telugu Folk Music: A Linguistic, Cultural and Musical Study</a></p>
-        <p>Y. Suneetha Reddy · Prof. T. K. Saroja</p>
+        <p>Prof. T. K. Saroja</p>
       </div>
     </div>
     <div class="container footer-bottom">

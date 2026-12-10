@@ -128,8 +128,8 @@ live site.
 
 ## Women's songs
 
-**Women's Songs** (`women/index.html`) presents the study *Women's Voices in Telugu Folk Music* by
-Y. Suneetha Reddy, guided by Prof. T. K. Saroja: fourteen kinds of women's song, each with the songs the
+**Women's Songs** (`women/index.html`) presents the study *Women's Voices in Telugu Folk Music*,
+guided by Prof. T. K. Saroja: fourteen kinds of women's song, each with the songs the
 study analyses (Telugu lyrics, transliteration, meaning, how it is sung and why it matters), the songs
 in this archive that belong to it, the musical features, the scholarship, the study's findings and a
 linked source list.

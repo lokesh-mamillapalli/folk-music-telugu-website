@@ -1,6 +1,6 @@
 """Render the Women's Songs page (women/index.html) from women.json.
 
-The page follows the study "Women's Voices in Telugu Folk Music" (Y. Suneetha Reddy, guided by
+The page follows the study "Women's Voices in Telugu Folk Music" (guided by
 Prof. T. K. Saroja). Songs already in the archive are linked by key ("A007", "T013"), using the same
 slugs as the rest of the site (see language.load_songs).
 

@@ -1195,6 +1195,240 @@
     ]
   },
   {
+    "id": "dhakli",
+    "nameEn": "Dhakli",
+    "nameTe": "ఢక్కి",
+    "otherNames": [
+      {
+        "en": "Dhakki",
+        "te": "ఢక్కి"
+      },
+      {
+        "en": "Dakki",
+        "te": "డక్కి"
+      }
+    ],
+    "category": "drum",
+    "classification": "Two-headed hourglass drum (membranophone), played on one head",
+    "regions": [
+      "Telangana"
+    ],
+    "communities": [
+      "Thoti",
+      "Pardhan"
+    ],
+    "summary": "A wooden hourglass drum, shaped like Shiva's damaru but larger, that is the special instrument of the Thoti bards of the Gonds in northern Telangana. It is played on one side to accompany their songs.",
+    "sections": {
+      "about": [
+        "The dhakli is a drum shaped like an hourglass: wide at both ends and narrow at the waist. Telugu accounts write its name as dhakki or dakki (ఢక్కి, డక్కి). K. Kusuma Reddy's book on the tribes of Telangana names it as the instrument that belongs especially to the Thoti people. [1]",
+        "The Thotis are the musicians of the Gonds. They perform the same services for them as the Pardhan bards do, and are paid for it. Along with this drum they play the kikri fiddle, the dolu, the pepre pipe and the kinnera. [1]",
+        "The name dakki is also used in Telugu for a different drum, the pot-shaped gummeta of the Burrakatha storytellers. [4]"
+      ],
+      "construction": [
+        "Kusuma Reddy describes it as having the shape of a damaru but a larger size, slim in the middle and thick towards both ends, with skin stretched over each end. [1]",
+        "The heads are thin. According to Dr. Basani Suresh, the Thotis and Pardhans cover instruments such as the kikri and the dakki with a thin skin taken from a goat or a cow. [2]"
+      ],
+      "playing": [
+        "Although it has two heads, it is played on one side only. It accompanies songs that are sung to the kikri and the kinnera. [1]",
+        "Playing it well takes skill, and Kusuma Reddy reports that fewer people now have it. [1]"
+      ],
+      "usage": [
+        "The dakki also supports the kikri, a fiddle the Gonds prize highly, together with two kinds of pipe, the sannayi and the pepre. The Pardhans, who are priests of the Gonds, play the kikri at rituals, weddings and festivals. [1]",
+        "A 2025 study of the Thotis of Adilabad district says that they sing Gond history at the yearly jataras and perform at marriages and funerals. It records that they still play the kikri and a drum it calls the dumru (damaru), but that the men now play these instruments at Gond festivals and funerals far less than before. [3]"
+      ]
+    },
+    "traditions": [
+      "Thoti storytelling and song",
+      "Gond jataras",
+      "Gond weddings and funerals"
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Hourglass drum, two heads, one played"
+      },
+      {
+        "label": "Heads",
+        "value": "Thin goat or cow skin"
+      },
+      {
+        "label": "Played with",
+        "value": "Kikri and kinnera songs; also the sannayi and pepre pipes"
+      },
+      {
+        "label": "Community",
+        "value": "Thoti (with the Pardhan, bards of the Gonds)"
+      },
+      {
+        "label": "Region",
+        "value": "Adilabad, northern Telangana"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+        "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+      },
+      {
+        "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+        "publisher": "Deccanland magazine",
+        "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+      },
+      {
+        "title": "Investigating the Lost Adivasi Sustainable Culture: The Fascinating Case of the Thoti Adivasi Community in the Adilabad District, Dr. S. Kannan (2025)",
+        "publisher": "International Journal of Environmental Sciences, vol. 11, no. 8s",
+        "url": "https://theaspd.com/index.php/ijes/article/download/844/588/1656"
+      },
+      {
+        "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Budige vayidyakarule Budige Jangalu' (బుడిగె వాయిద్యకారులే బుడిగె జంగాలు)",
+        "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+      }
+    ],
+    "uncertain": [
+      "'Dhakli' is the name the project gave with the photo. No source read uses that spelling; the page matches it to the Thoti dhakki/dakki by the similar name and the hourglass shape. Please confirm with whoever lent or played the drum, including which community they belong to.",
+      "The 2025 study calls the Thoti drum 'dumru'. That it is the same drum as Kusuma Reddy's dhakki is an inference.",
+      "No source read describes the cord lacing or a striking stick, so the page says nothing about them beyond the photo description.",
+      "A brass vessel is visible behind the drum in the project photo. It was not identified."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/dhakli.jpg",
+        "shows": "A small wooden hourglass drum laced with cords, held in one hand, with a red stick tied to the lacing",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "dhulki",
+    "nameEn": "Dhulki",
+    "nameTe": "డోల్కి",
+    "otherNames": [
+      {
+        "en": "Dholki",
+        "te": "ఢోల్కీ"
+      },
+      {
+        "en": "Dulki",
+        "te": "డుల్కి"
+      }
+    ],
+    "category": "drum",
+    "classification": "Long two-headed hand drum (membranophone)",
+    "regions": [
+      "Telangana"
+    ],
+    "communities": [
+      "Kolam",
+      "Andh",
+      "Pardhan",
+      "Gond"
+    ],
+    "summary": "A long two-headed drum slung from the neck and played with the hands or thin sticks, used in processions and dances. In Telangana it is played by the Kolam, Andh, Pardhan and Gond communities.",
+    "sections": {
+      "about": [
+        "The dhulki (డోల్కి, also written dholki or dulki) is a two-headed drum. K. Kusuma Reddy compares it to the mridangam and calls it a small dolu. It is the drum known in north India as the dholak, and in old times it was called dolika. [1]",
+        "A museum description of the dholki says it resembles the dholak but has a longer and slimmer body. [3]"
+      ],
+      "construction": [
+        "Both ends are covered with skin. Kusuma Reddy describes a body that is wider in the middle and narrower towards the ends. [1]",
+        "A dholki from India in the Koizumi Memorial Archives in Tokyo has a barrel-shaped body cut from a single piece of wood, 53.5 cm long, with goat-skin heads 13 cm and 20 cm across, both tuned by tension cords. [4]",
+        "The dholki is often narrower than the dholak and carries a black tuning paste (syahi), like that of the tabla, on its higher-pitched head. [5]",
+        "Writing about Telangana's tribal drums, including the dholak, Dr. Basani Suresh says that a paste called oggam is put on one side so that the two heads do not sound alike and the drum gives a deep, booming note. [2]"
+      ],
+      "playing": [
+        "The player ties it round the neck with a cord and beats it with the hands or with thin sticks. Its sound is softer than the mridangam's. [1]",
+        "It can also be hung level from the shoulders and played standing or sitting. [4]"
+      ],
+      "usage": [
+        "It is used mostly in processions, and folk and tribal performers play it for dancing. [1]",
+        "Among the tribes of Telangana, Kusuma Reddy names it as a special instrument of the Kolams. The Andhs and Pardhans play it too, and so do the Gonds. [1]",
+        "In the Adilabad area, the Andhs sing the story of Khandoba in Marathi to the accompaniment of the chondka, manjira, dappu, dholak and cymbals. [2]",
+        "The dholak also appears elsewhere in Telugu folk performance. It is one of the main instruments of the Pandari bhajana, a devotional dance that came from Maharashtra [6], and men of the Madhura community of Adilabad play it with other drums for their Lengi dance at Gokulashtami. [7]",
+        "In Maharashtra the dholki is popular in tamasha street theatre and lavani, and in bhajans and kirtans. [3]"
+      ]
+    },
+    "traditions": [
+      "Processions",
+      "Kolam and Andh dance and song",
+      "Pandari bhajana"
+    ],
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Long drum with two skin heads"
+      },
+      {
+        "label": "Played with",
+        "value": "Hands or thin sticks"
+      },
+      {
+        "label": "Carried",
+        "value": "Slung from the neck or shoulders"
+      },
+      {
+        "label": "Communities",
+        "value": "Kolam, Andh, Pardhan, Gond"
+      },
+      {
+        "label": "Related drum",
+        "value": "Dholak (north India)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+        "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+      },
+      {
+        "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+        "publisher": "Deccanland magazine",
+        "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+      },
+      {
+        "title": "Dholki (instrument record), Indian Music Experience Museum",
+        "publisher": "Google Arts & Culture",
+        "url": "https://artsandculture.google.com/asset/dholki/-gFJuKT1lAfb_A?hl=en"
+      },
+      {
+        "title": "Dholki, catalogue entry no. 164",
+        "publisher": "Koizumi Memorial Archives, Tokyo University of the Arts",
+        "url": "https://geidai.ac.jp/labs/koizumi/gcat0/english/html-text/164.html"
+      },
+      {
+        "title": "Dholak (section on the dholki)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dholak"
+      },
+      {
+        "title": "Teluguvari Janapada Kalarupalu, Mikkilineni Radhakrishna Murthy (1992), chapter 'Pandari bhajanalu' (పండరి భజనలు)",
+        "publisher": "Telugu University (text on Telugu Wikisource)",
+        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B0%B0%E0%B0%BF_%E0%B0%AD%E0%B0%9C%E0%B0%A8%E0%B0%B2%E0%B1%81"
+      },
+      {
+        "title": "Teluguvari Janapada Kalarupalu, Mikkilineni Radhakrishna Murthy (1992), chapter on Adivasi dances of the Araku valley (అరకులోయలో, ఆదిమవాసుల నృత్యాలు)",
+        "publisher": "Telugu University (text on Telugu Wikisource)",
+        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%85%E0%B0%B0%E0%B0%95%E0%B1%81%E0%B0%B2%E0%B1%8B%E0%B0%AF%E0%B0%B2%E0%B1%8B,_%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+      }
+    ],
+    "uncertain": [
+      "The project photo shows a long, straight-sided drum, while Kusuma Reddy describes one wider in the middle. The black circle on its head matches the paste described for the dholki, but the photographed drum's own community and use are not recorded.",
+      "Sources 6 and 7 speak of the 'dholak', which Kusuma Reddy treats as the north Indian name of this drum.",
+      "The spelling 'Dhulki' is the one the project gave with the photo."
+    ],
+    "images": [
+      {
+        "source": "project",
+        "imageUrl": "../assets/instruments/dhulki.jpg",
+        "shows": "A long drum with a banded, many-coloured body, rope lacing and a black circle on the top head, standing on the floor",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
     "id": "dolu",
     "nameEn": "Dolu",
     "nameTe": "డోలు",
@@ -3813,95 +4047,6 @@
     ]
   },
   {
-    "id": "mooga-dolu",
-    "nameEn": "Mooga Dolu",
-    "nameTe": "మూగడోలు",
-    "otherNames": [
-      {
-        "en": "Muvva dolu",
-        "te": "మువ్వడోలు"
-      }
-    ],
-    "category": "drum",
-    "classification": "Very long two-headed drum of hollowed wood (membranophone), played by two people",
-    "regions": [
-      "Telangana"
-    ],
-    "communities": [
-      "Nayakpod (Naikpod)"
-    ],
-    "summary": "A sacred drum of the Nayakpod people, about two metres long, hung up and played from both ends by two drummers during the worship of Lakshmi Devara.",
-    "sections": {
-      "about": [
-        "The mooga dolu (మూగడోలు, also muvva dolu) is a large drum of the Nayakpod tribe. A 2023 Telangana government publication names it among the traditional instruments they play at the festival of Lakshmi Devi and calls it a distinctive mark of their culture. [1]",
-        "It is about two metres long and made so that two players can beat it from its two ends. [2][1]"
-      ],
-      "construction": [
-        "A mature vegisa tree (Indian kino) is felled, and a two-metre length of its trunk is hollowed out, shaped smooth and round, and coated with castor oil so that sun and rain do not spoil or crack it. [1]",
-        "The heads were formerly made from the hide of wild animals (the account names the 'konda gorre', a wild animal, and the langur); goat skin is used now. [1]"
-      ],
-      "playing": [
-        "For the worship of Lakshmi Devara the drum is hung from a post, and two people stand one on each side and play it. It is played only during this worship. [2]"
-      ],
-      "cultural": [
-        "The Nayakpods regard the drum as extremely sacred and worship it as a form of their god Mugala Rayudu. [2]",
-        "It is kept safe at the shrine of Lakshmi Devara, the family deity of the tribe, in the Nayakpod settlement. [2]"
-      ],
-      "usage": [
-        "At the Lakshmi Devi festival the Nayakpods play the mooga dolu together with the flute, the runja drum and wooden dance sticks, and are known for dancing in masks. [1]",
-        "A 2024 field article on Telangana tribal instruments counts the mooga dolu among the rare instruments that are close to disappearing, with the players who remain now elderly. [2]"
-      ]
-    },
-    "traditions": [
-      "Lakshmi Devara (Lakshmi Devi) worship and festival"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Long two-headed wooden drum"
-      },
-      {
-        "label": "Length",
-        "value": "About two metres"
-      },
-      {
-        "label": "Materials",
-        "value": "Vegisa wood, castor oil, goat skin"
-      },
-      {
-        "label": "Played by",
-        "value": "Two drummers, one at each end"
-      },
-      {
-        "label": "Community",
-        "value": "Nayakpod"
-      },
-      {
-        "label": "Occasion",
-        "value": "Lakshmi Devara worship"
-      }
-    ],
-    "sources": [
-      {
-        "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
-        "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
-        "publisher": "Deccanland magazine",
-        "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
-      }
-    ],
-    "uncertain": [
-      "Both detailed sources date from 2023-24 and no independent third account was found.",
-      "Whether the heads are struck with hands, sticks or both is not stated.",
-      "The 2023 book also writes the name as muvva dolu (మువ్వడోలు); which form the community prefers was not established.",
-      "The Nayakpods also live in Andhra Pradesh, but no source read describes this drum there.",
-      "No media has been added: brief Wikimedia Commons searches turned up no suitable image, and online videos were not searched."
-    ]
-  },
-  {
     "id": "mori",
     "nameEn": "Mori",
     "nameTe": "మోరి",
@@ -4553,123 +4698,6 @@
         "shows": "A pair of pamba drums in their stand",
         "source": "project"
       }
-    ]
-  },
-  {
-    "id": "parra",
-    "nameEn": "Parra",
-    "nameTe": "పర్ర",
-    "otherNames": [
-      {
-        "en": "Para",
-        "te": "పారా"
-      }
-    ],
-    "category": "drum",
-    "classification": "Small double-headed wooden hand drum (membranophone)",
-    "regions": [
-      "Telangana"
-    ],
-    "communities": [
-      "Raj Gond"
-    ],
-    "summary": "A small double-headed wooden drum of the Raj Gonds of Adilabad, played with the fingers of both hands. It is one of the sacred Dandari drums, worshipped at the start of the festival, and gives its name to a lively Dandari dance.",
-    "sections": {
-      "about": [
-        "The parra (also written para) is a small two-headed drum used by the Raj Gonds of the Adilabad region of northern Telangana, mainly in the Dandari festival season before Diwali [1][2]. Together with the gumela and vette drums and the kodal dance sticks it belongs to the set of Dandari instruments that are worshipped at the start of the festival [3][5].",
-        "It appears in a list of eighteen Gond instruments that, according to a 2013 account from Adilabad district, children learn at a traditional Gond learning centre called Gotul Pito [6]. The English Wikipedia describes the parra as a rhythm instrument used to keep the beat in the Gussadi dance [5]."
-      ],
-      "construction": [
-        "Haimendorf described para as small double-membrane drums that thicken slightly in the middle [1]. The Telugu writer Mikkilineni Radhakrishna Murthy compares its shape with the maddela drum, gives its length as about two feet, and says both ends are covered with goat skin [2].",
-        "According to Haimendorf, a new para is carved from the wood of a kurm tree or, if none can be found, a vengun tree, because only the fine-grained wood of these two trees is considered suitable. The tree must have a natural hollow running up from its base, and the section containing this hollow becomes the drum shell. After felling, a piece of the trunk is carried to the village, where any experienced craftsman carves the shell; membranes of shaved and dried goat hide, or the skin of any wild animal, are stretched over both ends and held taut with criss-cross thongs of cow and goat hide [1]."
-      ],
-      "playing": [
-        "The para is played with the fingers of both hands. The player sits cross-legged and rests the drum against one knee [1][2]. Haimendorf described the 'small handy para, beaten caressingly with gentle fingers' at night-time dances in the rainy season [1].",
-        "In the Dandari ensemble each para goes with one or two vette (turbuli) drums [1]. Haimendorf heard 'the sharp rapid clicking of the turbuli and the deep tone of a para' give a quick, vivacious rhythm for a figure-of-eight dance of young men that was performed without singing [1]."
-      ],
-      "cultural": [
-        "Making a new para is a ritual act. Haimendorf recorded that, after the Akadi rite and before the Dandari season, a man from a family with the traditional right to keep a para goes to the forest with friends, a chicken and food offerings. He waves incense before the chosen tree and prays to the dance gods Dundria Raur and Sipiserma Raur for luck and the well-being of his children, marks the trunk with red powder (a line and as many dots as his clan has 'brothers'), and sacrifices the chicken so that its blood marks the bark. He offers the roasted liver and millet bread, throws grain into the branches and embraces the tree, first with the right and then with the left shoulder; the two men who will fell it do the same, and with each of the first six or seven axe strokes a wish is spoken, such as for good health, good harvests or more cattle [1].",
-        "Before a new para is played for the first time, a chicken is sacrificed in honour of Dundria Raur, patron of dance and song. The drums are sprinkled with water, vermilion and turmeric, a little vermilion powder is dropped into the small hole in the shell of a new para, and those present pray to the dance gods that the drums may sound well and that no harm may befall the dancers [1].",
-        "Ownership was inherited. Haimendorf wrote that anyone may play the dance drums but only men with a hereditary right could own a para or gumela, and that he knew of no man who owned both [1]. In a Dandari legend recited by Pardhan bards, the ancestors of the Raur clans resolve to make golden para drums and then take their para drums to the grandmother goddess Padmalpuri to dance the dance of greeting [1].",
-        "Today, on Bhogi, the first day of the Dandari festival, the parra is worshipped together with the gummela, vette and kodal before the Gussadi costumes are put on [3][5]. At the end of the festival, drums such as the gumela, parra and vette are put away until the next Akadi festival [4]."
-      ],
-      "usage": [
-        "The para accompanies Dandari dancing. Haimendorf wrote that one lively type of dance, more energetic than the dances to melodious gumela songs, 'is called para after the drum used in accompaniment', and his photographs include a boys' para dance [1].",
-        "Para drums are also played outside the festival itself: Haimendorf described boys gathering round fires at night with para and gumela drums before the first-fruits rite (Nowon), singing songs about the vegetables they could not yet eat [1].",
-        "The Dandari–Gussadi festival during which the parra is played is celebrated by Raj Gonds and Kolams in Adilabad, Kumuram Bheem Asifabad, Nirmal and Mancherial districts of Telangana and in neighbouring parts of Maharashtra [4]."
-      ]
-    },
-    "traditions": [
-      "Dandari–Gussadi festival",
-      "Para dance (Dandari)",
-      "Bhogi worship of Dandari instruments",
-      "Akadi festival"
-    ],
-    "facts": [
-      {
-        "label": "Type",
-        "value": "Small double-headed hand drum"
-      },
-      {
-        "label": "Materials",
-        "value": "Wooden shell (kurm or vengun wood); goat hide or wild-animal skin on both ends; cow- and goat-hide thongs"
-      },
-      {
-        "label": "Size",
-        "value": "About two feet long, slightly thicker in the middle"
-      },
-      {
-        "label": "Played with",
-        "value": "Fingers of both hands, seated cross-legged with the drum against one knee"
-      },
-      {
-        "label": "Made by",
-        "value": "An experienced village wood-carver, from a tree chosen and felled with rituals"
-      },
-      {
-        "label": "Played with (ensemble)",
-        "value": "One or two vette (turbuli) drums"
-      }
-    ],
-    "sources": [
-      {
-        "title": "The Raj Gonds of Adilabad: A Peasant Culture of the Deccan, Book I: Myth and Ritual (1948), full text",
-        "publisher": "Christoph von Fürer-Haimendorf with Elizabeth von Fürer-Haimendorf; Macmillan, London (Internet Archive)",
-        "url": "https://archive.org/details/in.ernet.dli.2015.123358"
-      },
-      {
-        "title": "తెలుగువారి జానపద కళారూపాలు: గిరిజనుల సంగీత వాయిద్యాలు [Telugu folk art forms: musical instruments of the tribes] (1992)",
-        "publisher": "Mikkilineni Radhakrishna Murthy, Telugu University (text on Telugu Wikisource)",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%80%E0%B0%A4_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "గుస్సాడీ నృత్యం [Gussadi dance]",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B8%E0%B1%8D%E0%B0%B8%E0%B0%BE%E0%B0%A1%E0%B1%80_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82"
-      },
-      {
-        "title": "దండారి పండుగ [Dandari festival]",
-        "publisher": "Telugu Wikipedia",
-        "url": "https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B0%82%E0%B0%A1%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97"
-      },
-      {
-        "title": "Gussadi dance",
-        "publisher": "English Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gussadi_dance"
-      },
-      {
-        "title": "GhotulPito: Gondi culture and dance forms among Raj Gonds",
-        "publisher": "Sphoorthi Theatre (blog), December 2013",
-        "url": "https://sphoorthi-theatre.blogspot.com/2013/12/gotulpito-gondi-culture-and-dance-forms.html"
-      }
-    ],
-    "uncertain": [
-      "Spelling: para (Haimendorf, Sphoorthi Theatre), parra (English Wikipedia), పారా (Mikkilineni) and పర్ర (Telugu Wikipedia).",
-      "Size: Haimendorf calls the para 'small' and 'handy', while Mikkilineni gives a length of about two feet; no measured examples were found.",
-      "The tree names 'kurm' and 'vengun' are Haimendorf's Gondi forms; their botanical identities were not confirmed (the OCR text of his book is partly damaged at this point).",
-      "The detailed making and consecration rituals come from Haimendorf's fieldwork in the 1940s; whether they are still followed was not confirmed by a recent source.",
-      "The English Wikipedia description of the parra as 'a rhythm instrument used to keep the beat' has no citation.",
-      "No free image was checked for this instrument (media research was dropped from scope); some online photographs of Dandari instrument worship show small laced double-headed drums that may be parras, but they are not labelled."
     ]
   },
   {
@@ -6491,130 +6519,6 @@
         "imageUrl": "../assets/instruments/urumu.jpg",
         "shows": "An urumulu troupe with their drums"
       }
-    ]
-  },
-  {
-    "id": "veeranam",
-    "nameEn": "Veeranam",
-    "nameTe": "వీరణం",
-    "otherNames": [
-      {
-        "en": "Veeranalu (plural)",
-        "te": "వీరణాలు"
-      },
-      {
-        "en": "Veeranamu / Veeraanamu",
-        "te": "వీరణము"
-      }
-    ],
-    "category": "drum",
-    "classification": "Membranophone: paired drums (Katamaraju tradition)",
-    "regions": [
-      "Andhra",
-      "Telangana"
-    ],
-    "communities": [
-      "Kommulavaru (Madiga singers attached to Yadavas)",
-      "Golla Suddulu performers (Golla community)"
-    ],
-    "summary": "A drum of Telugu heroic and ritual performance, best documented as the pair of small drums that accompany the epic of Katamaraju.",
-    "sections": {
-      "about": [
-        "Veeranam is the name of a drum used in Telugu ritual and heroic performance. Brown's Telugu-English dictionary defines it as a double drum used at weddings, and quotes the Sumati Satakam line that a wedding without veeranams is worthless [6].",
-        "The most detailed account is of the veeranams of the Katamaraju stories, the heroic epic of the Yadavas, described by Tangirala Venkata Subbarao [1] and by Mikkilineni [2]. There the veeranam is one of six articles that the custom of the singers requires [1][2]."
-      ],
-      "construction": [
-        "The Katamaraju veeranams are a pair, resembling the pamba pair used for the Palnadu heroic stories but smaller and quieter [1]. One drum is made of neem or rela wood and the other of brass, so that their tones differ [1][2]. Each is about two spans long, about as thick as a manika grain measure, and headed with goat or deer skin [1].",
-        "The name does not always mean the same shape: writing about Golla Suddulu, Mikkilineni says the veeranam is like a large dolu [3]."
-      ],
-      "playing": [
-        "In the Katamaraju pair, one drum rests on the player's thighs and the other leans against it; the first is tuned lower and the second higher [1]. In the Tirupatamma performance given by a husband and wife, the woman carries the deity's box on her head and plays a veeranam tied at her waist while the man dances [4]."
-      ],
-      "cultural": [
-        "Kommulavaru, Madiga singers who have the hereditary right to sing the Katamaraju stories for Yadava patrons, perform them with veeranams, the titti (a bag-drone), cymbals and horns [1]. Golla Suddulu singers, a branch of the Gollas, also use veeranams and horns before painted cloth scrolls [1][3]. When the tanakams, songs praising heroic deeds, are sung to the veeranams, devotees connected with them become possessed [1].",
-        "In the Veerabhadra dance called Veeranatyam, Mikkilineni says the playing of the veeranam is why the dance is also called veerangam [5]. Wikipedia calls the veeranam, or war drum, its main percussion instrument [7]."
-      ],
-      "usage": [
-        "Veeranams are also reported at village-goddess rites where possessed priests (ganacharis) dance to dappus, veeranams and horns [9], and in the invocation that opens an Oggu katha, along with the dolu and damarukam [8]."
-      ]
-    },
-    "traditions": [
-      "Katamaraju Kathalu (Kommu Kathalu)",
-      "Golla Suddulu",
-      "Veeranatyam",
-      "Tirupatamma performance"
-    ],
-    "facts": [
-      {
-        "label": "Form",
-        "value": "A pair of drums (Katamaraju tradition)"
-      },
-      {
-        "label": "Shells",
-        "value": "One of neem or rela wood, one of brass"
-      },
-      {
-        "label": "Heads",
-        "value": "Goat or deer skin"
-      },
-      {
-        "label": "Played by",
-        "value": "Kommulavaru and Golla Suddulu performers, among others"
-      }
-    ],
-    "sources": [
-      {
-        "title": "Tangirala Venkata Subbarao, preface (పీఠిక) to కాటమరాజు కథలు (1975)",
-        "publisher": "Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%95%E0%B0%BE%E0%B0%9F%E0%B0%AE%E0%B0%B0%E0%B0%BE%E0%B0%9C%E0%B1%81_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95"
-      },
-      {
-        "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"గడగడ లాడించే కాటమరాజు కొమ్ము కథలు\"",
-        "publisher": "Telugu University; text on Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%A1%E0%B0%97%E0%B0%A1_%E0%B0%B2%E0%B0%BE%E0%B0%A1%E0%B0%BF%E0%B0%82%E0%B0%9A%E0%B1%87_%E0%B0%95%E0%B0%BE%E0%B0%9F%E0%B0%AE%E0%B0%B0%E0%B0%BE%E0%B0%9C%E0%B1%81_%E0%B0%95%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B1%81_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"సుద్దులు చెప్పే గొల్లసుద్దులు\"",
-        "publisher": "Telugu University; text on Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B8%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%9A%E0%B1%86%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B1%87_%E0%B0%97%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%B8%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B1%81%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"మహత్యాల తిరుపతమ్మ మల్లేలాట\"",
-        "publisher": "Telugu University; text on Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B0%B9%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2_%E0%B0%A4%E0%B0%BF%E0%B0%B0%E0%B1%81%E0%B0%AA%E0%B0%A4%E0%B0%AE%E0%B1%8D%E0%B0%AE_%E0%B0%AE%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B1%87%E0%B0%B2%E0%B0%BE%E0%B0%9F"
-      },
-      {
-        "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"వీరనాట్యమే వీరుల కొలుపు\"",
-        "publisher": "Telugu University; text on Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%A8%E0%B0%BE%E0%B0%9F%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B1%87_%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B1%81%E0%B0%B2_%E0%B0%95%E0%B1%8A%E0%B0%B2%E0%B1%81%E0%B0%AA%E0%B1%81"
-      },
-      {
-        "title": "C. P. Brown, A Telugu-English Dictionary (1903), entry వీరణము",
-        "publisher": "Digital South Asia Library, University of Chicago",
-        "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?qs=%E0%B0%B5%E0%B1%80%E0%B0%B0%E0%B0%A3%E0%B0%AE%E0%B1%81&searchhws=yes&matchtype=exact"
-      },
-      {
-        "title": "Veeranatyam",
-        "publisher": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Veeranatyam"
-      },
-      {
-        "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"బగ్గు గొల్లల ఒగ్గు కథలు\"",
-        "publisher": "Telugu University; text on Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B1%81_%E0%B0%97%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%B2_%E0%B0%92%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B1%81_%E0%B0%95%E0%B0%A5%E0%B0%B2%E0%B1%81"
-      },
-      {
-        "title": "Mikkilineni Radhakrishna Murthy, Teluguvari Janapada Kalarupalu (1992), chapter \"గావులాటలు\"",
-        "publisher": "Telugu University; text on Telugu Wikisource",
-        "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%B2%E0%B0%BE%E0%B0%9F%E0%B0%B2%E0%B1%81"
-      }
-    ],
-    "uncertain": [
-      "The name covers more than one drum: the Katamaraju pair; a large dolu-like drum (Mikkilineni on Golla Suddulu); a local name for the Anantapur urumu; and a dictionary synonym for runja. Veeranam may not be a single organological type.",
-      "\"Veerangam\" also means a style of drumming and dancing; the published dolu page calls veerangam a special instrument, following another Mikkilineni chapter whose wording is ambiguous.",
-      "The Katamaraju veeranams are said to resemble, but not be identical to, the pamba pair (published page).",
-      "The preface text is an OCR transcription on Wikisource; the dimension sentence should be checked against the printed book. Mikkilineni's account appears to derive from it, so the two are not independent.",
-      "No free-licensed image or suitable video was found."
     ]
   }
 ]

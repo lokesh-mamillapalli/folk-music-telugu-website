@@ -1,0 +1,109 @@
+{
+  "id": "dhakli",
+  "nameEn": "Dhakli",
+  "nameTe": "ఢక్కి",
+  "otherNames": [
+    {
+      "en": "Dhakki",
+      "te": "ఢక్కి"
+    },
+    {
+      "en": "Dakki",
+      "te": "డక్కి"
+    }
+  ],
+  "category": "drum",
+  "classification": "Two-headed hourglass drum (membranophone), played on one head",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Thoti",
+    "Pardhan"
+  ],
+  "summary": "A wooden hourglass drum, shaped like Shiva's damaru but larger, that is the special instrument of the Thoti bards of the Gonds in northern Telangana. It is played on one side to accompany their songs.",
+  "sections": {
+    "about": [
+      "The dhakli is a drum shaped like an hourglass: wide at both ends and narrow at the waist. Telugu accounts write its name as dhakki or dakki (ఢక్కి, డక్కి). K. Kusuma Reddy's book on the tribes of Telangana names it as the instrument that belongs especially to the Thoti people. [1]",
+      "The Thotis are the musicians of the Gonds. They perform the same services for them as the Pardhan bards do, and are paid for it. Along with this drum they play the kikri fiddle, the dolu, the pepre pipe and the kinnera. [1]",
+      "The name dakki is also used in Telugu for a different drum, the pot-shaped gummeta of the Burrakatha storytellers. [4]"
+    ],
+    "construction": [
+      "Kusuma Reddy describes it as having the shape of a damaru but a larger size, slim in the middle and thick towards both ends, with skin stretched over each end. [1]",
+      "The heads are thin. According to Dr. Basani Suresh, the Thotis and Pardhans cover instruments such as the kikri and the dakki with a thin skin taken from a goat or a cow. [2]"
+    ],
+    "playing": [
+      "Although it has two heads, it is played on one side only. It accompanies songs that are sung to the kikri and the kinnera. [1]",
+      "Playing it well takes skill, and Kusuma Reddy reports that fewer people now have it. [1]"
+    ],
+    "usage": [
+      "The dakki also supports the kikri, a fiddle the Gonds prize highly, together with two kinds of pipe, the sannayi and the pepre. The Pardhans, who are priests of the Gonds, play the kikri at rituals, weddings and festivals. [1]",
+      "A 2025 study of the Thotis of Adilabad district says that they sing Gond history at the yearly jataras and perform at marriages and funerals. It records that they still play the kikri and a drum it calls the dumru (damaru), but that the men now play these instruments at Gond festivals and funerals far less than before. [3]"
+    ]
+  },
+  "traditions": [
+    "Thoti storytelling and song",
+    "Gond jataras",
+    "Gond weddings and funerals"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Hourglass drum, two heads, one played"
+    },
+    {
+      "label": "Heads",
+      "value": "Thin goat or cow skin"
+    },
+    {
+      "label": "Played with",
+      "value": "Kikri and kinnera songs; also the sannayi and pepre pipes"
+    },
+    {
+      "label": "Community",
+      "value": "Thoti (with the Pardhan, bards of the Gonds)"
+    },
+    {
+      "label": "Region",
+      "value": "Adilabad, northern Telangana"
+    }
+  ],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/dhakli.jpg",
+      "shows": "A small wooden hourglass drum laced with cords, held in one hand, with a red stick tied to the lacing",
+      "fit": "contain"
+    }
+  ],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    },
+    {
+      "title": "Investigating the Lost Adivasi Sustainable Culture: The Fascinating Case of the Thoti Adivasi Community in the Adilabad District, Dr. S. Kannan (2025)",
+      "publisher": "International Journal of Environmental Sciences, vol. 11, no. 8s",
+      "url": "https://theaspd.com/index.php/ijes/article/download/844/588/1656"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu (1992), chapter 'Budige vayidyakarule Budige Jangalu' (బుడిగె వాయిద్యకారులే బుడిగె జంగాలు)",
+      "publisher": "Mikkilineni Radhakrishna Murthy; Telugu University, Hyderabad (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%B5%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B1%81%E0%B0%B2%E0%B1%87_%E0%B0%AC%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%97%E0%B1%86_%E0%B0%9C%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "'Dhakli' is the name the project gave with the photo. No source read uses that spelling; the page matches it to the Thoti dhakki/dakki by the similar name and the hourglass shape. Please confirm with whoever lent or played the drum, including which community they belong to.",
+    "The 2025 study calls the Thoti drum 'dumru'. That it is the same drum as Kusuma Reddy's dhakki is an inference.",
+    "No source read describes the cord lacing or a striking stick, so the page says nothing about them beyond the photo description.",
+    "A brass vessel is visible behind the drum in the project photo. It was not identified."
+  ]
+}

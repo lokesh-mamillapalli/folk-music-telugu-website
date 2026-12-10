@@ -1,5 +1,14 @@
 # Instruments research: status
 
+## 10 December 2026 (later): dhakli and dhulki added, 43 instruments
+
+- **Added** with project photos (`assets/instruments/dhakli.jpg`, `dhulki.jpg`; origin not recorded): dhakli and
+  dhulki. Both rest mainly on K. Kusuma Reddy's account of the Thoti *dakki* and the Kolam *dolki*. This replaces
+  the earlier rejection of "dolki" below.
+- **To confirm with the project:** no source uses the spelling "dhakli"; it is matched to the Thoti dakki by name
+  and hourglass shape. The photographed dhulki is straight-sided, while the book describes a barrel shape.
+- **Removed at the project's request:** mooga-dolu, parra, veeranam (research files kept, listed in `EXCLUDE`).
+
 ## 10 December 2026: 44 instruments on the site
 
 - **Unpublished at the project's request:** balla-chekka, banjara-rabab, gogod-rajan, gujjidi, pepre, shankham,

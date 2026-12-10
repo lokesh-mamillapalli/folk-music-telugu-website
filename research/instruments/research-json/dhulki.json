@@ -1,0 +1,129 @@
+{
+  "id": "dhulki",
+  "nameEn": "Dhulki",
+  "nameTe": "డోల్కి",
+  "otherNames": [
+    {
+      "en": "Dholki",
+      "te": "ఢోల్కీ"
+    },
+    {
+      "en": "Dulki",
+      "te": "డుల్కి"
+    }
+  ],
+  "category": "drum",
+  "classification": "Long two-headed hand drum (membranophone)",
+  "regions": [
+    "Telangana"
+  ],
+  "communities": [
+    "Kolam",
+    "Andh",
+    "Pardhan",
+    "Gond"
+  ],
+  "summary": "A long two-headed drum slung from the neck and played with the hands or thin sticks, used in processions and dances. In Telangana it is played by the Kolam, Andh, Pardhan and Gond communities.",
+  "sections": {
+    "about": [
+      "The dhulki (డోల్కి, also written dholki or dulki) is a two-headed drum. K. Kusuma Reddy compares it to the mridangam and calls it a small dolu. It is the drum known in north India as the dholak, and in old times it was called dolika. [1]",
+      "A museum description of the dholki says it resembles the dholak but has a longer and slimmer body. [3]"
+    ],
+    "construction": [
+      "Both ends are covered with skin. Kusuma Reddy describes a body that is wider in the middle and narrower towards the ends. [1]",
+      "A dholki from India in the Koizumi Memorial Archives in Tokyo has a barrel-shaped body cut from a single piece of wood, 53.5 cm long, with goat-skin heads 13 cm and 20 cm across, both tuned by tension cords. [4]",
+      "The dholki is often narrower than the dholak and carries a black tuning paste (syahi), like that of the tabla, on its higher-pitched head. [5]",
+      "Writing about Telangana's tribal drums, including the dholak, Dr. Basani Suresh says that a paste called oggam is put on one side so that the two heads do not sound alike and the drum gives a deep, booming note. [2]"
+    ],
+    "playing": [
+      "The player ties it round the neck with a cord and beats it with the hands or with thin sticks. Its sound is softer than the mridangam's. [1]",
+      "It can also be hung level from the shoulders and played standing or sitting. [4]"
+    ],
+    "usage": [
+      "It is used mostly in processions, and folk and tribal performers play it for dancing. [1]",
+      "Among the tribes of Telangana, Kusuma Reddy names it as a special instrument of the Kolams. The Andhs and Pardhans play it too, and so do the Gonds. [1]",
+      "In the Adilabad area, the Andhs sing the story of Khandoba in Marathi to the accompaniment of the chondka, manjira, dappu, dholak and cymbals. [2]",
+      "The dholak also appears elsewhere in Telugu folk performance. It is one of the main instruments of the Pandari bhajana, a devotional dance that came from Maharashtra [6], and men of the Madhura community of Adilabad play it with other drums for their Lengi dance at Gokulashtami. [7]",
+      "In Maharashtra the dholki is popular in tamasha street theatre and lavani, and in bhajans and kirtans. [3]"
+    ]
+  },
+  "traditions": [
+    "Processions",
+    "Kolam and Andh dance and song",
+    "Pandari bhajana"
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Long drum with two skin heads"
+    },
+    {
+      "label": "Played with",
+      "value": "Hands or thin sticks"
+    },
+    {
+      "label": "Carried",
+      "value": "Slung from the neck or shoulders"
+    },
+    {
+      "label": "Communities",
+      "value": "Kolam, Andh, Pardhan, Gond"
+    },
+    {
+      "label": "Related drum",
+      "value": "Dholak (north India)"
+    }
+  ],
+  "images": [
+    {
+      "source": "project",
+      "imageUrl": "../assets/instruments/dhulki.jpg",
+      "shows": "A long drum with a banded, many-coloured body, rope lacing and a black circle on the top head, standing on the floor",
+      "fit": "contain"
+    }
+  ],
+  "videos": [],
+  "audio": [],
+  "sources": [
+    {
+      "title": "Telangana Girijanula Samskruti (తెలంగాణ గిరిజనుల సంస్కృతి), part II, by K. Kusuma Reddy (2023)",
+      "publisher": "Department of Language and Culture, Government of Telangana (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2_%E0%B0%B8%E0%B0%82%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF/II_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%A3%E0%B0%BE%E0%B0%B2%E0%B1%8B%E0%B0%A8%E0%B0%BF_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%BF%E0%B0%A7_%E0%B0%B0%E0%B0%95%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BF%E0%B0%9C%E0%B0%A8%E0%B1%81%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "తెలంగాణ గిరిజనుల సంప్రదాయ వాద్యాలు-వైవిధ్యం (Traditional instruments of the tribes of Telangana), Dr. Basani Suresh, 1 April 2024",
+      "publisher": "Deccanland magazine",
+      "url": "https://deccanland.com/2024/04/01/telangana-tribals-traditional-instruments-variety/"
+    },
+    {
+      "title": "Dholki (instrument record), Indian Music Experience Museum",
+      "publisher": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/dholki/-gFJuKT1lAfb_A?hl=en"
+    },
+    {
+      "title": "Dholki, catalogue entry no. 164",
+      "publisher": "Koizumi Memorial Archives, Tokyo University of the Arts",
+      "url": "https://geidai.ac.jp/labs/koizumi/gcat0/english/html-text/164.html"
+    },
+    {
+      "title": "Dholak (section on the dholki)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dholak"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu, Mikkilineni Radhakrishna Murthy (1992), chapter 'Pandari bhajanalu' (పండరి భజనలు)",
+      "publisher": "Telugu University (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B0%B0%E0%B0%BF_%E0%B0%AD%E0%B0%9C%E0%B0%A8%E0%B0%B2%E0%B1%81"
+    },
+    {
+      "title": "Teluguvari Janapada Kalarupalu, Mikkilineni Radhakrishna Murthy (1992), chapter on Adivasi dances of the Araku valley (అరకులోయలో, ఆదిమవాసుల నృత్యాలు)",
+      "publisher": "Telugu University (text on Telugu Wikisource)",
+      "url": "https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B0%BE%E0%B0%A8%E0%B0%AA%E0%B0%A6_%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%B0%E0%B1%82%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%85%E0%B0%B0%E0%B0%95%E0%B1%81%E0%B0%B2%E0%B1%8B%E0%B0%AF%E0%B0%B2%E0%B1%8B,_%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%AE%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B1%81%E0%B0%B2_%E0%B0%A8%E0%B1%83%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2%E0%B1%81"
+    }
+  ],
+  "uncertain": [
+    "The project photo shows a long, straight-sided drum, while Kusuma Reddy describes one wider in the middle. The black circle on its head matches the paste described for the dholki, but the photographed drum's own community and use are not recorded.",
+    "Sources 6 and 7 speak of the 'dholak', which Kusuma Reddy treats as the north Indian name of this drum.",
+    "The spelling 'Dhulki' is the one the project gave with the photo."
+  ]
+}

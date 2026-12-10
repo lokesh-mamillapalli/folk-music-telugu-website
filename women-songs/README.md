@@ -12,9 +12,9 @@ A song is listed only if it has lyrics or a link to a recording.
 
 Links whose label starts with `Lyrics:` appear under "Source"; all others appear under "Listen".
 
-## Adding or completing lyrics
+Songs listed in `skip.txt` were taken off the site; their source files are kept, and the importer leaves them out.
 
-Songs 009 (study #22) and 015 (study #29) have recordings but no lyrics yet.
+## Adding or completing lyrics
 
 1. Put the Telugu lines in `lyrics/NNN.txt` and the transliteration in `transliteration/NNN.txt`.
 2. In `content/NNN.json`, fill `translation` with the same number of lines, and edit or empty `lyricsNote`.

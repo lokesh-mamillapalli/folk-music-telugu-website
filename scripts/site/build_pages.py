@@ -51,7 +51,6 @@ def header(prefix, current):
         ("andhra", f"{prefix}songs/andhra.html", "Andhra Songs"),
         ("telangana", f"{prefix}songs/telangana.html", "Telangana Songs"),
         ("womensongs", f"{prefix}songs/women.html", "Women’s Songs"),
-        ("women", f"{prefix}women/index.html", "Women’s Songs Research"),
         ("instruments", f"{prefix}instruments/index.html", "Instruments"),
         ("artists", f"{prefix}artists/index.html", "Artists"),
         ("contribute", f"{prefix}contribute/index.html", "Contribute"),

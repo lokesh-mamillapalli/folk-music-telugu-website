@@ -22,7 +22,7 @@ EXCLUDE = {
     "kingri",  # same instrument as kikri.json, which has more sources
     # Removed from the site at the project's request, December 2026
     "balla-chekka", "banjara-rabab", "gogod-rajan", "gujjidi", "pepre", "shankham", "vette",
-    "mooga-dolu", "parra", "veeranam",
+    "mooga-dolu", "parra", "veeranam", "budabukka",
 }
 TELUGU = re.compile(r"[ఀ-౿]")
 CATEGORIES = {"drum", "wind", "string", "idiophone"}

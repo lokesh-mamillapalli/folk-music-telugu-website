@@ -1,5 +1,9 @@
 # Instruments research: status
 
+## 11 December 2026: budabukka removed, 42 instruments
+
+- **Removed at the project's request:** budabukka (research file kept, listed in `EXCLUDE`).
+
 ## 10 December 2026 (later): dhakli and dhulki added, 43 instruments
 
 - **Added** with project photos (`assets/instruments/dhakli.jpg`, `dhulki.jpg`; origin not recorded): dhakli and
